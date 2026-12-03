@@ -1,0 +1,292 @@
+[
+  {
+    "id": "party-label:cb4efd4f-7fe6-5ab9-8d33-4df9a232c97d",
+    "label": "INC",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:d1877fad-af25-506a-8181-ab8cf5ad7d89",
+    "label": "KEC",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:62d34901-813d-5a4a-b61a-8567391de3e4",
+    "label": "SP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:f4ec48b7-7df2-5c60-9e0e-6fa69ca5b009",
+    "label": "ASP (KR)",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:fd9175fc-9b6f-59d7-99ed-7fd24f23e5ac",
+    "label": "BJP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:d8e3b12f-d38f-5c89-a39a-560938dd614b",
+    "label": "CPI",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:901bb031-1a74-5ca1-8fa3-758c00ee363d",
+    "label": "JD(U)",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:f0cecdf2-506a-519d-acb3-642757398a2c",
+    "label": "NCPSP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:de84bdd0-3e59-51ac-a94a-750fc165d2f1",
+    "label": "TDP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:d21e3627-13bd-5a60-a4b5-ed0f945ff0ad",
+    "label": "VCK",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:433de717-98bb-58fa-83ad-9516d536c4b2",
+    "label": "DMK",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:dd15f28c-5d7d-5b15-a518-1702dba03869",
+    "label": "YSR Congress Party",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:e21e5376-b1d3-5a80-927f-25f5326bdf27",
+    "label": "SKM",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:86f1feda-f870-58cf-856c-cb28d91a8379",
+    "label": "AITC",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:8ecc4412-6c40-5d59-a63a-0136c7e61e9b",
+    "label": "IUML",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:5381e1e3-fdff-5ef3-987a-c6e4f1da38ab",
+    "label": "AAP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:1c12d78c-389d-575f-ad57-7ce50273a37f",
+    "label": "RLD",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:80b1f5cb-aab8-50ac-812e-2f8b68073be0",
+    "label": "SS",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:b3f181c4-9279-54e3-aaf9-c5a575ba1c25",
+    "label": "SHSUBT",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:336dfa81-c78f-5866-9a12-d12e3d70c316",
+    "label": "IND.",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:87e1558e-de67-582e-acfa-812539250a37",
+    "label": "RJD",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:509f9ebe-5144-5e4d-a25d-df9e6b8d055e",
+    "label": "J&KNC",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:2978d148-589f-5bd4-b425-a93b532f24c8",
+    "label": "CPI(M)",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:dabf4389-14ab-5e54-8bec-f8fedf379ec4",
+    "label": "LJSP(RV)",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:4a2c3e4b-1ab6-5738-968e-7b5eed049550",
+    "label": "AIMIM",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:86d26acb-79a9-5973-b596-19a8845890df",
+    "label": "JSP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:a80c2c29-68a7-536e-be94-5d1b32c62396",
+    "label": "AJSU",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:1e0159f8-587b-5a71-b9e0-2000dda505de",
+    "label": "MDMK",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:8b9b29bc-1fc0-5307-a992-be27d2c7c63a",
+    "label": "JD(S)",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:6bdf8693-7e24-511e-a209-e8bc8fd5758f",
+    "label": "RLP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:e8e10a9a-315b-576c-a38e-27d52503f43c",
+    "label": "HAM (S)",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:67df4dd2-d94a-5865-8b27-d46245550737",
+    "label": "UPPL",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:31fe7dbd-fe39-5124-9144-38f66f3abdc1",
+    "label": "RSP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:2e7cf91c-ee7f-516d-946a-f8434d9647e2",
+    "label": "JMM",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:a7238261-404b-521d-af4a-0c7c7153fa5b",
+    "label": "AGP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:b6907403-06b3-51d7-8a88-cdb06c8f3152",
+    "label": "CPI(ML)(L)",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:df5f83ba-5913-5fa7-9f4a-c16bd2a68cf8",
+    "label": "BAP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:fde5208b-5477-57b5-81fb-8196bbaca7b1",
+    "label": "ZPM",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:d7fbd786-8702-569a-a73c-7a465909b014",
+    "label": "NCP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:9e11fc57-50bb-5f2d-a19c-266da852ffaa",
+    "label": "Apna Dal (S)",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:1a09bc73-e2bf-5096-b26b-c8790b43bd87",
+    "label": "SAD",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:ddd1e284-0f0d-5df5-b130-a49fd4c525ed",
+    "label": "PMK",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:6e8e9d2c-9f1c-57b6-b783-0cd3c6d00029",
+    "label": "NOM.",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:d0712aec-4956-573c-a3c5-c1c28954b50c",
+    "label": "AIADMK",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:0242c170-e590-5369-a15e-87df38aa636b",
+    "label": "BJD",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:021435b6-0f4a-5bff-b2d8-1eebcc088b23",
+    "label": "NPP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:61527a3d-2c80-5abc-9bf7-c5476c5fdba6",
+    "label": "YSRCP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:c17f8075-f7de-5066-b554-8dd9bd03a551",
+    "label": "BRS",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:2160c503-1b84-523c-9fa4-996ca455eb25",
+    "label": "KC(M)",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:6d910854-0626-5e80-afd6-5abe4cdec41c",
+    "label": "MNF",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:6df4a1dc-04bd-56a4-befb-46a598d45131",
+    "label": "MNM",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:07a695e3-5785-5f71-ba96-a2019d411f5e",
+    "label": "DMDK",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:7a3362ca-d58d-5b25-be1b-af8e19042515",
+    "label": "UPP(L)",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:54b66a72-2797-56b3-99ea-96c32eab4b90",
+    "label": "RPI (ATWL)",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:3d925a51-66d9-5497-91f3-91117a4e3aa4",
+    "label": "BSP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:70215e9f-2b9d-52c8-9239-2bf870aab90e",
+    "label": "SS-UBT",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:f1f52a35-e3aa-5846-83fb-ad7e9190b7e1",
+    "label": "NCP-SCP",
+    "status": "source_label_unresolved"
+  },
+  {
+    "id": "party-label:ac4ea60b-bf85-5fad-b5ad-6207d61b4533",
+    "label": "RLM",
+    "status": "source_label_unresolved"
+  }
+]
