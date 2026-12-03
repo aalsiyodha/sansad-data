@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sansad Data membership observations",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "person_id",
+      "party_id",
+      "constituency_id",
+      "house",
+      "state",
+      "observed_on",
+      "term_start",
+      "term_end",
+      "status",
+      "provenance"
+    ],
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "person_id": {
+        "type": "string"
+      },
+      "party_id": {
+        "type": "string"
+      },
+      "constituency_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "house": {
+        "enum": [
+          "LS",
+          "RS"
+        ]
+      },
+      "state": {
+        "type": "string",
+        "minLength": 1
+      },
+      "observed_on": {
+        "type": "string",
+        "format": "date"
+      },
+      "term_start": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "term_end": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "status": {
+        "const": "reported_current_unverified"
+      },
+      "provenance": {
+        "type": "object",
+        "required": [
+          "source",
+          "imported_on",
+          "official_directory"
+        ]
+      }
+    },
+    "additionalProperties": false
+  }
+}
