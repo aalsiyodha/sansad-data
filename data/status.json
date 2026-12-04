@@ -1,9 +1,0 @@
-{
-  "last_attempted": "2026-12-04T01:27:02.891672+00:00",
-  "last_success": "2026-12-04T01:27:02.891672+00:00",
-  "last_change": "2026-12-04T01:27:02.891672+00:00",
-  "digest": "6fcb1d4d5cee0c438405edd079b7d31d9e2476582217996c98925f7035ea8e67",
-  "records": 781,
-  "previous_good_commit": "b9e1e620f4cee021523b092e2760b3edbd180159",
-  "scope": "roster; success recorded only on published validated commit"
-}
