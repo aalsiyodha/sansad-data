@@ -1,11 +1,13 @@
 """Standards-oriented exports; observations are not verified terms."""
 import csv, json, pathlib, re, uuid
+try:
+    from .common import write_json,write_csv
+except ImportError:
+    from common import write_json,write_csv
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 BASE='https://github.com/aalsiyodha/sansad-data'
 NS=uuid.UUID('2144c8b4-3489-49f6-8f41-8b0ce1e2dcf2')
-def dump(p,obj):
-    p.parent.mkdir(parents=True,exist_ok=True)
-    p.write_text(json.dumps(obj,ensure_ascii=False,indent=2,sort_keys=True)+'\n',encoding='utf-8')
+def dump(p,obj): write_json(p,obj)
 def project(data):
     people=data['people']; seats=data['constituencies']; obs=data['membership-observations']
     persons=[dict(id=p['id'],name=p['name'],identifiers=p['identifiers']) for p in people]
@@ -37,19 +39,23 @@ def main():
     dump(out/'popolo.json',tables)
     dump(out/'membership-provenance.json',observations)
     resources=[]
+    identifiers=list(csv.DictReader((data/'identifiers.csv').open(encoding='utf-8'))) if (data/'identifiers.csv').exists() else []
+    fields=['person_id','namespace','external_id','review_status','evidence_url']
+    write_csv(out/'identifiers.csv',identifiers,fields)
+    resources.append(dict(name='identifiers',path='identifiers.csv',format='csv',schema=dict(fields=[dict(name=k,type='string') for k in fields],primaryKey=['namespace','external_id'])))
     for name,rows in tables.items():
         fields=sorted({k for r in rows for k in r if k!='identifiers'})
         path=out/(name+'.csv')
-        with path.open('w',newline='',encoding='utf-8') as f:
-            w=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore');w.writeheader();w.writerows(rows)
+        write_csv(path,rows,fields)
         resources.append(dict(name=name,path=path.name,format='csv',schema=dict(fields=[dict(name=k,type='string') for k in fields],primaryKey='id')))
     dump(out/'datapackage.json',dict(name='sansad-data-popolo-observations',title='Sansad Data provisional representative observations',resources=resources))
+    if not (data/'catalog.json').exists(): return
     catalog=json.loads((data/'catalog.json').read_text())
     datasets=[]
     for e in catalog['datasets']:
         if e['status']!='published_snapshot': continue
         uri='https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/'+e['path']
-        datasets.append({'@id':BASE+'#'+e['id'],'@type':'dcat:Dataset','dct:title':e['id'],'dct:source':e['source'],'dcat:distribution':{'@type':'dcat:Distribution','dcat:downloadURL':{'@id':uri},'dcat:byteSize':e['bytes']}})
+        datasets.append({'@id':BASE+'#'+e['id'],'@type':'dcat:Dataset','dct:title':e['id'],'dct:source':e['source'],'dcat:distribution':{'@type':'dcat:Distribution','dcat:downloadURL':{'@id':uri},'dcat:byteSize':e['bytes'],'dcat:mediaType':{'json':'application/json','csv':'text/csv','jsonl':'application/x-ndjson','jsonld':'application/ld+json'}.get(e['format'],'application/octet-stream'),'dct:description':'Mutable discovery URL; pin the publication commit for reproducibility. SHA256: '+e['sha256']}})
     dump(out/'catalog.jsonld',{'@context':{'dcat':'http://www.w3.org/ns/dcat#','dct':'http://purl.org/dc/terms/'},'@id':BASE+'#catalog','@type':'dcat:Catalog','dct:title':'Sansad Data','dcat:dataset':datasets})
-    dump(out/'provenance.jsonld',{'@context':{'prov':'http://www.w3.org/ns/prov#','dct':'http://purl.org/dc/terms/'},'@graph':[{'@id':BASE+'#'+o['membership_id'],'@type':'prov:Entity','prov:wasDerivedFrom':{'@id':(o['source'].get('retrieved_url') or o['source']['official_directory'])},'dct:description':o['source']['source'],'dct:date':o['observed_on']} for o in observations]})
+    dump(out/'provenance.jsonld',{'@context':{'prov':'http://www.w3.org/ns/prov#','dct':'http://purl.org/dc/terms/'},'@graph':[{'@id':BASE+'#'+o['membership_id']+suffix,'@type':'prov:Entity','prov:wasDerivedFrom':{'@id':(o['source'].get('retrieved_url') or o['source']['official_directory'])},'dct:description':o['source']['source'],'dct:date':o['observed_on']} for o in observations for suffix in ('',':party')]})
 if __name__=='__main__': main()
