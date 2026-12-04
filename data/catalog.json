@@ -1,0 +1,150 @@
+{
+  "catalog_version": "0.1",
+  "identity_status": "provisional",
+  "datasets": [
+    {
+      "id": "members",
+      "path": "data/members.json",
+      "format": "json",
+      "source": "RTI Wiki; official directory links",
+      "license": "See source terms",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 781,
+      "bytes": 175339,
+      "sha256": "33b3f99432e804053892d6b8bdb1dc5be597bc942ad1f12d614a8587fcb4b071"
+    },
+    {
+      "id": "people",
+      "path": "data/people.json",
+      "format": "json",
+      "source": "Sansad Data normalization",
+      "license": "CC-BY-4.0 for original contributions",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 781,
+      "bytes": 317761,
+      "sha256": "9d425fb8e4cf1ac50b5165dff0ac8eefc540036ab89c365198ababec05d32aad"
+    },
+    {
+      "id": "parties",
+      "path": "data/parties.json",
+      "format": "json",
+      "source": "Sansad Data normalization",
+      "license": "CC-BY-4.0 for original contributions",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 58,
+      "bytes": 7692,
+      "sha256": "c7df37c188eff91dee21ddf96cf8d23d6d3c4a4ba1e18be6e72fbf129a6e4710"
+    },
+    {
+      "id": "constituencies",
+      "path": "data/constituencies.json",
+      "format": "json",
+      "source": "Sansad Data normalization",
+      "license": "CC-BY-4.0 for original contributions",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 540,
+      "bytes": 86774,
+      "sha256": "afd7874290508cdc080940f87ca13fc3809c9f2e89e51c801c9efbe74b24e359"
+    },
+    {
+      "id": "membership-observations",
+      "path": "data/membership-observations.json",
+      "format": "json",
+      "source": "Sansad Data normalization",
+      "license": "See source terms",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 781,
+      "bytes": 527260,
+      "sha256": "11fa9ca042510c4292d0bc5fe38f0642ef4b736b9d7f6403f94f4304a63f7383"
+    },
+    {
+      "id": "kmi-members-ls18",
+      "path": "data/external/knowmoreindia/members_ls18.csv",
+      "format": "csv",
+      "source": "Know More India; Digital Sansad",
+      "license": "CC-BY-4.0",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 545,
+      "bytes": 157152,
+      "sha256": "b8a23376d7dbcd9c8a7bc8ecdd1cf2662f77d78bc364be688de0da2739fb2f2c"
+    },
+    {
+      "id": "kmi-questions-ls13",
+      "path": "data/external/knowmoreindia/questions/ls13.csv",
+      "format": "csv",
+      "source": "Know More India; Digital Sansad",
+      "license": "CC-BY-4.0",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 73324,
+      "bytes": 8364014,
+      "sha256": "e710277642377be6687c27b460afb5838c8aff3c4da5079068db7e4c62a178e6"
+    },
+    {
+      "id": "kmi-questions-ls14",
+      "path": "data/external/knowmoreindia/questions/ls14.csv",
+      "format": "csv",
+      "source": "Know More India; Digital Sansad",
+      "license": "CC-BY-4.0",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 66371,
+      "bytes": 8118670,
+      "sha256": "c0d3fad81f9d9eca740fb3f8829a5f6b4c8eb053d318a2e75a838e59a304276a"
+    },
+    {
+      "id": "kmi-questions-ls15",
+      "path": "data/external/knowmoreindia/questions/ls15.csv",
+      "format": "csv",
+      "source": "Know More India; Digital Sansad",
+      "license": "CC-BY-4.0",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 79400,
+      "bytes": 10750722,
+      "sha256": "d09a992d0338d82884668bdafcd092d145c24c69b44097afb62dc00d9ea45159"
+    },
+    {
+      "id": "kmi-questions-ls16",
+      "path": "data/external/knowmoreindia/questions/ls16.csv",
+      "format": "csv",
+      "source": "Know More India; Digital Sansad",
+      "license": "CC-BY-4.0",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 79149,
+      "bytes": 25163857,
+      "sha256": "6d988686feba82166bc2886eda2de501478e623626607b3e6957887f9de412cd"
+    },
+    {
+      "id": "kmi-questions-ls17",
+      "path": "data/external/knowmoreindia/questions/ls17.csv",
+      "format": "csv",
+      "source": "Know More India; Digital Sansad",
+      "license": "CC-BY-4.0",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 60549,
+      "bytes": 22932744,
+      "sha256": "9c9f6869bedc0d069bac6bc52ce1f2f3b64537b59d879f7f85fb1345ffbed9fe"
+    },
+    {
+      "id": "kmi-questions-ls18",
+      "path": "data/external/knowmoreindia/questions/ls18.csv",
+      "format": "csv",
+      "source": "Know More India; Digital Sansad",
+      "license": "CC-BY-4.0",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 34720,
+      "bytes": 17133742,
+      "sha256": "c9b92d0bb76794fa7369740b25b42856110d7e3521a815fce15382cf59ea6ab0"
+    }
+  ]
+}

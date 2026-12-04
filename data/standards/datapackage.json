@@ -1,0 +1,128 @@
+{
+  "name": "sansad-data-popolo-observations",
+  "resources": [
+    {
+      "format": "csv",
+      "name": "persons",
+      "path": "persons.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "id"
+      }
+    },
+    {
+      "format": "csv",
+      "name": "organizations",
+      "path": "organizations.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "classification",
+            "type": "string"
+          },
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "id"
+      }
+    },
+    {
+      "format": "csv",
+      "name": "areas",
+      "path": "areas.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "classification",
+            "type": "string"
+          },
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "name",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "id"
+      }
+    },
+    {
+      "format": "csv",
+      "name": "posts",
+      "path": "posts.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "area_id",
+            "type": "string"
+          },
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "label",
+            "type": "string"
+          },
+          {
+            "name": "organization_id",
+            "type": "string"
+          },
+          {
+            "name": "role",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "id"
+      }
+    },
+    {
+      "format": "csv",
+      "name": "memberships",
+      "path": "memberships.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "organization_id",
+            "type": "string"
+          },
+          {
+            "name": "person_id",
+            "type": "string"
+          },
+          {
+            "name": "post_id",
+            "type": "string"
+          },
+          {
+            "name": "role",
+            "type": "string"
+          }
+        ],
+        "primaryKey": "id"
+      }
+    }
+  ],
+  "title": "Sansad Data provisional representative observations"
+}
