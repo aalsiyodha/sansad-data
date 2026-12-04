@@ -33,5 +33,10 @@ def main():
         result["sources"]=sources;result["status"]="review_candidate";result["license"]="Derived geometry lookup: source-specific terms apply; electoral base CC BY-SA 2.5 India"
         result["quality"]={"pins":len(result["pins"]),"seats":len(result["seats"]),"unmatched":sum(not x["matches"] for x in result["pins"].values()),"ambiguous":sum(x["ambiguous"] for x in result["pins"].values())}
         write_json(ROOT/"review/pincode-index.json",result)
+        if len(result["pins"])<19000 or len(result["seats"])!=543 or result["quality"]["unmatched"]>20:raise ValueError("Geography coverage guard")
+        # Publish as approximate research geometry only, not a certified mapping.
+        result["status"]="experimental_approximate"
+        result["independently_verified"]=False
+        write_json(ROOT/"data/pincode-index.json",result)
         print(result["quality"])
 if __name__=="__main__":main()

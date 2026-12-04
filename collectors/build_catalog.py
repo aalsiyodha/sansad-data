@@ -31,6 +31,7 @@ def build(root=ROOT):
                 obj=json.loads(p.read_text(encoding='utf-8'))
                 count=len(obj['members']) if id=='members' else len(obj) if isinstance(obj,list) else len(obj['pins']) if id=='pincode-index' else len(obj['records']) if id=='public-contacts' else None
             entry.update(status='published_snapshot',records=count,bytes=p.stat().st_size,sha256=h.hexdigest())
+            if id=='pincode-index': entry.update(quality_status='experimental_approximate',independently_verified=False,license='Derived from GODL India postal data and DataMeet CC BY-SA 2.5 India electoral base; Unlicense supplements; see embedded sources')
         entries.append(entry)
     return dict(catalog_version='0.2',identity_status='provisional',datasets=entries,roster_status=json.loads((data/'status.json').read_text()) if (data/'status.json').exists() else None,download_policy='Resolve relative paths against the same Git commit as this catalog; main is discovery only.')
 def main():

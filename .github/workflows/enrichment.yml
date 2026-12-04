@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   profiles:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
@@ -22,8 +22,12 @@ jobs:
           python-version: '3.12'
       - run: python -m collectors.build_profiles
       - run: pip install jsonschema==4.25.1 playwright==1.55.0
-      - run: python -m playwright install --with-deps chromium
+      - name: Install browser
+        id: browser
+        continue-on-error: true
+        run: python -m playwright install --with-deps chromium
       - name: Collect public correspondence
+        if: steps.browser.outcome == 'success'
         id: contacts
         continue-on-error: true
         run: python -m collectors.contacts
