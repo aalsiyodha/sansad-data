@@ -24,11 +24,14 @@ def main():
     members=[]
     for house,file,minimum in [("LS","lok-sabha-members.csv",480),("RS","rajya-sabha-members.csv",210)]:
         request=urllib.request.Request(BASE+file,headers={"User-Agent":"SansadConnect/1.0 (public civic directory)"})
-        with urllib.request.urlopen(request,timeout=45) as response: raw=response.read(10_000_000).decode("utf-8-sig")
+        with urllib.request.urlopen(request,timeout=45) as response: raw=response.read(10_000_001)
+        if len(raw)>10_000_000: raise ValueError("Source exceeds limit")
+        raw=raw.decode("utf-8-sig")
         rows=parse(raw,house)
         keys={(r["name"].casefold(),r["state"].casefold()) for r in rows}
         if len(rows)!=len(keys) or not minimum<=len(rows)<= (543 if house=="LS" else 245):
             raise ValueError(f"{house}: unexpected or duplicate records: {len(rows)}")
+        for row in rows: row['retrieved_url']=BASE+file
         members.extend(rows)
     members.sort(key=lambda r:(r["house"],r["name"].casefold()))
     data=ROOT/"data"
