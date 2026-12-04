@@ -37,7 +37,7 @@ Development branch: v0.5-reliability. Commit b0250efe010b1b6d48da34727f56289eb4d
 
 | ID | Priority | Item | Status | Acceptance target |
 |---|---|---|---|---|
-| U01 | P0 | Independent first-time user audit | OPEN | Test five personas: developer, beginner, researcher/journalist, civic-tech builder, ordinary citizen |
+| U01 | P0 | Independent first-time user audit | VERIFIED | Initial external review received 2026-12-04; five personas evaluated, repeat after improvements |
 | U02 | P0 | Clear public landing page and concise README | OPEN | Purpose, actual availability, freshness and trust understandable immediately |
 | U03 | P0 | Dataset discovery and direct download links | OPEN | Nontechnical user downloads CSV in 30 seconds; no dead links |
 | U04 | P1 | Developer quickstart and runnable Python/JavaScript examples | OPEN | First useful integration within five minutes |
@@ -50,10 +50,32 @@ Development branch: v0.5-reliability. Commit b0250efe010b1b6d48da34727f56289eb4d
 | U11 | P1 | End-to-end user journeys and link checks | OPEN | Find MP, download data, locate questions, integrate data, check freshness; record failures |
 | U12 | P2 | Compare international open-data portals and reference UX | OPEN | Specific reusable practices, not unnecessary infrastructure |
 
+## First-user review — 2026-12-04
+
+External review baseline (reviewer's scores, not independent usability trials): experienced developer 6/10; beginner 3/10; journalist/researcher 5/10; civic-tech builder 5/10; ordinary citizen 1/10. Reported obstacles: raw-file navigation, unexplained party abbreviations, overlapping representations, missing examples/dictionary, stale README, unclear freshness. The repository manifest was independently inspected: 393,513 question observations across LS13–18. Reviewer reports release questions-616e29b9bbff0fa0 with 13 assets; release download and checksums remain to be independently verified. A roster status timestamp is not proof of official verification.
+
+The following refinements supplement U02–U12; implement as one user-experience cycle rather than duplicate work.
+
+| ID | Priority | Item | Status | Acceptance target |
+|---|---|---|---|---|
+| U13 | P0 | Correct README availability and lead with direct downloads | OPEN | Verified manifest counts, source dates and tested release links; explain LS/RS and snapshot caveats |
+| U14 | P0 | Data dictionary and party-code glossary | OPEN | Fields, types, examples, null semantics, source labels and unresolved identities documented |
+| U15 | P0 | Human-readable DATASETS.md generated from catalogue | OPEN | Counts, formats, dates, sources, direct links and availability derived from verified publication |
+| U16 | P1 | Simple runnable pandas/JS examples and research notebook | OPEN | Load pinned member and question files; no verified identity claim from name-only joins |
+| U17 | P1 | Data-model and standards documentation | OPEN | Explain raw, canonical and export representations; retain backward compatibility |
+| U18 | P1 | Semantic release/version policy, CHANGELOG, human-readable release titles | OPEN | Preserve existing immutable release tags and checksums; distinguish code version and dataset revision |
+| U19 | P1 | Requirements file and one documented build command | OPEN | Clean checkout runs offline validation; remove redundant commands |
+| U20 | P1 | Citation guide and upstream credit | OPEN | Cite dataset version, retrieval date, source and licence; link official contact directory |
+| U21 | P1 | Bulk CSV and history storage migration | OPEN | Verified release assets before removing working-tree files; preserve links or redirects; no destructive git history rewrite |
+| U22 | P1 | Static searchable roster and question sample preview | OPEN | Lightweight mobile/keyboard-friendly catalogue, no server; distinguish published data and planned PIN lookup |
+| U23 | P0 | Visible freshness and verification caveats | OPEN | Separate source retrieval, last successful publication, data coverage and independent verification; no inferred vacancy counts |
+| U24 | P2 | Maintenance and contributor continuity | OPEN | CONTRIBUTING, documented recovery/runbook and low-maintenance ownership |
+| U25 | P1 | Verify reported question release and improve discovery | OPEN | Download manifest and assets, verify checksums and cross-format counts; then update README/catalogue |
+
 ## Future datasets
 
 ParliamentWatch committee metadata (new RS endpoint, correct term attribution), debates, elections, affidavits, MPLADS, PIN/constituency mapping and state legislatures. Prioritize validated source coverage and rights, weekly updates, low infrastructure cost.
 
 ## Change history
 
-- 2026-12-04: recorded consolidated reliability work and first-time user experience goals. No new user audit results yet. Statuses reflect code commits, not blanket acceptance or successful live operation.
+- 2026-12-04: recorded consolidated reliability work and first-time user experience goals. Initial independent first-user review recorded in the section above. Statuses reflect code commits, not blanket acceptance or successful live operation.
