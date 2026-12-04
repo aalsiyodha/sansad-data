@@ -1,44 +1,72 @@
+<div align="center">
+
 # Sansad Data
 
-Open, independent and non-partisan parliamentary data for India. Download public data, explore it in a spreadsheet, or build applications with it.
+**Open data infrastructure for Indian democracy.**
+
+One repository. Connected datasets. Independent applications.
+
+[Browse datasets](DATASETS.md) · [Start building](docs/integration.md) · [Documentation](docs/README.md) · [हिन्दी](README.hi.md)
+
+[![Code: MIT](https://img.shields.io/badge/code-MIT-24756b)](LICENSE)
+[![Data catalogue](https://img.shields.io/badge/data-CSV%20%7C%20JSON%20%7C%20Parquet-315b83)](data/catalog.json)
+[![Workflows](https://img.shields.io/badge/updates-workflow%20status-64748b)](https://github.com/aalsiyodha/sansad-data/actions)
+
+</div>
+
+---
+
+Sansad Data brings fragmented Indian parliamentary records into documented, reusable datasets. Built for researchers, journalists, civic organisations and developers. No account, API key or hosted database required.
 
 ## Download data
 
-| Dataset | Coverage | Download |
-|---|---|---|
-| Members of Parliament | 781 source-reported records: 540 Lok Sabha, 241 Rajya Sabha | [CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/members.csv) · [JSON](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/members.json) |
-| Lok Sabha questions | 393,513 metadata records, 13th–18th Lok Sabha | [CSV files and manifest](data/external/knowmoreindia/questions/) · [Bulk releases](https://github.com/aalsiyodha/sansad-data/releases) |
-| LS18 member snapshot | 545 upstream records, including former members | [CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/external/knowmoreindia/members_ls18.csv) |
+| Dataset | Coverage at last documented publication | Download |
+|---|---:|---|
+| Parliamentary directory | 781 source-reported records | [CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/members.csv) · [JSON](data/members.json) |
+| Lok Sabha profiles | 545 source profiles and portrait references | [CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/member-profiles.csv) · [JSON](data/member-profiles.json) |
+| Historical terms | 1,095 reported term observations | [JSON](data/historical-memberships.json) |
+| Postal constituency mapping | 19,312 PINs; approximate 2024 boundary reference | [JSON](data/pincode-index.json) · [Method](docs/pincode.md) |
+| Parliamentary questions | 393,513 metadata observations, LS13–18 | [Term files](data/external/knowmoreindia/questions/) · [Bulk releases](https://github.com/aalsiyodha/sansad-data/releases) |
+| Legislative relationships | Institutions, terms and boundary editions | [JSON](data/legislative-model.json) · [Model](docs/legislative-versions.md) |
+| Licensed image archive | Partial; 2 images in first release | [Portrait release](https://github.com/aalsiyodha/sansad-data/releases/tag/portraits-43fffd9d387109dd) |
 
-Open CSV files in Excel or LibreOffice. For additional formats and datasets, see [dataset catalogue](DATASETS.md) and [data dictionary](docs/data-dictionary.md).
+**[All datasets and current availability →](DATASETS.md)** · [Machine-readable catalogue](data/catalog.json)
 
-## Member enrichment
-
-[Profile source (LS18)](data/external/knowmoreindia/members_ls18.csv) includes source-reported parliamentary terms, status and portrait URLs. Portrait rights are separate from metadata. Public correspondence and historical member enrichment are separate datasets under development; PIN geography is being built from postal and electoral boundaries. Check the catalogue for actual availability.
-
-See [portrait archive policy](docs/portraits.md) and [legislative versions](docs/legislative-versions.md). Licensed image archives, when published, are in [Releases](https://github.com/aalsiyodha/sansad-data/releases).
-
-## What you should know
-
-The member directory is a source-reported snapshot, not a verified list of current MPs. The 540 Lok Sabha records do not establish that the remaining three seats are vacant. Rajya Sabha members represent states or union territories or are nominated; Lok Sabha-style constituency fields are not applicable. Question participants are source names, not verified links to our person IDs.
-
-The pinned question corpus is historical metadata, not live proceedings. See [coverage and quality](docs/status.md), [source registry](data/external/sources.json) and [citation guidance](CITATION.md).
+Counts above are a documented baseline, not live verification. Use the catalogue for current counts and checksums. Public contacts, comprehensive historical rosters, activity, debates, committees and MPLADS remain incomplete or unpublished unless the catalogue says otherwise.
 
 ## Start building
 
 ```python
 import pandas as pd
-url = "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/members.csv"
-members = pd.read_csv(url)
+
+base = "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/"
+members = pd.read_csv(base + "members.csv")
 print(members.groupby("house").size())
 ```
 
-Use main for discovery; pin the same commit for reproducible downloads. See [examples](examples/), [data model](docs/data-model.md) and [developer contract](docs/developer-contract.md).
+For reproducible applications, resolve a Git commit once and use that revision for every related download. Verify SHA-256 against the catalogue. See the [integration guide](docs/integration.md) and [runnable examples](examples/).
 
-For coding agents: [AGENTS.md](AGENTS.md) · [LLM index](llms.txt) · [single-file documentation](llms-full.txt) · [integration recipes](docs/integration.md).
+## Understand the data
 
-## Updates and contributions
+- **People and membership:** source-reported records, provisional person IDs, historical observations; no automatic name-only joins.
+- **Geography:** versioned electoral boundaries, multiple candidate constituencies per PIN, area overlap rather than voter eligibility.
+- **Parliamentary records:** historical question metadata and official document links; question participants are not verified person IDs.
+- **Trust:** provenance, source terms, measured coverage and explicit unknowns. Missing records are not evidence of vacancies.
 
-Routine collection is weekly; source coverage can lag. [Workflow status](https://github.com/aalsiyodha/sansad-data/actions) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [हिन्दी](README.hi.md).
+[Data dictionary](docs/data-dictionary.md) · [Data model](docs/data-model.md) · [Coverage and quality](docs/status.md) · [Source registry](data/external/sources.json)
 
-Code MIT; original data contributions CC BY 4.0. Third-party data retains applicable terms. See [licensing](LICENSE-DATA.md). Not affiliated with Parliament.
+## Explore the repository
+
+| Folder | Purpose |
+|---|---|
+| [data/](data/) | Published snapshots, source collections, catalogue |
+| [docs/](docs/) | Guides, methodology and maintenance records |
+| [schemas/](schemas/) | Machine-readable validation contracts |
+| [config/](config/) | Institutions, terms and boundary editions |
+| [collectors/](collectors/) | Source ingestion and deterministic exports |
+| [examples/](examples/) | Consumer examples |
+| [tests/](tests/) | Regression tests |
+
+Routine collection is scheduled weekly; source access and publication may lag. [Contribute or report a correction](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Citation](CITATION.md) · [Workflow results](https://github.com/aalsiyodha/sansad-data/actions).
+
+Code MIT. Original data contributions CC BY 4.0; third-party datasets and portraits retain their own terms. [Licensing](LICENSE-DATA.md). Independent, non-partisan, not affiliated with Parliament.

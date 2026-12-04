@@ -6,7 +6,7 @@ Status: OPEN = accepted, not implemented; PARTIAL = some implementation; COMMITT
 
 ## v0.5 reliability
 
-Development branch: v0.5-reliability. Commit b0250efe010b1b6d48da34727f56289eb4d56a2e passed push validation ([run](https://github.com/aalsiyodha/sansad-data/actions/runs/47292574679)). Live collection/publication not established by that run. Main remains v0.4 until promotion.
+Development branch: v0.5-reliability. Commit b0250efe010b1b6d48da34727f56289eb4d56a2e passed push validation ([run](https://github.com/aalsiyodha/sansad-data/actions/runs/47292574679)). Live collection/publication not established by that run. Historical note: main was subsequently promoted to v0.5.1.
 
 | ID | Priority | Item | Status | Acceptance evidence needed |
 |---|---|---|---|---|
@@ -25,7 +25,7 @@ Development branch: v0.5-reliability. Commit b0250efe010b1b6d48da34727f56289eb4d
 | R13 | P2 | Geographic state normalization, boundary vintage and sliver flags | COMMITTED | Licensed real polygons and coverage tests; retain small intersections |
 | R14 | P0 | Pagination and clean rebuild regression tests | COMMITTED | Successful CI; expand HTTP/retry and failure fixtures |
 | R15 | P1 | Weekly workflow integration and safe Git publication | COMMITTED | Manual live refresh on main succeeds |
-| R16 | P0 | v0.5 promotion | OPEN | Review diff, successful CI, explicit live validation and rollback plan |
+| R16 | P0 | v0.5 promotion | PARTIAL | Review diff, successful CI, explicit live validation and rollback plan |
 | R17 | P1 | KMI official member crosswalk, seat universe, controlled state codes | OPEN | Verified joins and coverage; ambiguous records unresolved |
 | R18 | P2 | Full standards conformance, SQLite and Datasette Lite | OPEN | Validate against upstream specifications and assess cost |
 | R19 | P2 | Conditional HTTP requests and dependency lockfiles | OPEN | Test supported endpoints and reproducible installs |
@@ -108,7 +108,7 @@ GitHub Pages is optional, not a dependency or priority. Existing static preview 
 | A05 | P1 | Agent onboarding regression check | OPEN | Fresh agent independently integrates directory and questions without unsupported joins |
 | A06 | P2 | Optional MCP/OpenAPI | DEFERRED | Only introduce if a concrete requirement exceeds static files |
 
-v0.5.1 commit 21fbc7f0ee69031e4a690e1ff96c7eb6023453b5 passed roster, question compile and catalogue preview workflows ([roster](https://github.com/aalsiyodha/sansad-data/actions/runs/47300565193), [questions](https://github.com/aalsiyodha/sansad-data/actions/runs/47300565164), [preview](https://github.com/aalsiyodha/sansad-data/actions/runs/47300565265)). This establishes offline checks only, not live collection or a full bulk release test. Agent documentation changes require new CI. Main promotion remains pending.
+v0.5.1 commit 21fbc7f0ee69031e4a690e1ff96c7eb6023453b5 passed roster, question compile and catalogue preview workflows ([roster](https://github.com/aalsiyodha/sansad-data/actions/runs/47300565193), [questions](https://github.com/aalsiyodha/sansad-data/actions/runs/47300565164), [preview](https://github.com/aalsiyodha/sansad-data/actions/runs/47300565265)). This establishes offline checks only, not live collection or a full bulk release test. Agent documentation changes require new CI. Main subsequently promoted; live source verification remains distinct.
 
 ## v0.6 — reusable member and geography enrichment
 
@@ -118,10 +118,10 @@ v0.5.1 commit 21fbc7f0ee69031e4a690e1ff96c7eb6023453b5 passed roster, question c
 | E02 | P0 | Former MPs and historical memberships | PARTIAL | LS18 source status and terms exported; broader LS/RS historical sources validated; no inference of current email activity |
 | E03 | P0 | Portrait URLs and rights | COMMITTED | Source-pinned LS18 export, counts, correct identity; no image copying without rights |
 | E04 | P0 | PIN-to-constituency polygon intersection | COMMITTED | Candidate build with 543 seats, national postal coverage, current Assam/J&K geometry, source hashes, ambiguity metrics |
-| E05 | P0 | Publish validated reusable PIN dataset and seat crosswalk | OPEN | Reviewed source rights, geographic sample validation, unresolved seat labels flagged; no claim of exact voter eligibility |
+| E05 | P0 | Publish validated reusable PIN dataset and seat crosswalk | PARTIAL | Reviewed source rights, geographic sample validation, unresolved seat labels flagged; no claim of exact voter eligibility |
 | E06 | P1 | Historical contact sources | OPEN | Public correspondence designation and date; distinguish former office, current office and stale listing |
 
-Keep contact observations separate from roster membership; current and former status must be explicit and dated. Consumers must verify source revision. No bulk mobile numbers, residential addresses or unrelated private accounts. Portrait URL references do not convey copyright. Geographic candidate output is review-only until validated.
+Keep contact observations separate from roster membership; current and former status must be explicit and dated. Consumers must verify source revision. No bulk mobile numbers, residential addresses or unrelated private accounts. Portrait URL references do not convey copyright. Approximate geography has subsequently been published with explicit independent-verification caveats.
 
 ## Future datasets
 
@@ -130,3 +130,6 @@ ParliamentWatch committee metadata (new RS endpoint, correct term attribution), 
 ## Change history
 
 - 2026-12-04: recorded consolidated reliability work and first-time user experience goals. Initial independent first-user review recorded in the section above. Statuses reflect code commits, not blanket acceptance or successful live operation.
+
+## Documentation review — 2026-12-04
+Published baseline verified against catalogue: 545 profiles, 1,095 term observations, 19,312 PINs and versioned legislative model. Two licensed portraits published; complete archives, contact coverage and canonical joins remain unresolved. README, documentation index, benchmark location and generated agent reference updated; retain all public dataset paths.

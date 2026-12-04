@@ -11,7 +11,11 @@ No key, server, framework or repository clone is required. Read the catalogue fi
 | Question keyword search | per-term CSV or release questions.parquet | Subject metadata, not full text; use official document links |
 | Ministry trends | question CSV/Parquet/DuckDB | Duplicate source observations retained; report counting policy |
 | MP-level question attribution | Not supported reliably | names in members field are not verified IDs |
-| PIN-to-MP, voting, attendance, MPLADS | Not published unless catalogue explicitly establishes availability | Never guess or promise planned functionality |
+| Profiles and portraits | data/member-profiles.json; licensed portrait releases | Source member IDs; URL references are not redistribution permission |
+| Historical terms | data/historical-memberships.json | Partial term observations; earlier party/seat unknown |
+| PIN candidates | data/pincode-index.json | Approximate overlap, multiple candidates; no verified seat-to-person join |
+| Legislative versions | data/legislative-model.json | Configured institutions/terms; reservation and lineage initially empty |
+| Contacts, voting, attendance, MPLADS | Check catalogue availability | Never guess or promise planned functionality |
 
 ## Minimal pinned consumer
 ```python

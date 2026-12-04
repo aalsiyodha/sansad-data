@@ -1,0 +1,21 @@
+# Documentation
+
+## Use the data
+- [Integration guide](integration.md) — pinned downloads, dataset selection and examples.
+- [Data dictionary](data-dictionary.md) — field meanings, nulls and identifiers.
+- [Data model](data-model.md) — relationships and source observations.
+- [Coverage and quality](status.md) — published versus verified data.
+- [Dataset catalogue](../DATASETS.md) — measured availability.
+
+## Methodology
+- [Legislative versions](legislative-versions.md) — delimitation, historical seats and future institutions.
+- [PIN geography](pincode.md) — approximate overlap and boundary editions.
+- [Portraits](portraits.md) — reuse rights, image evidence and archives.
+- [Benchmarks](quality/benchmarks.md) — evaluation methodology, not measured rankings.
+
+## Maintain the project
+- [Developer contract](developer-contract.md)
+- [Update register](update-register.md)
+- [Contributing](../CONTRIBUTING.md)
+- [Agent instructions](../AGENTS.md) · [LLM index](../llms.txt) · [Full reference](../llms-full.txt)
+- [Licensing](../LICENSE-DATA.md) · [Citation](../CITATION.md)

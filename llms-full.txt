@@ -30,7 +30,14 @@ Generated from repository documentation; no live data claims. Read the catalogue
 - [Citation](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/CITATION.md)
 - [Licence](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/LICENSE-DATA.md)
 
-Main URLs are discovery references. Pin a common publication commit for reproducibility. No supported PIN lookup or verified question-to-person join; do not invent one.
+## Enrichment
+- [Member profiles](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/member-profiles.json): source-scoped biographies and portrait URLs.
+- [Historical terms](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/historical-memberships.json): partial reported term observations.
+- [PIN mapping](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/pincode-index.json): approximate overlap; see [method](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/pincode.md).
+- [Legislative model](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/legislative-model.json): versioned institutional model.
+- [Portrait policy](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/portraits.md): partial archive and rights.
+
+Main URLs are discovery references. Pin a common publication commit. No verified question-to-person or PIN-to-person join. Check catalogue before relying on any dataset.
 
 ## File: AGENTS.md
 
@@ -45,11 +52,14 @@ Read README.md, llms.txt and docs/integration.md. For consuming data, read data/
 - For directory apps use data/members.csv or the members array in data/members.json. For stable person relationships use people.json, membership-observations.json, parties.json and constituencies.json at the same revision. Use identifiers.csv only if available; inspect namespace and review_status.
 - Questions: use per-term CSVs or verify a release manifest before using Parquet or DuckDB. Source participant names are not canonical person IDs. Never join by name alone or claim verified MP-level attribution.
 - Read status.json and quality.json. Distinguish retrieval, source coverage, publication and verification; import date does not establish current membership. Missing records are not zero or proof of vacancies.
-- Preserve source labels, nulls, licence and attribution. No inferred personal information, rankings or unsupported PIN-to-MP mapping.
+- Preserve source labels, nulls, licence and attribution. No inferred personal information or rankings. PIN index is published as approximate geography; use all candidates, no verified seat-to-person join. Read docs/pincode.md and docs/legislative-versions.md.
 
 ## Contributor rules
-Keep existing IDs and paths compatible. Separate raw source collection, reconciliation, canonical promotion and validation. Never overwrite last good published data on failure. No force push, automatic fuzzy identity merge, or new paid infrastructure. Routine updates weekly. Do not copy personal contact fields into published snapshots.
+Keep existing IDs and paths compatible. Separate raw source collection, reconciliation, canonical promotion and validation. Never overwrite last good published data on failure. No force push, automatic fuzzy identity merge, or new paid infrastructure. Routine updates weekly. Do not aggregate personal mobile numbers, residential addresses or unrelated private contact fields. Public correspondence data requires explicit source designation, identity evidence and date.
 Run python -m pip install -r requirements.txt; python -m unittest discover -s tests; python collectors/build_all.py in a disposable checkout. Update docs/update-register.md with changes and evidence; distinguish committed, tested and live. Do not run live collectors merely to answer a consumer question.
+
+## Enrichment
+Use member-profiles.json and historical-memberships.json for source-scoped observations; person_id may be null. Licensed portrait releases are partial, and original portrait URLs do not grant reuse rights. Use legislative-model.json for versioned institutions/terms; future MLA collection is not enabled. Read docs/README.md for navigation.
 
 ## Repository map
 data/ published snapshots, catalog and provenance; schemas/ validation contracts; examples/ runnable consumers; docs/ semantics and policies; collectors/ ingestion and exports; tests/ regression fixtures; .github/workflows/ automation. site/ is optional preview tooling, not an integration dependency.
@@ -69,7 +79,11 @@ No key, server, framework or repository clone is required. Read the catalogue fi
 | Question keyword search | per-term CSV or release questions.parquet | Subject metadata, not full text; use official document links |
 | Ministry trends | question CSV/Parquet/DuckDB | Duplicate source observations retained; report counting policy |
 | MP-level question attribution | Not supported reliably | names in members field are not verified IDs |
-| PIN-to-MP, voting, attendance, MPLADS | Not published unless catalogue explicitly establishes availability | Never guess or promise planned functionality |
+| Profiles and portraits | data/member-profiles.json; licensed portrait releases | Source member IDs; URL references are not redistribution permission |
+| Historical terms | data/historical-memberships.json | Partial term observations; earlier party/seat unknown |
+| PIN candidates | data/pincode-index.json | Approximate overlap, multiple candidates; no verified seat-to-person join |
+| Legislative versions | data/legislative-model.json | Configured institutions/terms; reservation and lineage initially empty |
+| Contacts, voting, attendance, MPLADS | Check catalogue availability | Never guess or promise planned functionality |
 
 ## Minimal pinned consumer
 ```python
@@ -132,15 +146,21 @@ Composite source key: lok_sabha, session, type, question_no. Duplicates are reta
 
 people: id, name, identity_status, identifiers, provenance. parties: id, label, status. constituencies: id, name, state, status. membership-observations: id, person_id, party_id, constituency_id (nullable), house, state, observed_on, term_start/end (nullable), status, provenance. Observed date is not term start. identifiers: person_id, namespace, external_id, review_status, evidence_url. See the JSON Schema and data-model.md. Null means unknown; blank CSV may mean unavailable or not applicable as described above.
 
+## Enrichment and geography
+Profiles: source_member_id, namespace, name, house, state, constituency, party, party_short, source_status, reported_terms, qualification, profession, other_professions, portrait_url, portrait_rights, source, source_blob_sha, person_id (nullable). gender_source_reported may be absent in older exports. Historical membership rows retain source ID and term; earlier party and constituency are null rather than inferred. PIN index: boundary_edition_id, boundary_vintage, sources, pins, seats, quality, independently_verified. Each PIN contains matches (id, fraction), coverage, possible_sliver and ambiguous. See pincode.md. Legislative model groups institutions, terms, boundary editions, memberships, seat_versions, gender_observations, reservation_observations and boundary_lineage. Empty collections do not establish absence of real-world attributes.
+
 ## File: docs/data-model.md
 
 # Data model
 
 Use members.csv for simple directory lookup; members.json is its source snapshot with metadata. people.json describes provisional people; membership-observations.json links people, parties and seats at an observed date. Parties and constituency IDs are source-label identifiers, not official codes. identifiers.csv records the namespace and review status of crosswalks. Source-specific snapshots are collected separately before canonical promotion. Standards projections under data/standards are alternative formats, not independent evidence.
 
-Question files retain upstream observations and duplicate keys. The question participant view splits source names; person IDs remain null until evidence supports reconciliation. Do not join by name alone.
+Question files retain upstream observations and duplicate keys. Question participant names remain source text; a verified participant-to-person join is not published. Do not join by name alone.
 
 Popolo models people and memberships; DCAT describes datasets; PROV-O describes provenance; Frictionless packages tabular data. These exports are partial profiles, not certified conformance. Preserve existing paths and IDs. See developer-contract.md for full engineering policy.
+
+## Versioned extension
+See [legislative versions](legislative-versions.md) and data/legislative-model.json. Institutions and terms are configured separately; legacy IDs remain compatible. Profiles and historical term observations use source IDs, not verified crosswalks. Gender observations may be absent. Reservation and lineage arrays are initially empty. PIN indices are edition-specific and approximate; do not equate seat labels with verified identity joins.
 
 ## File: docs/status.md
 
@@ -154,6 +174,41 @@ Popolo models people and memberships; DCAT describes datasets; PROV-O describes 
 - [Update register](update-register.md) — acceptance evidence and remaining work.
 
 Do not equate missing seats with vacancies, missing data with zero, or an import timestamp with source freshness. Official directories: https://sansad.in/ls/members and https://sansad.in/rs/members. Upstream question browsing: https://knowmoreindia.com/.
+
+## Published enrichment baseline (2026-12-04)
+- 545 LS18 profiles and portrait references; 1,095 reported historical term observations, not complete historical rosters.
+- 19,312 PINs, 543 approximate seat polygons; 10,656 ambiguous including four unmatched. [Geography method](pincode.md).
+- Versioned legislative projection published; reservation/lineage data and verified seat crosswalks incomplete.
+- First licensed portrait archive: two actual images ([run](https://github.com/aalsiyodha/sansad-data/actions/runs/47310025260), [release](https://github.com/aalsiyodha/sansad-data/releases/tag/portraits-43fffd9d387109dd)). Not full MP coverage.
+- Public contacts, comprehensive former MPs, activity, debates, MPLADS and committee reports not published at reviewed revision. Check catalogue for changes.
+
+## File: docs/legislative-versions.md
+
+# Legislative versions
+The configuration separates institutions, terms and boundary editions. Add a state assembly with its own jurisdiction, institution ID and term; its collector and publication remain separate until explicitly enabled. Existing LS/RS compatibility snapshots remain unchanged. Seat counts are configured for the active edition, not constitutional constants. Future transitions require reviewed configuration, not automatic inference.
+ 
+A seat version is scoped to institution and boundary edition. Archive each PIN index under data/geography/<edition-id>/; never overwrite an earlier edition to represent new boundaries. The current convenience index remains available. Boundary dates may be null until an authoritative order is known. A lineage record should link predecessor/successor seat versions with evidence, dates, and optional overlap; many-to-many is allowed. Reservation observations belong to a seat version and effective interval, not a person; unknown is distinct from unreserved. Gender is a source-reported observation, never inferred from name or portrait. No cross-source person joins without evidence. Existing provisional person IDs are retained; reviewed crosswalks are still needed.
+ 
+The legislative-model projection includes institutions, terms, legacy membership observations, seat versions when available, and source-reported gender. Reservation and lineage collections are initially empty. The legacy roster importer is national only; future state collectors must be added separately.
+
+## File: docs/pincode.md
+
+# PIN-to-constituency mapping
+
+The [published index](../data/pincode-index.json) covers 19,312 PINs and 543 electoral seat polygons in the approximate 2024 community reference. The [versioned copy](../data/geography/in-pc-2024-reference/pincode-index.json) preserves the edition. First computation: 10,656 ambiguous including four unmatched; 8,656 single-candidate complete under the engine's criteria. Not independently verified.
+
+For each six-digit string PIN, read pins[pin].matches, then resolve each match.id in seats. fraction is intersection area divided by postal polygon area, not population or probability. Keep every candidate including slivers; never silently select a winner. coverage can differ from 1 because of gaps or overlaps. Missing and unmatched are distinct. The seat IDs are edition-scoped source keys, not canonical constituency identifiers. Verify actual electoral constituency via https://electoralsearch.eci.gov.in/.
+
+Sources: Government Open Data License India postal boundaries and 2024 community electoral reference (DataMeet CC BY-SA 2.5 India base, Unlicense supplements), via https://github.com/yashveeeeeeer/india-geodata. Source hashes are embedded. The edition includes Assam 2023 and J&K 2022 updates; small-area accuracy is not certified.
+
+Build: see collectors/build_geography.py and config/legislatures.json. Future editions require reviewed sources and configured seat counts. Browser location lookup needs point-in-polygon against compatible boundaries; no published coordinate API is asserted. No DIGIPIN dependency.
+
+## File: docs/portraits.md
+
+# Portrait archive
+Official portrait references are provided in member-profiles.json and member-profiles.csv. Digital Sansad copyright policy (https://sansad.in/ls/privacyPolicy) requires reproduction permission. Until permission is established, do not mirror those originals as an open archive. The independent Commons archive checks per-file reuse terms, rejects potentially conflicting Parliament-source claims, and matches parliamentary role, name and exact birth date against the source roster. Missing identities or licenses remain unresolved. The archive includes actual image bytes, source page, author, license, hashes and identity evidence; releases are content-addressed. Coverage is partial and may change. Current Rajya Sabha portrait coverage requires a reliable identity crosswalk.
+
+First archive: [portraits-43fffd9d387109dd](https://github.com/aalsiyodha/sansad-data/releases/tag/portraits-43fffd9d387109dd), two images; 519 unresolved identities and 19 no approved download among processed entries. See [run](https://github.com/aalsiyodha/sansad-data/actions/runs/47310025260). Do not confuse 545 URL references with downloaded images.
 
 ## File: CITATION.md
 

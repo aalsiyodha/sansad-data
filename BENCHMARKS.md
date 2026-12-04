@@ -1,14 +1,3 @@
-# Benchmark plan
-No comparative superiority is claimed until measured against compatible datasets and dates.
+# Benchmarks
 
-| Metric | Method |
-|---|---|
-| Current coverage | Match official roster at a stated date by verified member ID |
-| Identity accuracy | Audit cross-house and alternate-name matches; report false merges and splits |
-| Freshness | Measure lag from documented membership changes to published corrections |
-| Provenance | Fraction of fields with traceable record-level source |
-| Geography | Sample PIN intersections against current electoral boundaries; report ambiguous and unmatched cases |
-| Interoperability | Count verified joins to external identifiers |
-| Historical completeness | Measure known terms against official rosters by session |
-
-References to evaluate: ParlParse, OpenSansad, Know More India, SansadSaar, Open States. Compare only like-for-like scope and license-compatible data. Current quality reports measure imported rows, not verified coverage.
+The benchmark methodology is now in [docs/quality/benchmarks.md](docs/quality/benchmarks.md). This compatibility link preserves existing references.
