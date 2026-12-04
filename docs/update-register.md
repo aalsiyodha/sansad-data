@@ -110,6 +110,19 @@ GitHub Pages is optional, not a dependency or priority. Existing static preview 
 
 v0.5.1 commit 21fbc7f0ee69031e4a690e1ff96c7eb6023453b5 passed roster, question compile and catalogue preview workflows ([roster](https://github.com/aalsiyodha/sansad-data/actions/runs/47300565193), [questions](https://github.com/aalsiyodha/sansad-data/actions/runs/47300565164), [preview](https://github.com/aalsiyodha/sansad-data/actions/runs/47300565265)). This establishes offline checks only, not live collection or a full bulk release test. Agent documentation changes require new CI. Main promotion remains pending.
 
+## v0.6 — reusable member and geography enrichment
+
+| ID | Priority | Item | Status | Acceptance evidence |
+|---|---|---|---|---|
+| E01 | P0 | Publicly designated parliamentary and non-government correspondence addresses | COMMITTED | Successful official listing collection, unique identity matching, per-address provenance; no guessed or private addresses |
+| E02 | P0 | Former MPs and historical memberships | PARTIAL | LS18 source status and terms exported; broader LS/RS historical sources validated; no inference of current email activity |
+| E03 | P0 | Portrait URLs and rights | COMMITTED | Source-pinned LS18 export, counts, correct identity; no image copying without rights |
+| E04 | P0 | PIN-to-constituency polygon intersection | COMMITTED | Candidate build with 543 seats, national postal coverage, current Assam/J&K geometry, source hashes, ambiguity metrics |
+| E05 | P0 | Publish validated reusable PIN dataset and seat crosswalk | OPEN | Reviewed source rights, geographic sample validation, unresolved seat labels flagged; no claim of exact voter eligibility |
+| E06 | P1 | Historical contact sources | OPEN | Public correspondence designation and date; distinguish former office, current office and stale listing |
+
+Keep contact observations separate from roster membership; current and former status must be explicit and dated. Consumers must verify source revision. No bulk mobile numbers, residential addresses or unrelated private accounts. Portrait URL references do not convey copyright. Geographic candidate output is review-only until validated.
+
 ## Future datasets
 
 ParliamentWatch committee metadata (new RS endpoint, correct term attribution), debates, elections, affidavits, MPLADS, PIN/constituency mapping and state legislatures. Prioritize validated source coverage and rights, weekly updates, low infrastructure cost.

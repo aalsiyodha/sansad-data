@@ -14,6 +14,7 @@ def build(root=ROOT):
     specs += [('standards-'+n,'standards/'+n+'.csv','csv','Sansad Data projection','See source terms') for n in ('persons','organizations','areas','posts','memberships','identifiers')]
     specs += [('standards-'+n,'standards/'+n+'.json','json','Sansad Data projection','See source terms') for n in ('popolo','membership-provenance','datapackage')]
     specs += [('standards-provenance','standards/provenance.jsonld','jsonld','Sansad Data projection','See source terms')]
+    specs += [('member-profiles','member-profiles.json','json','Know More India; Digital Sansad portrait references','CC-BY-4.0 metadata; image rights separate'),('member-profiles-csv','member-profiles.csv','csv','Know More India; Digital Sansad portrait references','CC-BY-4.0 metadata; image rights separate'),('public-contacts','contacts.json','json','Digital Sansad public correspondence directory','See source terms')]
     entries=[]
     for id,rel,fmt,source,license in specs:
         p=data/rel
@@ -28,7 +29,7 @@ def build(root=ROOT):
                 with p.open(encoding='utf-8') as f: count=sum(bool(line.strip()) for line in f)
             else:
                 obj=json.loads(p.read_text(encoding='utf-8'))
-                count=len(obj['members']) if id=='members' else len(obj) if isinstance(obj,list) else len(obj['pins']) if id=='pincode-index' else None
+                count=len(obj['members']) if id=='members' else len(obj) if isinstance(obj,list) else len(obj['pins']) if id=='pincode-index' else len(obj['records']) if id=='public-contacts' else None
             entry.update(status='published_snapshot',records=count,bytes=p.stat().st_size,sha256=h.hexdigest())
         entries.append(entry)
     return dict(catalog_version='0.2',identity_status='provisional',datasets=entries,roster_status=json.loads((data/'status.json').read_text()) if (data/'status.json').exists() else None,download_policy='Resolve relative paths against the same Git commit as this catalog; main is discovery only.')

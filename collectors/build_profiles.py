@@ -21,6 +21,6 @@ def build(root=ROOT):
             records.append(dict(source_member_id=mid,namespace="knowmoreindia-ls-member-no",name=r["name"],house="LS",state=r["state"],constituency=r["constituency"],party=r["party"],party_short=r["party_short"],source_status=r["status"],reported_terms=terms,portrait_url=photo or None,portrait_rights="source URL only; reuse rights not established",source="https://github.com/knowmoreindia/parliament-questions-data",source_blob_sha=blob,person_id=None))
     write_json(root/"data/member-profiles.json",records)
     fields=["source_member_id","namespace","name","house","state","constituency","party","party_short","source_status","reported_terms","portrait_url","portrait_rights","source","source_blob_sha","person_id"]
-    write_csv(root/"data/member-profiles.csv",fields,[dict(r,reported_terms=";".join(map(str,r["reported_terms"]))) for r in records])
+    write_csv(root/"data/member-profiles.csv",[dict(r,reported_terms=";".join(map(str,r["reported_terms"]))) for r in records],fields)
     print("Profile observations",len(records),"portraits",sum(bool(r["portrait_url"]) for r in records))
 if __name__=="__main__":build()

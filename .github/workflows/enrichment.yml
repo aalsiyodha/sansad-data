@@ -1,0 +1,46 @@
+name: Publish member enrichment
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * 1'
+  push:
+    branches: [main]
+    paths: ['collectors/build_profiles.py','collectors/contacts.py','.github/workflows/enrichment.yml']
+permissions:
+  contents: write
+concurrency:
+  group: sansad-data-publication
+  cancel-in-progress: false
+jobs:
+  profiles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m collectors.build_profiles
+      - run: pip install jsonschema==4.25.1 playwright==1.55.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Collect public correspondence
+        id: contacts
+        continue-on-error: true
+        run: python -m collectors.contacts
+      - run: python collectors/build_catalog.py
+      - run: python collectors/validate_catalog.py
+      - run: python collectors/build_portal.py
+      - name: Publish validated enrichment
+        run: |
+          set -euo pipefail
+          git config user.name sansad-data-bot
+          git config user.email sansad-data-bot@users.noreply.github.com
+          git add data/member-profiles.json data/member-profiles.csv data/catalog.json DATASETS.md
+          if test -f data/contacts.json; then git add data/contacts.json; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish validated member enrichment"
+          git push origin HEAD:main
+      - name: Report contact collection failure
+        if: steps.contacts.outcome == 'failure'
+        run: |
+          echo "::warning::Public contacts unavailable; prior snapshot preserved."
