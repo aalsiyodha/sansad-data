@@ -37,6 +37,11 @@ Use main for discovery; pin the publication commit for reproducibility.
 | member-profiles | 545 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/member-profiles.json) |
 | member-profiles-csv | 545 | csv | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/member-profiles.csv) |
 | public-contacts | — | json | not_published | — |
+| historical-memberships | 1095 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/historical-memberships.json) |
+| activity-ls | — | csv | not_published | — |
+| debates-ls18 | — | csv | not_published | — |
+| mplads | — | csv | not_published | — |
+| committee-reports | — | json | not_published | — |
 
 ## Question coverage
 

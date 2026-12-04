@@ -391,6 +391,58 @@
       "schema_version": "0.1",
       "status": "not_published",
       "records": null
+    },
+    {
+      "id": "historical-memberships",
+      "path": "data/historical-memberships.json",
+      "format": "json",
+      "source": "Know More India reported Lok Sabha terms",
+      "license": "CC-BY-4.0",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 1095,
+      "bytes": 442440,
+      "sha256": "9b300354505841d8b65b0e994b48223cc251a9a73ea921a258dbd644083ad2ab"
+    },
+    {
+      "id": "activity-ls",
+      "path": "data/external/odbl/activity-ls.csv",
+      "format": "csv",
+      "source": "Vonter; PRS India",
+      "license": "ODbL-1.0",
+      "schema_version": "0.1",
+      "status": "not_published",
+      "records": null
+    },
+    {
+      "id": "debates-ls18",
+      "path": "data/external/odbl/debates-ls18.csv",
+      "format": "csv",
+      "source": "Vonter; PRS India",
+      "license": "ODbL-1.0",
+      "schema_version": "0.1",
+      "status": "not_published",
+      "records": null
+    },
+    {
+      "id": "mplads",
+      "path": "data/external/odbl/mplads.csv",
+      "format": "csv",
+      "source": "Vonter; MPLADS portal",
+      "license": "ODbL-1.0",
+      "schema_version": "0.1",
+      "status": "not_published",
+      "records": null
+    },
+    {
+      "id": "committee-reports",
+      "path": "data/committee-reports.json",
+      "format": "json",
+      "source": "Digital Sansad; Rajya Sabha Secretariat",
+      "license": "See source terms",
+      "schema_version": "0.1",
+      "status": "not_published",
+      "records": null
     }
   ],
   "roster_status": {
