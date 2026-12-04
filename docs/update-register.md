@@ -72,6 +72,29 @@ The following refinements supplement U02–U12; implement as one user-experience
 | U24 | P2 | Maintenance and contributor continuity | OPEN | CONTRIBUTING, documented recovery/runbook and low-maintenance ownership |
 | U25 | P1 | Verify reported question release and improve discovery | OPEN | Download manifest and assets, verify checksums and cross-format counts; then update README/catalogue |
 
+## Second first-user evaluation — 2026-12-04
+
+A second external evaluation (Sansad Data: A First-User Evaluation, PDF, chapters 1–9) reports scores 6/10 developer, 3/10 beginner, 5/10 researcher, 4/10 civic-tech entrepreneur, 2/10 citizen; mean 4/10. Reviewer reports cloning main, running 14 tests successfully and four scripts, downloading release Parquet and querying 393,513 question records. Reported corpus coverage 1999-11-29 through 2026-08-12; LS13–18 end dates respectively 2004-02-05, 2009-02-26, 2014-02-21, 2019-02-13, 2024-02-09, 2026-08-12. These are external test results, not independent release verification by the maintainer. Full v0.5 failure-path testing and record-level accuracy were outside the review's scope. Release asset counts differ between reviewers; verify actual manifest/assets rather than relying on either count.
+
+Most recommendations reinforce U02–U25; do not duplicate implementation. Additional acceptance refinements:
+
+| ID | Priority | Item | Status | Acceptance target |
+|---|---|---|---|---|
+| U26 | P0 | Dataset-specific coverage and freshness | OPEN | Measure min/max source dates and distinguish import, publication, source coverage and independent verification; explicitly flag stale pinned corpus |
+| U27 | P0 | Explain data semantics and blocked joins | OPEN | Explain RS blank constituency, LS seat-count gap without assuming vacancies, complete:false, provisional IDs, starred/unstarred and session fields; state question-to-person attribution unresolved |
+| U28 | P1 | Small browser-preview samples | OPEN | Deterministically generate 100 records per question term; mark as sample, include schema and source revision |
+| U29 | P1 | Three runnable teaching examples | OPEN | Member counts, ministry trends, keyword questions with official PDF links; run against pinned assets in CI, avoid unsupported joins |
+| U30 | P1 | Repository discovery and correction template | OPEN | Appropriate topics, clear About and actual homepage link only after deployment; structured correction issue template |
+| U31 | P1 | Transparent workflow status and measured quality report | OPEN | Explain historical failures without hiding them; link current CI and per-source freshness; quarterly measured quality metrics, not invented verification |
+| U32 | P1 | Machine-readable citation | OPEN | CITATION.cff with accurate project and version metadata, upstream credit and dataset citation instructions |
+| U33 | P2 | Zenodo DOI for stable dataset versions | OPEN | Verify service requirements and rights, archive immutable assets with correct attribution; no DOI claim until minted |
+| U34 | P2 | Hindi introduction and accessible bilingual labels | OPEN | Short README.hi.md and clear links to official Hindi documents; do not promise complete bilingual corpus |
+| U35 | P2 | Browser-based query option | OPEN | Assess Datasette Lite/SQLite export, bandwidth and browser limits; optional, no hosted API dependency |
+| U36 | P1 | Link upstream browsing | OPEN | Verify links to Know More India and official portals; focus Sansad Data on reusable infrastructure rather than duplicating full civic applications |
+| U37 | P3 | Optional all-question archive | DEFERRED | Only add if users need it; avoid redundant release storage when existing Parquet/DuckDB/per-term CSV.gz suffice |
+
+Decision notes: retain stable immutable tags, improve display titles; no name-only attribution; prioritize reliable person crosswalk as P0/P1 even though the review labels enrichment P2. Do not treat roster import date as verified current membership. Avoid claims that every document URL resolves or every party code is expanded without checking. Do not publish arbitrary deadlines, false freshness badges or rerun old failing commits simply to make historical CI look green. Static catalogue and modest roster preview preferred over a competing parliamentary monitoring product. Keep standards documentation separate from user quickstart. No paid infrastructure.
+
 ## Future datasets
 
 ParliamentWatch committee metadata (new RS endpoint, correct term attribution), debates, elections, affidavits, MPLADS, PIN/constituency mapping and state legislatures. Prioritize validated source coverage and rights, weekly updates, low infrastructure cost.
