@@ -20,3 +20,6 @@ Reviewed official person identifiers and crosswalks; electoral boundary IDs; PIN
 
 ## Corrections
 Open an issue with the affected record ID, official source and proposed correction. Do not include private information.
+
+## Developer access
+Start with [the developer contract](docs/developer-contract.md) and generated `data/catalog.json` (available after successful catalog build). Use a pinned commit for reproducibility. See `data/external/sources.json` for candidate sources; registration does not imply import. Data licences apply per collection.
