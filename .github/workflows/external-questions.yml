@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: '43 4 * * 1'
   push:
+    branches: [main]
     paths:
       - '.github/workflows/external-questions.yml'
       - 'collectors/import_external_questions.py'
@@ -15,6 +16,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   import:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -23,7 +25,9 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install duckdb==1.4.3
+      - run: python -m py_compile collectors/import_external_questions.py
       - run: python collectors/import_external_questions.py
+        if: github.event_name != 'push'
       - name: Publish immutable bulk release
         if: github.event_name != 'push'
         env:
@@ -37,6 +41,7 @@ jobs:
             gh release create "$tag" build/questions/* --target "$GITHUB_SHA" --title "Pinned parliamentary questions $tag" --notes "CC BY 4.0 — Know More India, from Digital Sansad. See manifest and licence. Duplicate source observations retained; participant identity links unresolved."
           fi
       - uses: actions/upload-artifact@v4
+        if: github.event_name != 'push'
         with:
           name: validated-question-assets
           path: build/questions/
