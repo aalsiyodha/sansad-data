@@ -1,5 +1,7 @@
 """Publish normalized, provisional identity observations without guessing cross-house matches."""
 import csv, json, pathlib, re, unicodedata, uuid, collections, hashlib, datetime
+try: from .legislatures import check_coverage
+except ImportError: from legislatures import check_coverage
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 NS=uuid.UUID("2144c8b4-3489-49f6-8f41-8b0ce1e2dcf2")
 def canonical(s):
@@ -12,8 +14,7 @@ def normalize(snapshot,registry):
     rows=snapshot["members"]
     stamp=snapshot["updated"]
     datetime.date.fromisoformat(stamp)
-    counts=collections.Counter(r["house"] for r in rows)
-    if set(counts)!={"LS","RS"} or not 480<=counts["LS"]<=543 or not 210<=counts["RS"]<=245: raise ValueError("Unexpected house coverage")
+    counts=check_coverage(rows)
     keys=[identity_key(r) for r in rows]
     if len(set(keys))!=len(keys): raise ValueError("Duplicate source identities")
     people={}; parties={}; observations=[]; seats={}

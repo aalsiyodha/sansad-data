@@ -16,6 +16,9 @@ def build(root=ROOT):
     specs += [('standards-provenance','standards/provenance.jsonld','jsonld','Sansad Data projection','See source terms')]
     specs += [('member-profiles','member-profiles.json','json','Know More India; Digital Sansad portrait references','CC-BY-4.0 metadata; image rights separate'),('member-profiles-csv','member-profiles.csv','csv','Know More India; Digital Sansad portrait references','CC-BY-4.0 metadata; image rights separate'),('public-contacts','contacts.json','json','Digital Sansad public correspondence directory','See source terms')]
     specs += [('historical-memberships','historical-memberships.json','json','Know More India reported Lok Sabha terms','CC-BY-4.0'),('activity-ls','external/odbl/activity-ls.csv','csv','Vonter; PRS India','ODbL-1.0'),('debates-ls18','external/odbl/debates-ls18.csv','csv','Vonter; PRS India','ODbL-1.0'),('mplads','external/odbl/mplads.csv','csv','Vonter; MPLADS portal','ODbL-1.0'),('committee-reports','committee-reports.json','json','Digital Sansad; Rajya Sabha Secretariat','See source terms')]
+    specs += [('legislative-model','legislative-model.json','json','Sansad Data versioned legislative projection','See source terms')]
+    for path in sorted((data/'geography').glob('*/pincode-index.json')):
+        specs.append(('pincode-'+path.parent.name,str(path.relative_to(data)),'json','Versioned approximate boundary intersection','See embedded source terms'))
     entries=[]
     for id,rel,fmt,source,license in specs:
         p=data/rel
@@ -30,9 +33,9 @@ def build(root=ROOT):
                 with p.open(encoding='utf-8') as f: count=sum(bool(line.strip()) for line in f)
             else:
                 obj=json.loads(p.read_text(encoding='utf-8'))
-                count=len(obj['members']) if id=='members' else len(obj) if isinstance(obj,list) else len(obj['pins']) if id=='pincode-index' else len(obj['records']) if id=='public-contacts' else None
+                count=len(obj['members']) if id=='members' else len(obj) if isinstance(obj,list) else len(obj['pins']) if id.startswith('pincode-') else len(obj['records']) if id=='public-contacts' else None
             entry.update(status='published_snapshot',records=count,bytes=p.stat().st_size,sha256=h.hexdigest())
-            if id=='pincode-index': entry.update(quality_status='experimental_approximate',independently_verified=False,license='Derived from GODL India postal data and DataMeet CC BY-SA 2.5 India electoral base; Unlicense supplements; see embedded sources')
+            if id.startswith('pincode-'): entry.update(quality_status='experimental_approximate',independently_verified=False,license='Derived from GODL India postal data and DataMeet CC BY-SA 2.5 India electoral base; Unlicense supplements; see embedded sources')
         entries.append(entry)
     return dict(catalog_version='0.2',identity_status='provisional',datasets=entries,roster_status=json.loads((data/'status.json').read_text()) if (data/'status.json').exists() else None,download_policy='Resolve relative paths against the same Git commit as this catalog; main is discovery only.')
 def main():

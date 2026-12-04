@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "active_roster": [
+    "in-ls-18",
+    "in-rs-continuing"
+  ],
+  "institutions": [
+    {
+      "id": "in-ls",
+      "house": "LS",
+      "level": "national",
+      "jurisdiction": "IN",
+      "kind": "lower_house"
+    },
+    {
+      "id": "in-rs",
+      "house": "RS",
+      "level": "national",
+      "jurisdiction": "IN",
+      "kind": "upper_house"
+    }
+  ],
+  "terms": [
+    {
+      "id": "in-ls-18",
+      "institution_id": "in-ls",
+      "number": 18,
+      "minimum_snapshot_records": 480,
+      "maximum_snapshot_records": 543,
+      "boundary_edition_id": "in-pc-2024-reference"
+    },
+    {
+      "id": "in-rs-continuing",
+      "institution_id": "in-rs",
+      "number": null,
+      "minimum_snapshot_records": 210,
+      "maximum_snapshot_records": 245,
+      "boundary_edition_id": null
+    }
+  ],
+  "boundary_editions": [
+    {
+      "id": "in-pc-2024-reference",
+      "institution_id": "in-ls",
+      "vintage": "2024-community-reference",
+      "expected_seats": 543,
+      "minimum_postal_codes": 19000,
+      "maximum_unmatched_pins": 20,
+      "effective_from": null,
+      "effective_to": null,
+      "status": "approximate_reference",
+      "source": "https://github.com/shijithpk/2024_maps_supplement"
+    }
+  ]
+}

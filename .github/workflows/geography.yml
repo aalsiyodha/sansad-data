@@ -21,6 +21,7 @@ jobs:
       - run: pip install geopandas==1.1.1 pyarrow==21.0.0
       - run: python -m collectors.build_geography
       - run: pip install jsonschema==4.25.1
+      - run: python -m collectors.build_legislative_model
       - run: python collectors/build_catalog.py
       - run: python collectors/validate_catalog.py
       - run: python collectors/build_portal.py
@@ -30,7 +31,7 @@ jobs:
           set -euo pipefail
           git config user.name sansad-data-bot
           git config user.email sansad-data-bot@users.noreply.github.com
-          git add data/pincode-index.json data/catalog.json DATASETS.md
+          git add data/geography/ data/legislative-model.json data/pincode-index.json data/catalog.json DATASETS.md
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Publish experimental postal constituency overlap index"
           git push origin HEAD:main

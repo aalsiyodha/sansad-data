@@ -10,6 +10,7 @@ on:
     branches: [main, v0.5-reliability, v0.5.1]
     paths:
       - 'collectors/**'
+      - 'config/**'
       - 'tests/**'
       - 'schemas/**'
       - 'site/**'
@@ -51,6 +52,7 @@ jobs:
         env:
           RECORD_REFRESH: ${{ github.event_name != 'push' }}
           REVIEWED_TRANSITION: ${{ inputs.reviewed_transition }}
+      - run: python -m collectors.build_legislative_model
       - run: python collectors/build_catalog.py
       - run: python collectors/export_standards.py
       - run: python collectors/build_catalog.py

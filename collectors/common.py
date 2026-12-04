@@ -42,7 +42,6 @@ def fetch(url,limit=8_000_000,timeout=45,headers=None):
 def factual_rows(rows):
     return sorted((json.dumps({k:v for k,v in r.items() if k!="retrieved_url"},sort_keys=True,ensure_ascii=False) for r in rows))
 def coverage(rows):
-    counts={h:sum(r["house"]==h for r in rows) for h in ("LS","RS")}
-    if not 480<=counts["LS"]<=543 or not 210<=counts["RS"]<=245:
-        raise ValueError("Unexpected house coverage "+str(counts))
-    return counts
+    try: from .legislatures import check_coverage
+    except ImportError: from legislatures import check_coverage
+    return check_coverage(rows)

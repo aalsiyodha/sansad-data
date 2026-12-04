@@ -4,6 +4,8 @@ try:
     from .common import fetch, state, canonical as canon, write_json, factual_rows, coverage
 except ImportError:
     from common import fetch, state, canonical as canon, write_json, factual_rows, coverage
+try: from .legislatures import roster_limits
+except ImportError: from legislatures import roster_limits
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 ENDPOINTS={'LS':('https://sansad.in/api_ls/member',{'loksabha':18,'sitting':1}),'RS':('https://sansad.in/api_rs/member/sitting-members',{'mpFlag':1})}
 def val(row,*keys):
@@ -23,7 +25,7 @@ def shape(obj):
 def retrieve(house, loader=fetch):
     base,params=ENDPOINTS[house]; result=[]; seen=set(); size=100
     first=None; expected=None; repeated_first=False
-    for page in range(16):
+    for page in range(max(16, (roster_limits()[house][1]+size-1)//size+3)):
         url=base+'?'+urllib.parse.urlencode(dict(params,page=page,size=size))
         rows,total=shape(json.loads(loader(url)))
         if total is not None:
@@ -44,14 +46,14 @@ def retrieve(house, loader=fetch):
         seen.update(ids); result.extend(items)
         if expected is not None and len(result)>=expected: break
         if expected is None and len(rows)>size:
-            low,high=(480,543) if house=='LS' else (210,245)
+            low,high=roster_limits()[house]
             if low<=len(result)<=high: break
             raise ValueError('Oversized response without credible house coverage')
         if expected is None and len(rows)<size: break
         if loader is fetch: time.sleep(1)
     else: raise ValueError('Pagination cap reached')
     if expected is not None and len(result)!=expected: raise ValueError('Total mismatch')
-    low,high=(480,543) if house=='LS' else (210,245)
+    low,high=roster_limits()[house]
     if not low<=len(result)<=high: raise ValueError('Unexpected house coverage: '+house)
     return result
 def project(r,house,url):
