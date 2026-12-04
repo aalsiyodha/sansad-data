@@ -21,6 +21,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,14 +29,19 @@ jobs:
           python-version: '3.12'
       - run: pip install jsonschema==4.25.1
       - run: python -m unittest discover -s tests
-      - run: python collectors/refresh.py
+      - run: python collectors/official_roster.py
+        if: github.event_name != 'push'
+      - run: python collectors/reconcile_official.py
+        if: github.event_name != 'push'
       - run: python collectors/normalize.py
       - run: python collectors/validate_release.py
         env:
           REVIEWED_TRANSITION: ${{ inputs.reviewed_transition }}
       - run: python collectors/build_catalog.py
       - run: python collectors/export_standards.py
-      - run: |
+      - name: Publish validated snapshot
+        if: github.event_name != 'push'
+        run: |
           git config user.name "sansad-connect-bot"
           git config user.email "sansad-connect-bot@users.noreply.github.com"
           git add data/
