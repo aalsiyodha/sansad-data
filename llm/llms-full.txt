@@ -30,6 +30,9 @@ Generated from repository documentation; no live data claims. Read the catalogue
 - [Citation](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/CITATION.md)
 - [Licence](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/LICENSE-DATA.md)
 
+## Application readiness
+- [Foundation review](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/quality/foundation-review.md): published coverage, blocked joins and integration gates.
+
 ## Enrichment
 - [National party directory](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/party-directory.json): institutional public contacts; partial coverage.
 - [Party contacts CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/party-contacts.csv): institutional channels only.
@@ -99,7 +102,7 @@ with urllib.request.urlopen(base+"data/members.csv", timeout=20) as r:
     rows = list(csv.DictReader(io.StringIO(r.read().decode("utf-8-sig"))))
 print(sha, len(rows))
 ```
-For production handle rate limits, timeouts, cache the last good snapshot and check hashes. See examples/fetch_dataset.py for a fail-closed implementation.
+For production handle rate limits, timeouts, cache the last good snapshot and check hashes. The PIN index currently exceeds the example downloader's default 5,000,000-byte limit; explicitly pass --max-bytes 10000000 for that dataset. Coordinate lookup is not published. See quality/foundation-review.md for readiness. See examples/fetch_dataset.py for a fail-closed implementation.
 
 ## Bulk
 Select the release actually published; verify manifest assets and SHA-256 before use. A release tag is not a source commit. Do not infer the tag from a hash or assume latest contains a particular file. Question source dates and import dates differ. Query Parquet locally with DuckDB; avoid transferring full archives to mobile clients. For full text follow supplied official PDF/DOC links where available.
@@ -189,6 +192,8 @@ Do not equate missing seats with vacancies, missing data with zero, or an import
 - Public contacts, comprehensive former MPs, activity, debates, MPLADS and committee reports not published at reviewed revision. Check catalogue for changes.
 
 National party directory: six records, five with reviewed institutional contact channels; BSP verification pending. Not delivery tested. See party-sources.md.
+
+Compact official-source portrait workflow: https://github.com/aalsiyodha/sansad-data/actions/runs/47315148242 (running at review time; manifest required for actual counts). See [foundation review](quality/foundation-review.md) for remaining consumer integration gaps.
 
 ## File: docs/legislative-versions.md
 

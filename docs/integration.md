@@ -29,7 +29,7 @@ with urllib.request.urlopen(base+"data/members.csv", timeout=20) as r:
     rows = list(csv.DictReader(io.StringIO(r.read().decode("utf-8-sig"))))
 print(sha, len(rows))
 ```
-For production handle rate limits, timeouts, cache the last good snapshot and check hashes. See examples/fetch_dataset.py for a fail-closed implementation.
+For production handle rate limits, timeouts, cache the last good snapshot and check hashes. The PIN index currently exceeds the example downloader's default 5,000,000-byte limit; explicitly pass --max-bytes 10000000 for that dataset. Coordinate lookup is not published. See quality/foundation-review.md for readiness. See examples/fetch_dataset.py for a fail-closed implementation.
 
 ## Bulk
 Select the release actually published; verify manifest assets and SHA-256 before use. A release tag is not a source commit. Do not infer the tag from a hash or assume latest contains a particular file. Question source dates and import dates differ. Query Parquet locally with DuckDB; avoid transferring full archives to mobile clients. For full text follow supplied official PDF/DOC links where available.

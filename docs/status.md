@@ -17,3 +17,5 @@ Do not equate missing seats with vacancies, missing data with zero, or an import
 - Public contacts, comprehensive former MPs, activity, debates, MPLADS and committee reports not published at reviewed revision. Check catalogue for changes.
 
 National party directory: six records, five with reviewed institutional contact channels; BSP verification pending. Not delivery tested. See party-sources.md.
+
+Compact official-source portrait workflow: https://github.com/aalsiyodha/sansad-data/actions/runs/47315148242 (running at review time; manifest required for actual counts). See [foundation review](quality/foundation-review.md) for remaining consumer integration gaps.

@@ -24,6 +24,9 @@
 - [Citation](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/CITATION.md)
 - [Licence](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/LICENSE-DATA.md)
 
+## Application readiness
+- [Foundation review](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/quality/foundation-review.md): published coverage, blocked joins and integration gates.
+
 ## Enrichment
 - [National party directory](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/party-directory.json): institutional public contacts; partial coverage.
 - [Party contacts CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/party-contacts.csv): institutional channels only.

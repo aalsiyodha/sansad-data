@@ -6,7 +6,7 @@
 
 One repository. Connected datasets. Independent applications.
 
-[Browse datasets](DATASETS.md) · [Start building](docs/integration.md) · [Documentation](docs/README.md) · [हिन्दी](README.hi.md)
+[Browse datasets](DATASETS.md) · [Start building](docs/integration.md) · [Documentation](docs/README.md) · [Machine-readable reference](llm/) · [हिन्दी](README.hi.md)
 
 [![Code: MIT](https://img.shields.io/badge/code-MIT-24756b)](LICENSE)
 [![Data catalogue](https://img.shields.io/badge/data-CSV%20%7C%20JSON%20%7C%20Parquet-315b83)](data/catalog.json)
@@ -29,9 +29,11 @@ Sansad Data brings fragmented Indian parliamentary records into documented, reus
 | Parliamentary questions | 393,513 metadata observations, LS13–18 | [Term files](data/external/knowmoreindia/questions/) · [Bulk releases](https://github.com/aalsiyodha/sansad-data/releases) |
 | National party directory | 6 parties; partial institutional contacts | [JSON](data/party-directory.json) · [CSV](data/party-contacts.csv) |
 | Legislative relationships | Institutions, terms and boundary editions | [JSON](data/legislative-model.json) · [Model](docs/legislative-versions.md) |
-| Independently licensed image archive | 2 images in first release | [Portrait release](https://github.com/aalsiyodha/sansad-data/releases/tag/portraits-43fffd9d387109dd) |
+| Portraits | 545 source URLs; 2 independently licensed archived images | [Portrait release](https://github.com/aalsiyodha/sansad-data/releases/tag/portraits-43fffd9d387109dd) · [Archive method](docs/portraits.md) |
 
 **[All datasets and current availability →](DATASETS.md)** · [Machine-readable catalogue](data/catalog.json)
+
+Compact official-source WebP collection targets 320 px and at most 20,000 bytes per image. It is a separate workflow artifact, not an open portrait release; actual coverage must be checked in its manifest. [Collection status](https://github.com/aalsiyodha/sansad-data/actions/runs/47315148242).
 
 Counts above are a documented baseline, not live verification. Use the catalogue for current counts and checksums. Public contacts, comprehensive historical rosters, activity, debates, committees and MPLADS remain incomplete or unpublished unless the catalogue says otherwise.
 
@@ -46,6 +48,10 @@ print(members.groupby("house").size())
 ```
 
 For reproducible applications, resolve a Git commit once and use that revision for every related download. Verify SHA-256 against the catalogue. See the [integration guide](docs/integration.md) and [runnable examples](examples/).
+
+## Application integration
+
+Read the catalogue at a pinned commit, select only required datasets and verify their hashes. The PIN index provides candidate seats, not verified representative matches; person/profile and question-participant crosswalks remain incomplete. Do not invent missing contact channels. Use official directory links as fallback. See [consumer readiness and remaining work](docs/quality/foundation-review.md).
 
 ## Understand the data
 
