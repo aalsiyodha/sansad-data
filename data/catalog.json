@@ -187,10 +187,14 @@
       "path": "data/pincode-index.json",
       "format": "json",
       "source": "Boundary intersection; see embedded sources",
-      "license": "See source terms",
+      "license": "Derived from GODL India postal data and DataMeet CC BY-SA 2.5 India electoral base; Unlicense supplements; see embedded sources",
       "schema_version": "0.1",
-      "status": "not_published",
-      "records": null
+      "status": "published_snapshot",
+      "records": 19312,
+      "bytes": 5282632,
+      "sha256": "acee35280a32a865dd26f5b266cec7009512c73b4ec456e066326478e16ccbbb",
+      "quality_status": "experimental_approximate",
+      "independently_verified": false
     },
     {
       "id": "people-jsonl",
@@ -443,6 +447,32 @@
       "schema_version": "0.1",
       "status": "not_published",
       "records": null
+    },
+    {
+      "id": "legislative-model",
+      "path": "data/legislative-model.json",
+      "format": "json",
+      "source": "Sansad Data versioned legislative projection",
+      "license": "See source terms",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": null,
+      "bytes": 998151,
+      "sha256": "aa1e0f733cb8e9a21732ba276dfc6d9e573d072728bb66120523dae615322029"
+    },
+    {
+      "id": "pincode-in-pc-2024-reference",
+      "path": "data/geography/in-pc-2024-reference/pincode-index.json",
+      "format": "json",
+      "source": "Versioned approximate boundary intersection",
+      "license": "Derived from GODL India postal data and DataMeet CC BY-SA 2.5 India electoral base; Unlicense supplements; see embedded sources",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 19312,
+      "bytes": 5282632,
+      "sha256": "acee35280a32a865dd26f5b266cec7009512c73b4ec456e066326478e16ccbbb",
+      "quality_status": "experimental_approximate",
+      "independently_verified": false
     }
   ],
   "roster_status": {

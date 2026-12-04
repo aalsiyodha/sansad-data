@@ -19,7 +19,7 @@ Use main for discovery; pin the publication commit for reproducibility.
 | members-csv | 781 | csv | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/members.csv) |
 | identifiers | 781 | csv | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/identifiers.csv) |
 | quality | — | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/quality.json) |
-| pincode-index | — | json | not_published | — |
+| pincode-index | 19312 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/pincode-index.json) |
 | people-jsonl | 781 | jsonl | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/people.jsonl) |
 | parties-jsonl | 58 | jsonl | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/parties.jsonl) |
 | constituencies-jsonl | 540 | jsonl | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/constituencies.jsonl) |
@@ -42,6 +42,8 @@ Use main for discovery; pin the publication commit for reproducibility.
 | debates-ls18 | — | csv | not_published | — |
 | mplads | — | csv | not_published | — |
 | committee-reports | — | json | not_published | — |
+| legislative-model | — | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/legislative-model.json) |
+| pincode-in-pc-2024-reference | 19312 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/geography/in-pc-2024-reference/pincode-index.json) |
 
 ## Question coverage
 
