@@ -25,6 +25,7 @@ jobs:
       - run: python collectors/refresh.py
       - run: python collectors/normalize.py
       - run: python collectors/build_catalog.py
+      - run: python collectors/export_standards.py
       - run: |
           git config user.name "sansad-connect-bot"
           git config user.email "sansad-connect-bot@users.noreply.github.com"
