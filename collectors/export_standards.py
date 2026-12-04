@@ -18,6 +18,7 @@ def project(data):
         m=dict(id=o['id'],person_id=o['person_id'],organization_id='house:'+o['house'],role='Member of Parliament')
         if o['constituency_id']: m['post_id']='post:'+o['constituency_id']
         memberships.append(m)
+        memberships.append(dict(id=m['id']+':party',person_id=o['person_id'],organization_id=o['party_id'],role='Reported party affiliation'))
         provenance.append(dict(membership_id=m['id'],party_id=o['party_id'],observed_on=o['observed_on'],status=o['status'],source=o['provenance']))
     tables=dict(persons=persons,organizations=organizations,areas=areas,posts=posts,memberships=memberships)
     validate(tables)
@@ -50,5 +51,5 @@ def main():
         uri='https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/'+e['path']
         datasets.append({'@id':BASE+'#'+e['id'],'@type':'dcat:Dataset','dct:title':e['id'],'dct:source':e['source'],'dcat:distribution':{'@type':'dcat:Distribution','dcat:downloadURL':{'@id':uri},'dcat:byteSize':e['bytes']}})
     dump(out/'catalog.jsonld',{'@context':{'dcat':'http://www.w3.org/ns/dcat#','dct':'http://purl.org/dc/terms/'},'@id':BASE+'#catalog','@type':'dcat:Catalog','dct:title':'Sansad Data','dcat:dataset':datasets})
-    dump(out/'provenance.jsonld',{'@context':{'prov':'http://www.w3.org/ns/prov#','dct':'http://purl.org/dc/terms/'},'@graph':[{'@id':BASE+'#'+o['membership_id'],'@type':'prov:Entity','prov:wasDerivedFrom':{'@id':o['source']['official_directory']},'dct:description':o['source']['source'],'dct:date':o['observed_on']} for o in observations]})
+    dump(out/'provenance.jsonld',{'@context':{'prov':'http://www.w3.org/ns/prov#','dct':'http://purl.org/dc/terms/'},'@graph':[{'@id':BASE+'#'+o['membership_id'],'@type':'prov:Entity','prov:wasDerivedFrom':{'@id':(o['source'].get('retrieved_url') or o['source']['official_directory'])},'dct:description':o['source']['source'],'dct:date':o['observed_on']} for o in observations]})
 if __name__=='__main__': main()
