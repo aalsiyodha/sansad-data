@@ -7,6 +7,7 @@ on:
         type: boolean
         default: false
   push:
+    branches: [main]
     paths:
       - 'collectors/**'
       - 'tests/**'
@@ -20,6 +21,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
