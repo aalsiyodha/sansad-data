@@ -18,5 +18,5 @@
 - [Developer contract](developer-contract.md)
 - [Update register](update-register.md)
 - [Contributing](../CONTRIBUTING.md)
-- [Agent instructions](../AGENTS.md) · [LLM index](../llms.txt) · [Full reference](../llms-full.txt)
+- [Agent instructions](../llm/AGENTS.md) · [LLM index](../llm/llms.txt) · [Full reference](../llm/llms-full.txt)
 - [Licensing](../LICENSE-DATA.md) · [Citation](../CITATION.md)

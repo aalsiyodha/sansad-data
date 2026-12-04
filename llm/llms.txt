@@ -1,0 +1,36 @@
+# Sansad Data
+
+> Independent open parliamentary data infrastructure for India. Static files, documented formats, weekly planned refreshes. Source-reported roster and pinned historical question metadata; not verified live membership or a live question feed.
+
+## Start
+- [README](https://github.com/aalsiyodha/sansad-data/blob/main/README.md): human overview and downloads.
+- [Agent instructions](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/llm/AGENTS.md): safe integration and contributor rules.
+- [Integration guide](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/integration.md): task recipes, versioning, limitations.
+- [Full compact documentation](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/llm/llms-full.txt): documentation only, no large datasets.
+
+## Data
+- [Catalogue](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/catalog.json): discover datasets, paths, sizes, checksums and availability.
+- [Member CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/members.csv): simple representative directory.
+- [Question manifest](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/external/knowmoreindia/questions/manifest.json): historical LS13–18 coverage and pins.
+- [Releases](https://github.com/aalsiyodha/sansad-data/releases): bulk formats; inspect assets and manifest.
+- [Quality](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/quality.json): verification caveats.
+- [Status](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/status.json): publication timestamps.
+- [Dictionary](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/data-dictionary.md): field meanings.
+- [Data model](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/data-model.md): relationships and IDs.
+
+## Optional
+- [Examples](https://github.com/aalsiyodha/sansad-data/tree/main/examples)
+- [Schemas](https://github.com/aalsiyodha/sansad-data/tree/main/schemas)
+- [Citation](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/CITATION.md)
+- [Licence](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/LICENSE-DATA.md)
+
+## Enrichment
+- [National party directory](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/party-directory.json): institutional public contacts; partial coverage.
+- [Party contacts CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/party-contacts.csv): institutional channels only.
+- [Member profiles](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/member-profiles.json): source-scoped biographies and portrait URLs.
+- [Historical terms](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/historical-memberships.json): partial reported term observations.
+- [PIN mapping](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/pincode-index.json): approximate overlap; see [method](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/pincode.md).
+- [Legislative model](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/legislative-model.json): versioned institutional model.
+- [Portrait policy](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/portraits.md): partial archive and rights.
+
+Main URLs are discovery references. Pin a common publication commit. No verified question-to-person or PIN-to-person join. Check catalogue before relying on any dataset.

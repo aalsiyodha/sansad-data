@@ -29,7 +29,7 @@ Sansad Data brings fragmented Indian parliamentary records into documented, reus
 | Parliamentary questions | 393,513 metadata observations, LS13–18 | [Term files](data/external/knowmoreindia/questions/) · [Bulk releases](https://github.com/aalsiyodha/sansad-data/releases) |
 | National party directory | 6 parties; partial institutional contacts | [JSON](data/party-directory.json) · [CSV](data/party-contacts.csv) |
 | Legislative relationships | Institutions, terms and boundary editions | [JSON](data/legislative-model.json) · [Model](docs/legislative-versions.md) |
-| Licensed image archive | Partial; 2 images in first release | [Portrait release](https://github.com/aalsiyodha/sansad-data/releases/tag/portraits-43fffd9d387109dd) |
+| Independently licensed image archive | 2 images in first release | [Portrait release](https://github.com/aalsiyodha/sansad-data/releases/tag/portraits-43fffd9d387109dd) |
 
 **[All datasets and current availability →](DATASETS.md)** · [Machine-readable catalogue](data/catalog.json)
 
@@ -61,6 +61,7 @@ For reproducible applications, resolve a Git commit once and use that revision f
 | Folder | Purpose |
 |---|---|
 | [data/](data/) | Published snapshots, source collections, catalogue |
+| [llm/](llm/) | Machine-readable integration documentation |
 | [docs/](docs/) | Guides, methodology and maintenance records |
 | [schemas/](schemas/) | Machine-readable validation contracts |
 | [config/](config/) | Institutions, terms and boundary editions |

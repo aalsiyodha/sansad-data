@@ -1,0 +1,27 @@
+name: Compact official-source portraits
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['collectors/archive_official_portraits.py','.github/workflows/official-portraits.yml']
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow==12.0.0
+      - run: python -m collectors.archive_official_portraits
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: official-source-portraits
+          path: |
+            official-portrait-release/manifest.json
+            official-portrait-release/portraits.zip
+          if-no-files-found: warn

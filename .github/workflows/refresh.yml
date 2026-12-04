@@ -18,6 +18,7 @@ on:
       - 'requirements.txt'
       - 'AGENTS.md'
       - 'llms*.txt'
+      - 'llm/**'
       - 'docs/**'
       - '.github/workflows/refresh.yml'
   schedule:
@@ -59,7 +60,7 @@ jobs:
       - run: python collectors/export_standards.py
       - run: python collectors/validate_catalog.py
       - run: python collectors/build_agent_docs.py
-      - run: git diff --exit-code -- llms-full.txt
+      - run: git diff --exit-code -- llm/llms-full.txt
       - run: python collectors/build_portal.py
       - run: python examples/01_members.py
       - run: node --check site/app.js
