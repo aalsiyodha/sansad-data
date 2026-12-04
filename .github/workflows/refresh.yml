@@ -24,13 +24,15 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install jsonschema==4.25.1
       - run: python -m unittest discover -s tests
       - run: python collectors/official_roster.py
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && github.ref == 'refs/heads/main'
       - run: python collectors/reconcile_official.py
         if: github.event_name != 'push'
       - run: python collectors/normalize.py
@@ -42,8 +44,22 @@ jobs:
       - name: Publish validated snapshot
         if: github.event_name != 'push'
         run: |
-          git config user.name "sansad-connect-bot"
-          git config user.email "sansad-connect-bot@users.noreply.github.com"
+          set -euo pipefail
+          git config user.name "sansad-data-bot"
+          git config user.email "sansad-data-bot@users.noreply.github.com"
           git add data/
-          git diff --cached --quiet || git commit -m "Refresh public directory"
-          git push
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh public directory"
+          # Never overwrite concurrent work or publish stale generated data.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch origin main
+            if ! git diff --quiet HEAD^ origin/main -- collectors/ schemas/ tests/ data/ .github/workflows/; then
+              echo "::error::Source or data changed during refresh; rerun against current main."
+              exit 1
+            fi
+            git rebase origin/main
+            sleep "$attempt"
+          done
+          echo "::error::Publication failed after bounded retries."
+          exit 1
