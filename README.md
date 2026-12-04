@@ -1,8 +1,8 @@
-# Sansad Data — v0.3 development
+# Sansad Data — v0.4 development
 
 Independent, non-partisan, reusable Indian parliamentary, electoral and legislative data infrastructure inspired by ParlParse. Not affiliated with Parliament. Built for developers, researchers and civic-tech projects, including [SansadConnect](https://github.com/aalsiyodha/sansad-connect).
 
-**Release status:** v0.3 code is committed to main. End-to-end workflow execution, generated bulk releases and full standards conformance are not yet confirmed.
+**Release status:** v0.4 code is committed to main. End-to-end workflow execution, generated bulk releases and full standards conformance are not yet confirmed.
 
 ## Data availability
 
@@ -14,7 +14,11 @@ Independent, non-partisan, reusable Indian parliamentary, electoral and legislat
 | Official member crosswalks | Provisional source-label keys only; verified external IDs pending |
 | MLA/MLC, debates, committees, MPLADS, affidavits, PIN mappings | Planned or awaiting source validation |
 
-## What's new in v0.3
+## v0.4 official-source transition
+
+The weekly roster workflow now targets the undocumented first-party Digital Sansad LS and RS endpoints. Response shape and live accessibility have not yet been independently validated by this build. Fail closed on unexpected payloads; retain the prior published roster. House-scoped official IDs are source-reported, with unique exact name/state/seat migration matches marked provisional and unmatched cases requiring review. Notification and expiration dates are preserved as reported, not asserted as legal term dates. Push runs validate; weekly/manual runs publish. RTI Wiki remains a historical secondary snapshot.
+
+## v0.3 foundation
 
 - Opaque UUIDs for new provisional identities; existing IDs retained. Label changes still require reviewed reconciliation; no automatic cross-house or fuzzy merges.
 - Identifier crosswalk export, fetched-source vs official verification URL, JSON Schema and foreign-key validation.
@@ -40,7 +44,8 @@ Use a pinned Git commit for reproducibility. The generated `data/catalog.json` i
 ```sh
 python -m pip install jsonschema==4.25.1 duckdb==1.4.3
 python -m unittest discover -s tests
-python collectors/refresh.py
+python collectors/official_roster.py
+python collectors/reconcile_official.py
 python collectors/normalize.py
 python collectors/validate_release.py
 python collectors/build_catalog.py
