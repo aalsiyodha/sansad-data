@@ -29,6 +29,8 @@ print(members.groupby("house").size())
 
 Use main for discovery; pin the same commit for reproducible downloads. See [examples](examples/), [data model](docs/data-model.md) and [developer contract](docs/developer-contract.md).
 
+For coding agents: [AGENTS.md](AGENTS.md) · [LLM index](llms.txt) · [single-file documentation](llms-full.txt) · [integration recipes](docs/integration.md).
+
 ## Updates and contributions
 
 Routine collection is weekly; source coverage can lag. [Workflow status](https://github.com/aalsiyodha/sansad-data/actions) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [हिन्दी](README.hi.md).

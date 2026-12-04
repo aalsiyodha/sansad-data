@@ -1,8 +1,5 @@
 name: Data catalogue preview and Pages
 on:
-  push:
-    branches: [main, v0.5.1]
-    paths: ['site/**','collectors/build_portal.py','data/**','.github/workflows/pages.yml','README.md']
   workflow_dispatch:
 permissions:
   contents: read

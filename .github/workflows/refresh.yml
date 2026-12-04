@@ -15,6 +15,9 @@ on:
       - 'site/**'
       - 'examples/**'
       - 'requirements.txt'
+      - 'AGENTS.md'
+      - 'llms*.txt'
+      - 'docs/**'
       - '.github/workflows/refresh.yml'
   schedule:
     - cron: '23 3 * * 1'
@@ -52,6 +55,9 @@ jobs:
       - run: python collectors/export_standards.py
       - run: python collectors/build_catalog.py
       - run: python collectors/export_standards.py
+      - run: python collectors/validate_catalog.py
+      - run: python collectors/build_agent_docs.py
+      - run: git diff --exit-code -- llms-full.txt
       - run: python collectors/build_portal.py
       - run: python examples/01_members.py
       - run: node --check site/app.js
@@ -71,7 +77,7 @@ jobs:
           set -euo pipefail
           git config user.name "sansad-data-bot"
           git config user.email "sansad-data-bot@users.noreply.github.com"
-          git add data/ DATASETS.md site/
+          git add data/ DATASETS.md
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Refresh public directory"
           # Never overwrite concurrent work or publish stale generated data.
