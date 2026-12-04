@@ -11,7 +11,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: directory-refresh
+  group: sansad-data-publication
   cancel-in-progress: false
 jobs:
   refresh:
@@ -24,6 +24,7 @@ jobs:
       - run: python -m unittest discover -s tests
       - run: python collectors/refresh.py
       - run: python collectors/normalize.py
+      - run: python collectors/build_catalog.py
       - run: |
           git config user.name "sansad-connect-bot"
           git config user.email "sansad-connect-bot@users.noreply.github.com"
