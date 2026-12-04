@@ -1,0 +1,28 @@
+# Developer contract and update policy (v0.1 draft)
+
+## Consumer contract
+Use the repository's data/catalog.json as the entry point. Dataset paths are repository-relative; use a Git commit SHA for reproducible downloads and main only for discovery. A catalog entry reports availability, format, record count where measured, byte size, SHA-256, source and schema version. Never assume that a registered source has been imported. No API key or database required for static files.
+
+## Architecture
+Source observations -> source-specific validation -> reviewed identity crosswalks -> canonical tables -> versioned exports. Preserve raw identifiers and provenance; retain distinct upstream licences and isolate share-alike collections. Public facts can be independently verified and represented in our own schema; do not assume public availability authorizes copying protected expression, code, or original compilations. Do not publish mobile numbers or personal contact details.
+
+## Planned canonical tables
+people; identifiers (namespace, external_id, person_id, evidence, review_status); organizations; constituencies (boundary_vintage, official_code); memberships (person_id, organization_id, constituency_id, start/end if known); election_results; affidavit_observations; questions; question_participants; debates; debate_participants; committees; committee_memberships; reports; mplads_works; mplads_stage_observations; geographic_crosswalks. Use foreign keys, not display names. Never silently infer terms, current status, identity matches or court outcomes. Store unknown as null; preserve zero only if observed. Question key includes house, legislature/session, type and number; retain duplicate observations. MPLADS work IDs must be scoped to source/MP as appropriate. Separate recommendation, sanction, disbursement, expenditure and completion. Source dates and retrieval dates are distinct. PIN mappings may be one-to-many and are not proof of voter eligibility.
+
+## Automatic updates
+Recommended cadence (not yet configured for all sources):
+- Member rosters and vacancies daily; more often during transitions; current existing roster job weekly.
+- Questions/debates daily during sessions, weekly otherwise; backfill by session.
+- Committee memberships/reports daily during sessions, weekly otherwise.
+- MPLADS weekly; preserve stage histories.
+- Elections/affidavits on official release and corrections; historical backfill separately.
+- Boundaries and PIN data on official release; monthly discovery.
+- Third-party sources weekly discovery; changed pinned blobs require review before publishing.
+
+Each adapter should use bounded retries with backoff, conditional requests where supported, respectful rate limits, explicit timeouts and incremental checkpoints. Record last attempt, last success, last change, source version, row counts, rejected records and error summaries separately. Detect coverage regression, missing fields, invalid foreign keys and unexplained changes. Stage before publication; a failed refresh must not replace the previous good snapshot. Serialize publication jobs to avoid competing pushes. Publish deterministic shards and checksums; use releases or external storage for files too large for GitHub. Avoid artificial commits when content is unchanged. Record schema-breaking changes in a changelog and preserve old versions. Never mark a failed or absent import as zero records.
+
+## Consumers
+Python: requests or pandas can read CSV/JSON directly from raw.githubusercontent.com/aalsiyodha/sansad-data/<commit>/ plus the catalog path. JavaScript: fetch the catalog, then fetch a selected entry's relative path from the same commit. Do not fetch every large corpus into a mobile UI. Use term/year shards and local indexes. JSON/CSV/JSONL first; Parquet/GeoJSON when corresponding validated exports exist.
+
+## Contribution checklist
+Provide source URL, retrieval method, fields, expected coverage, update cadence, rights/attribution, sample fixtures, validation tests, and documented identity namespace. Do not merge based on name alone. Distinguish source-reported facts from verified facts. No political scores in canonical datasets.
