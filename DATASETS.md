@@ -44,6 +44,8 @@ Use main for discovery; pin the publication commit for reproducibility.
 | committee-reports | — | json | not_published | — |
 | legislative-model | — | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/legislative-model.json) |
 | pincode-in-pc-2024-reference | 19312 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/geography/in-pc-2024-reference/pincode-index.json) |
+| party-directory | 6 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/party-directory.json) |
+| party-contacts | 14 | csv | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/party-contacts.csv) |
 
 ## Question coverage
 

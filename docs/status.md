@@ -15,3 +15,5 @@ Do not equate missing seats with vacancies, missing data with zero, or an import
 - Versioned legislative projection published; reservation/lineage data and verified seat crosswalks incomplete.
 - First licensed portrait archive: two actual images ([run](https://github.com/aalsiyodha/sansad-data/actions/runs/47310025260), [release](https://github.com/aalsiyodha/sansad-data/releases/tag/portraits-43fffd9d387109dd)). Not full MP coverage.
 - Public contacts, comprehensive former MPs, activity, debates, MPLADS and committee reports not published at reviewed revision. Check catalogue for changes.
+
+National party directory: six records, five with reviewed institutional contact channels; BSP verification pending. Not delivery tested. See party-sources.md.

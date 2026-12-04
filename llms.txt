@@ -25,6 +25,8 @@
 - [Licence](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/LICENSE-DATA.md)
 
 ## Enrichment
+- [National party directory](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/party-directory.json): institutional public contacts; partial coverage.
+- [Party contacts CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/party-contacts.csv): institutional channels only.
 - [Member profiles](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/member-profiles.json): source-scoped biographies and portrait URLs.
 - [Historical terms](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/historical-memberships.json): partial reported term observations.
 - [PIN mapping](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/pincode-index.json): approximate overlap; see [method](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/pincode.md).

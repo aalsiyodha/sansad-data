@@ -10,6 +10,7 @@
 ## Methodology
 - [Legislative versions](legislative-versions.md) — delimitation, historical seats and future institutions.
 - [PIN geography](pincode.md) — approximate overlap and boundary editions.
+- [Political party sources](party-sources.md) — institutional contacts and future state units.
 - [Portraits](portraits.md) — reuse rights, image evidence and archives.
 - [Benchmarks](quality/benchmarks.md) — evaluation methodology, not measured rankings.
 

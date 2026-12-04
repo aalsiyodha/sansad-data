@@ -19,6 +19,7 @@ def build(root=ROOT):
     specs += [('legislative-model','legislative-model.json','json','Sansad Data versioned legislative projection','See source terms')]
     for path in sorted((data/'geography').glob('*/pincode-index.json')):
         specs.append(('pincode-'+path.parent.name,str(path.relative_to(data)),'json','Versioned approximate boundary intersection','See embedded source terms'))
+    specs += [('party-directory','party-directory.json','json','Election Commission and public party office pages','Original factual compilation; see source terms'),('party-contacts','party-contacts.csv','csv','Public party office pages','Original factual compilation; see source terms')]
     entries=[]
     for id,rel,fmt,source,license in specs:
         p=data/rel

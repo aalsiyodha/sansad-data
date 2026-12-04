@@ -15,6 +15,7 @@ No key, server, framework or repository clone is required. Read the catalogue fi
 | Historical terms | data/historical-memberships.json | Partial term observations; earlier party/seat unknown |
 | PIN candidates | data/pincode-index.json | Approximate overlap, multiple candidates; no verified seat-to-person join |
 | Legislative versions | data/legislative-model.json | Configured institutions/terms; reservation and lineage initially empty |
+| National party offices | data/party-directory.json, data/party-contacts.csv | Institutional contacts only; partial coverage and source-scoped IDs |
 | Contacts, voting, attendance, MPLADS | Check catalogue availability | Never guess or promise planned functionality |
 
 ## Minimal pinned consumer

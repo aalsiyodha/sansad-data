@@ -31,6 +31,8 @@ Generated from repository documentation; no live data claims. Read the catalogue
 - [Licence](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/LICENSE-DATA.md)
 
 ## Enrichment
+- [National party directory](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/party-directory.json): institutional public contacts; partial coverage.
+- [Party contacts CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/party-contacts.csv): institutional channels only.
 - [Member profiles](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/member-profiles.json): source-scoped biographies and portrait URLs.
 - [Historical terms](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/historical-memberships.json): partial reported term observations.
 - [PIN mapping](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/pincode-index.json): approximate overlap; see [method](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/pincode.md).
@@ -83,6 +85,7 @@ No key, server, framework or repository clone is required. Read the catalogue fi
 | Historical terms | data/historical-memberships.json | Partial term observations; earlier party/seat unknown |
 | PIN candidates | data/pincode-index.json | Approximate overlap, multiple candidates; no verified seat-to-person join |
 | Legislative versions | data/legislative-model.json | Configured institutions/terms; reservation and lineage initially empty |
+| National party offices | data/party-directory.json, data/party-contacts.csv | Institutional contacts only; partial coverage and source-scoped IDs |
 | Contacts, voting, attendance, MPLADS | Check catalogue availability | Never guess or promise planned functionality |
 
 ## Minimal pinned consumer
@@ -149,6 +152,9 @@ people: id, name, identity_status, identifiers, provenance. parties: id, label, 
 ## Enrichment and geography
 Profiles: source_member_id, namespace, name, house, state, constituency, party, party_short, source_status, reported_terms, qualification, profession, other_professions, portrait_url, portrait_rights, source, source_blob_sha, person_id (nullable). gender_source_reported may be absent in older exports. Historical membership rows retain source ID and term; earlier party and constituency are null rather than inferred. PIN index: boundary_edition_id, boundary_vintage, sources, pins, seats, quality, independently_verified. Each PIN contains matches (id, fraction), coverage, possible_sliver and ambiguous. See pincode.md. Legislative model groups institutions, terms, boundary editions, memberships, seat_versions, gender_observations, reservation_observations and boundary_lineage. Empty collections do not establish absence of real-world attributes.
 
+## Party directory
+party-directory.json contains source-scoped id, code, name, scope, jurisdiction, recognition_source, website, source, reviewed_on, contacts and notes. party-contacts.csv flattens contacts using party_id, party_code, type, value, purpose, source, reviewed_on and status. No verified legacy party ID join.
+
 ## File: docs/data-model.md
 
 # Data model
@@ -182,6 +188,8 @@ Do not equate missing seats with vacancies, missing data with zero, or an import
 - First licensed portrait archive: two actual images ([run](https://github.com/aalsiyodha/sansad-data/actions/runs/47310025260), [release](https://github.com/aalsiyodha/sansad-data/releases/tag/portraits-43fffd9d387109dd)). Not full MP coverage.
 - Public contacts, comprehensive former MPs, activity, debates, MPLADS and committee reports not published at reviewed revision. Check catalogue for changes.
 
+National party directory: six records, five with reviewed institutional contact channels; BSP verification pending. Not delivery tested. See party-sources.md.
+
 ## File: docs/legislative-versions.md
 
 # Legislative versions
@@ -209,6 +217,16 @@ Build: see collectors/build_geography.py and config/legislatures.json. Future ed
 Official portrait references are provided in member-profiles.json and member-profiles.csv. Digital Sansad copyright policy (https://sansad.in/ls/privacyPolicy) requires reproduction permission. Until permission is established, do not mirror those originals as an open archive. The independent Commons archive checks per-file reuse terms, rejects potentially conflicting Parliament-source claims, and matches parliamentary role, name and exact birth date against the source roster. Missing identities or licenses remain unresolved. The archive includes actual image bytes, source page, author, license, hashes and identity evidence; releases are content-addressed. Coverage is partial and may change. Current Rajya Sabha portrait coverage requires a reliable identity crosswalk.
 
 First archive: [portraits-43fffd9d387109dd](https://github.com/aalsiyodha/sansad-data/releases/tag/portraits-43fffd9d387109dd), two images; 519 unresolved identities and 19 no approved download among processed entries. See [run](https://github.com/aalsiyodha/sansad-data/actions/runs/47310025260). Do not confuse 545 URL references with downloaded images.
+
+## File: docs/party-sources.md
+
+# Political party sources and correspondence
+
+[National party directory](../data/party-directory.json) and [institutional contacts](../data/party-contacts.csv) are manually reviewed factual observations, not endorsements or delivery-tested addresses. ECI recognition is subject to change. IDs are source-scoped organization keys, not verified joins to legacy party labels. Empty contacts mean not reviewed, not absent.
+
+Each observation records type, value, purpose, source URL, review date and status. A public office helpline may use mobile-format numbers; it must be expressly designated for organizational use. Do not aggregate personal mobile numbers, personal inboxes or residential details from member lists.
+
+Extend consistently across parties, state units and departments, with separate organization/unit IDs and jurisdiction. Use party pages for public-role biographies, official profile references and documented political appointments, including former MPs. Never match solely by name or present organizational contacts as a member's personal contact. Future state assembly collection remains disabled. Source review date is not membership validity or mailbox activity. The current seed is manual; automatic collection and refresh are not implemented.
 
 ## File: CITATION.md
 

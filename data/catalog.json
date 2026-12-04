@@ -6,7 +6,7 @@
       "id": "members",
       "path": "data/members.json",
       "format": "json",
-      "source": "RTI Wiki \u2014 righttoinformation.wiki (CC BY 4.0); import date, not independent membership verification",
+      "source": "RTI Wiki — righttoinformation.wiki (CC BY 4.0); import date, not independent membership verification",
       "license": "See source terms",
       "schema_version": "0.1",
       "status": "published_snapshot",
@@ -150,7 +150,7 @@
       "id": "members-csv",
       "path": "data/members.csv",
       "format": "csv",
-      "source": "RTI Wiki \u2014 righttoinformation.wiki (CC BY 4.0); import date, not independent membership verification",
+      "source": "RTI Wiki — righttoinformation.wiki (CC BY 4.0); import date, not independent membership verification",
       "license": "See source terms",
       "schema_version": "0.1",
       "status": "published_snapshot",
@@ -473,6 +473,30 @@
       "sha256": "acee35280a32a865dd26f5b266cec7009512c73b4ec456e066326478e16ccbbb",
       "quality_status": "experimental_approximate",
       "independently_verified": false
+    },
+    {
+      "id": "party-directory",
+      "path": "data/party-directory.json",
+      "format": "json",
+      "source": "Election Commission and public party office pages",
+      "license": "Original factual compilation; see source terms",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 6,
+      "bytes": 6122,
+      "sha256": "8d08011101ec48f74d500d56441b292f81881d46555e302771825d28a39c3656"
+    },
+    {
+      "id": "party-contacts",
+      "path": "data/party-contacts.csv",
+      "format": "csv",
+      "source": "Public party office pages",
+      "license": "Original factual compilation; see source terms",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 14,
+      "bytes": 2170,
+      "sha256": "a22238a4c457540ceaff071ea3ae41237e724e29068c353889c4939aa6704596"
     }
   ],
   "roster_status": {

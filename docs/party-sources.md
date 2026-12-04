@@ -1,0 +1,7 @@
+# Political party sources and correspondence
+
+[National party directory](../data/party-directory.json) and [institutional contacts](../data/party-contacts.csv) are manually reviewed factual observations, not endorsements or delivery-tested addresses. ECI recognition is subject to change. IDs are source-scoped organization keys, not verified joins to legacy party labels. Empty contacts mean not reviewed, not absent.
+
+Each observation records type, value, purpose, source URL, review date and status. A public office helpline may use mobile-format numbers; it must be expressly designated for organizational use. Do not aggregate personal mobile numbers, personal inboxes or residential details from member lists.
+
+Extend consistently across parties, state units and departments, with separate organization/unit IDs and jurisdiction. Use party pages for public-role biographies, official profile references and documented political appointments, including former MPs. Never match solely by name or present organizational contacts as a member's personal contact. Future state assembly collection remains disabled. Source review date is not membership validity or mailbox activity. The current seed is manual; automatic collection and refresh are not implemented.

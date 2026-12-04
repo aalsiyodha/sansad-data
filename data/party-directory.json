@@ -1,0 +1,197 @@
+[
+  {
+    "id": "in-party:aap",
+    "code": "AAP",
+    "name": "Aam Aadmi Party",
+    "scope": "national",
+    "jurisdiction": "IN",
+    "recognition_source": "https://www.eci.gov.in/list-of-political-parties/",
+    "website": "https://aamaadmiparty.org/",
+    "source": "https://aamaadmiparty.org/contact-us/",
+    "reviewed_on": "2026-12-04",
+    "contacts": [
+      {
+        "type": "email",
+        "value": "contact@aamaadmiparty.org",
+        "purpose": "public correspondence",
+        "source": "https://aamaadmiparty.org/contact-us/",
+        "reviewed_on": "2026-12-04",
+        "status": "source_listed_not_delivery_tested"
+      },
+      {
+        "type": "telephone",
+        "value": "+919718500606",
+        "purpose": "public helpline",
+        "source": "https://aamaadmiparty.org/contact-us/",
+        "reviewed_on": "2026-12-04",
+        "status": "source_listed_not_delivery_tested"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "in-party:bjp",
+    "code": "BJP",
+    "name": "Bharatiya Janata Party",
+    "scope": "national",
+    "jurisdiction": "IN",
+    "recognition_source": "https://www.eci.gov.in/list-of-political-parties/",
+    "website": "https://www.bjp.org/",
+    "source": "https://jkbjp.in/about-bjp/parliamentary-board/",
+    "reviewed_on": "2026-12-04",
+    "contacts": [
+      {
+        "type": "telephone",
+        "value": "+911123500000",
+        "purpose": "central office",
+        "source": "https://jkbjp.in/about-bjp/parliamentary-board/",
+        "reviewed_on": "2026-12-04",
+        "status": "source_listed_not_delivery_tested"
+      }
+    ],
+    "notes": "General headquarters email not confirmed."
+  },
+  {
+    "id": "in-party:bsp",
+    "code": "BSP",
+    "name": "Bahujan Samaj Party",
+    "scope": "national",
+    "jurisdiction": "IN",
+    "recognition_source": "https://www.eci.gov.in/list-of-political-parties/",
+    "website": null,
+    "source": "https://www.eci.gov.in/list-of-political-parties/",
+    "reviewed_on": "2026-12-04",
+    "contacts": [],
+    "notes": "Candidate website bahujansamajparty.net requires independent official-domain confirmation."
+  },
+  {
+    "id": "in-party:cpi(m)",
+    "code": "CPI(M)",
+    "name": "Communist Party of India (Marxist)",
+    "scope": "national",
+    "jurisdiction": "IN",
+    "recognition_source": "https://www.eci.gov.in/list-of-political-parties/",
+    "website": "https://cpim.org/",
+    "source": "https://cpim.org/contact-us/",
+    "reviewed_on": "2026-12-04",
+    "contacts": [
+      {
+        "type": "email",
+        "value": "cc@cpim.org",
+        "purpose": "central committee",
+        "source": "https://cpim.org/contact-us/",
+        "reviewed_on": "2026-12-04",
+        "status": "source_listed_not_delivery_tested"
+      },
+      {
+        "type": "telephone",
+        "value": "+911123344918",
+        "purpose": "central office",
+        "source": "https://cpim.org/contact-us/",
+        "reviewed_on": "2026-12-04",
+        "status": "source_listed_not_delivery_tested"
+      },
+      {
+        "type": "telephone",
+        "value": "+911123363692",
+        "purpose": "central office",
+        "source": "https://cpim.org/contact-us/",
+        "reviewed_on": "2026-12-04",
+        "status": "source_listed_not_delivery_tested"
+      },
+      {
+        "type": "telephone",
+        "value": "+911123747435",
+        "purpose": "central office",
+        "source": "https://cpim.org/contact-us/",
+        "reviewed_on": "2026-12-04",
+        "status": "source_listed_not_delivery_tested"
+      },
+      {
+        "type": "telephone",
+        "value": "+911123747436",
+        "purpose": "central office",
+        "source": "https://cpim.org/contact-us/",
+        "reviewed_on": "2026-12-04",
+        "status": "source_listed_not_delivery_tested"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "in-party:inc",
+    "code": "INC",
+    "name": "Indian National Congress",
+    "scope": "national",
+    "jurisdiction": "IN",
+    "recognition_source": "https://www.eci.gov.in/list-of-political-parties/",
+    "website": "https://inc.in/",
+    "source": "https://inc.in/locate-office",
+    "reviewed_on": "2026-12-04",
+    "contacts": [
+      {
+        "type": "email",
+        "value": "connect@inc.in",
+        "purpose": "public correspondence",
+        "source": "https://inc.in/",
+        "reviewed_on": "2026-12-04",
+        "status": "source_listed_not_delivery_tested"
+      },
+      {
+        "type": "email",
+        "value": "indirabhawan@inc.in",
+        "purpose": "headquarters",
+        "source": "https://inc.in/",
+        "reviewed_on": "2026-12-04",
+        "status": "source_listed_not_delivery_tested"
+      },
+      {
+        "type": "telephone",
+        "value": "+911165206520",
+        "purpose": "headquarters",
+        "source": "https://inc.in/locate-office",
+        "reviewed_on": "2026-12-04",
+        "status": "source_listed_not_delivery_tested"
+      },
+      {
+        "type": "telephone",
+        "value": "+911165206521",
+        "purpose": "headquarters",
+        "source": "https://inc.in/locate-office",
+        "reviewed_on": "2026-12-04",
+        "status": "source_listed_not_delivery_tested"
+      },
+      {
+        "type": "telephone",
+        "value": "+911123019080",
+        "purpose": "24 Akbar Road office",
+        "source": "https://inc.in/locate-office",
+        "reviewed_on": "2026-12-04",
+        "status": "source_listed_not_delivery_tested"
+      }
+    ],
+    "notes": null
+  },
+  {
+    "id": "in-party:npp",
+    "code": "NPP",
+    "name": "National People's Party",
+    "scope": "national",
+    "jurisdiction": "IN",
+    "recognition_source": "https://www.eci.gov.in/list-of-political-parties/",
+    "website": "https://nppindia.in/",
+    "source": "https://nppindia.in/",
+    "reviewed_on": "2026-12-04",
+    "contacts": [
+      {
+        "type": "email",
+        "value": "connect@nppindia.in",
+        "purpose": "public correspondence",
+        "source": "https://nppindia.in/",
+        "reviewed_on": "2026-12-04",
+        "status": "source_listed_not_delivery_tested"
+      }
+    ],
+    "notes": "Office telephone not confirmed."
+  }
+]

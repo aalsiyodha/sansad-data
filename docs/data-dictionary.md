@@ -40,3 +40,6 @@ people: id, name, identity_status, identifiers, provenance. parties: id, label, 
 
 ## Enrichment and geography
 Profiles: source_member_id, namespace, name, house, state, constituency, party, party_short, source_status, reported_terms, qualification, profession, other_professions, portrait_url, portrait_rights, source, source_blob_sha, person_id (nullable). gender_source_reported may be absent in older exports. Historical membership rows retain source ID and term; earlier party and constituency are null rather than inferred. PIN index: boundary_edition_id, boundary_vintage, sources, pins, seats, quality, independently_verified. Each PIN contains matches (id, fraction), coverage, possible_sliver and ambiguous. See pincode.md. Legislative model groups institutions, terms, boundary editions, memberships, seat_versions, gender_observations, reservation_observations and boundary_lineage. Empty collections do not establish absence of real-world attributes.
+
+## Party directory
+party-directory.json contains source-scoped id, code, name, scope, jurisdiction, recognition_source, website, source, reviewed_on, contacts and notes. party-contacts.csv flattens contacts using party_id, party_code, type, value, purpose, source, reviewed_on and status. No verified legacy party ID join.
