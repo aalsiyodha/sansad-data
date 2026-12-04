@@ -2,7 +2,7 @@
 
 Independent, non-partisan, reusable Indian parliamentary, electoral and legislative data infrastructure inspired by ParlParse. Not affiliated with Parliament. Built for developers, researchers and civic-tech projects, including [SansadConnect](https://github.com/aalsiyodha/sansad-connect).
 
-**Release status:** v0.4 code is committed to main. End-to-end workflow execution, generated bulk releases and full standards conformance are not yet confirmed.
+**Release status:** v0.4 code is committed to main. The push-triggered validation pipeline [passed](https://github.com/aalsiyodha/sansad-data/actions/runs/47243698729) (tests, normalization, schema validation, catalog and standards generation). Live official API collection and publication were skipped in that run; end-to-end refresh, generated bulk releases and full standards conformance remain unconfirmed. Earlier RTI Wiki refresh failures were reported as HTTP 403 by independent review.
 
 ## Data availability
 
@@ -63,6 +63,12 @@ Popolo-oriented representative projections, DCAT 3 and PROV-O JSON-LD, Frictionl
 ## Sources and licensing
 
 Code MIT; original data contributions CC BY 4.0 (see LICENSE-DATA.md). Third-party collections retain applicable terms. RTI Wiki directory and Know More India data are attributed; official verification via https://sansad.in/ls/members and https://sansad.in/rs/members. Public availability alone does not establish redistribution rights. No political rankings or bulk personal mobile numbers.
+
+## Independent review and outstanding work
+
+An independent Z.ai review identified the official roster endpoints and weaknesses in RTI Wiki availability, identity resolution and CI. The official-source adapter, conservative migration, privacy allowlist, validation-only roster push runs, timeout and party-membership projection are implemented. Official API envelope/pagination compatibility, KMI member-number reconciliation, seat-level coverage, stable rebuilds, failure telemetry, pin-drift detection, DCAT validation and SQLite distribution remain open. Do not treat a successful push validation as a successful live refresh.
+
+ParliamentWatch (https://github.com/pranaykotas/parliamentwatch) is a promising committee metadata source. Its latest config identifies the newer RS endpoint `https://integration.rajyasabha.digital/committee-integration/api/v1/web/committee-reports`; the legacy RS endpoint is reported stale. Integration is not yet implemented. Preserve source-specific attribution and avoid assigning RS reports to arbitrary Lok Sabha terms.
 
 ## Next priorities
 
