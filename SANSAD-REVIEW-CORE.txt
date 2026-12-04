@@ -1,0 +1,587 @@
+Sansad Data source review — exact files at main commit 6170b98b6eb0825ff78e355f1931ff193e9d1836
+Repository: https://github.com/aalsiyodha/sansad-data
+Part 1: Core code and workflows. No bulk data.
+
+## README.md
+
+````
+# Sansad Data
+
+Open, independent and non-partisan parliamentary and electoral data for India. Built for developers, researchers, journalists and civic-tech projects.
+
+**Version:** v0.4 (development)
+
+## Available data
+
+| Dataset | Availability |
+|---|---|
+| Parliamentary directory | 781 source-reported MP records (540 Lok Sabha, 241 Rajya Sabha) |
+| Lok Sabha member history | Know More India LS18 snapshot |
+| Parliamentary questions | Import pipeline for LS13–18; bulk release not yet confirmed |
+| Committees, debates, elections, MPLADS and geography | Planned |
+
+Records are observations, not a certified current roster. Official identity reconciliation is ongoing.
+
+## Use the data
+
+- [Member directory (JSON)](data/members.json)
+- [Member directory (CSV)](data/members.csv)
+- [Lok Sabha member snapshot](data/external/knowmoreindia/members_ls18.csv)
+- [Dataset releases](https://github.com/aalsiyodha/sansad-data/releases)
+- [Developer contract](docs/developer-contract.md)
+- [Source registry](data/external/sources.json)
+
+Pin a commit or release for reproducible analysis. Generated exports are available only after successful publication.
+
+## How it works
+
+Official and supplementary sources → weekly collection → normalisation → identity reconciliation → validation → publication.
+
+Small datasets use JSON, CSV and JSONL. Bulk question exports are designed for compressed CSV, Parquet and DuckDB through GitHub Releases. Representative exports follow a Popolo-oriented model; catalogue and provenance use DCAT and PROV-O vocabularies. Full standards conformance remains under validation.
+
+## Updates and status
+
+Routine refreshes are weekly. Code changes run validation; scheduled and manual runs may publish. The [validation workflow](https://github.com/aalsiyodha/sansad-data/actions/runs/47243698729) passed against the existing snapshot. Live Digital Sansad collection and bulk publication remain unconfirmed. Failed collection must preserve the previous published snapshot.
+
+## Run locally
+
+Use Python 3.12 in a disposable checkout.
+
+```sh
+python -m pip install jsonschema==4.25.1 duckdb==1.4.3
+python -m unittest discover -s tests
+python collectors/normalize.py
+python collectors/validate_release.py
+python collectors/build_catalog.py
+python collectors/export_standards.py
+```
+
+For live roster collection, run `python collectors/official_roster.py` and `python collectors/reconcile_official.py` before normalisation. For bulk questions, run `python collectors/import_external_questions.py` separately.
+
+## Sources and licence
+
+Primary collection targets Digital Sansad. Existing snapshots include RTI Wiki and Know More India. Code: MIT; original data contributions: CC BY 4.0. Third-party collections retain applicable terms. See [data licensing](LICENSE-DATA.md). No bulk personal mobile numbers or political rankings.
+
+## Contribute
+
+Open an issue with the record ID, source URL and proposed correction. Contributions of verified datasets, source adapters and identity crosswalks are welcome.
+
+````
+
+## docs/developer-contract.md
+
+````
+# Developer contract and update policy (v0.2)
+
+## Consumer contract
+Use the repository's data/catalog.json as the entry point. Dataset paths are repository-relative; use a Git commit SHA for reproducible downloads and main only for discovery. A catalog entry reports availability, format, record count where measured, byte size, SHA-256, source and schema version. Never assume that a registered source has been imported. No API key or database required for static files.
+
+## Architecture
+Source observations -> source-specific validation -> reviewed identity crosswalks -> canonical tables -> versioned exports. Preserve raw identifiers and provenance; retain distinct upstream licences and isolate share-alike collections. Public facts can be independently verified and represented in our own schema; do not assume public availability authorizes copying protected expression, code, or original compilations. Do not publish mobile numbers or personal contact details.
+
+## Planned canonical tables
+people; identifiers (namespace, external_id, person_id, evidence, review_status); organizations; constituencies (boundary_vintage, official_code); memberships (person_id, organization_id, constituency_id, start/end if known); election_results; affidavit_observations; questions; question_participants; debates; debate_participants; committees; committee_memberships; reports; mplads_works; mplads_stage_observations; geographic_crosswalks. Use foreign keys, not display names. Never silently infer terms, current status, identity matches or court outcomes. Store unknown as null; preserve zero only if observed. Question key includes house, legislature/session, type and number; retain duplicate observations. MPLADS work IDs must be scoped to source/MP as appropriate. Separate recommendation, sanction, disbursement, expenditure and completion. Source dates and retrieval dates are distinct. PIN mappings may be one-to-many and are not proof of voter eligibility.
+
+## Automatic updates
+All routine discovery and refresh jobs run weekly. Manual corrections and explicit historical backfills may run on demand. Changed pinned blobs require review before publishing.
+
+Each adapter should use bounded retries with backoff, conditional requests where supported, respectful rate limits, explicit timeouts and incremental checkpoints. Record last attempt, last success, last change, source version, row counts, rejected records and error summaries separately. Detect coverage regression, missing fields, invalid foreign keys and unexplained changes. Stage before publication; a failed refresh must not replace the previous good snapshot. Serialize publication jobs to avoid competing pushes. Publish deterministic shards and checksums; use releases or external storage for files too large for GitHub. Avoid artificial commits when content is unchanged. Record schema-breaking changes in a changelog and preserve old versions. Never mark a failed or absent import as zero records.
+
+## Consumers
+Python: requests or pandas can read CSV/JSON directly from raw.githubusercontent.com/aalsiyodha/sansad-data/<commit>/ plus the catalog path. JavaScript: fetch the catalog, then fetch a selected entry's relative path from the same commit. Do not fetch every large corpus into a mobile UI. Use term/year shards and local indexes. JSON/CSV/JSONL first; Parquet/GeoJSON when corresponding validated exports exist.
+
+## Contribution checklist
+Provide source URL, retrieval method, fields, expected coverage, update cadence, rights/attribution, sample fixtures, validation tests, and documented identity namespace. Do not merge based on name alone. Distinguish source-reported facts from verified facts. No political scores in canonical datasets.
+
+## Standards profile
+Popolo-oriented JSON for representative observations; DCAT 3 and PROV-O vocabulary JSON-LD; Frictionless Data Package for CSV. These are initial projections with local relationship checks, not certified conformance. Existing paths and IDs are retained. Akoma Ntoso 3.1, NIST election CDF, OC4IDS, GeoJSON RFC 7946 and JSON Schema are target standards; no claim of implementation until validated against upstream specifications. Affidavit and PIN crosswalk extensions require separate documented profiles.
+
+````
+
+## schemas/membership-observations.schema.json
+
+````
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sansad Data membership observations",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "person_id",
+      "party_id",
+      "constituency_id",
+      "house",
+      "state",
+      "observed_on",
+      "term_start",
+      "term_end",
+      "status",
+      "provenance"
+    ],
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "person_id": {
+        "type": "string"
+      },
+      "party_id": {
+        "type": "string"
+      },
+      "constituency_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "house": {
+        "enum": [
+          "LS",
+          "RS"
+        ]
+      },
+      "state": {
+        "type": "string",
+        "minLength": 1
+      },
+      "observed_on": {
+        "type": "string",
+        "format": "date"
+      },
+      "term_start": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "term_end": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "status": {
+        "const": "reported_current_unverified"
+      },
+      "provenance": {
+        "type": "object",
+        "required": [
+          "source",
+          "imported_on",
+          "official_directory"
+        ]
+      }
+    },
+    "additionalProperties": false
+  }
+}
+````
+
+## collectors/official_roster.py
+
+````
+"""Undocumented first-party roster endpoints; fail closed on schema or coverage drift."""
+import csv, datetime, json, pathlib, time, urllib.request, urllib.parse, unicodedata, re
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+ENDPOINTS={'LS':('https://sansad.in/api_ls/member',{'loksabha':18,'sitting':1}),'RS':('https://sansad.in/api_rs/member/sitting-members',{'mpFlag':1})}
+def val(row,*keys):
+    for key in keys:
+        v=row.get(key)
+        if isinstance(v,(str,int)) and str(v).strip(): return str(v).strip()
+    return ''
+def canon(s): return ' '.join(unicodedata.normalize('NFKC',s).casefold().split())
+def state(s):
+    return {'nct of delhi':'Delhi','national capital territory of delhi':'Delhi','jammu & kashmir':'Jammu and Kashmir','orissa':'Odisha','keralam':'Kerala'}.get(canon(s),s)
+def shape(obj):
+    if isinstance(obj,list): return obj,None
+    if not isinstance(obj,dict): raise ValueError('Unexpected response type')
+    for k in ['content','data','members','memberList','result']:
+        if isinstance(obj.get(k),list): return obj[k],obj.get('totalElements',obj.get('totalRecords'))
+        if isinstance(obj.get(k),dict):
+            try: return shape(obj[k])
+            except ValueError: pass
+    raise ValueError('Unknown roster response envelope')
+def retrieve(house):
+    base,params=ENDPOINTS[house]; result=[]; seen=set(); size=100
+    for page in range(15):
+        url=base+'?'+urllib.parse.urlencode(dict(params,page=page,size=size))
+        req=urllib.request.Request(url,headers={'Accept':'application/json','User-Agent':'SansadData/0.4 (weekly public roster; github.com/aalsiyodha/sansad-data)'})
+        with urllib.request.urlopen(req,timeout=45) as res:
+            raw=res.read(8_000_001)
+        if len(raw)>8_000_000: raise ValueError('oversize response')
+        rows,total=shape(json.loads(raw))
+        if not rows: break
+        for r in rows:
+            item=project(r,house,url)
+            if item['official_id'] in seen: raise ValueError('Repeated member or pagination ignored')
+            seen.add(item['official_id']); result.append(item)
+        if total is not None and len(result)>=int(total):
+            if len(result)!=int(total): raise ValueError('Total mismatch')
+            break
+        if len(rows)<size: break
+        time.sleep(1)
+    else: raise ValueError('Pagination cap reached')
+    return result
+def project(r,house,url):
+    member=val(r,'mpsno','mpSno')
+    name=' '.join(x for x in [val(r,'firstName'),val(r,'lastName')] if x)
+    name=name or val(r,'memberName','mpName','name')
+    st=state(val(r,'stateName','state','stateSname'))
+    party=val(r,'partySname','partyCode','partyName','party')
+    seat=val(r,'constituencyName','constituency','constituencySname','pcName')
+    if not member or not name or not st or not party or (house=='LS' and not seat): raise ValueError('Required official field missing: '+house)
+    category='nominated' if canon(st)=='nominated' else 'reported_member'
+    return dict(name=name,state=st,party=party,house=house,constituency=seat if house=='LS' else '',source='https://sansad.in/'+house.lower()+'/members',retrieved_url=url,official_id=member,official_namespace='digital-sansad-'+house.lower()+'-mpsno',member_category=category,reported_notification_date=val(r,'notificationDate'),reported_expiration_date=val(r,'expirationDate'),emails=[])
+def main():
+    rows=retrieve('LS')+retrieve('RS')
+    counts={h:sum(r['house']==h for r in rows) for h in ENDPOINTS}
+    if not 480<=counts['LS']<=543 or not 210<=counts['RS']<=245: raise ValueError('Unexpected coverage '+str(counts))
+    rows.sort(key=lambda r:(r['house'],r['official_id']))
+    data=ROOT/'data'; path=data/'members.json'
+    previous=json.loads(path.read_text()) if path.exists() else {}
+    if previous.get('members')==rows: return
+    payload=dict(complete=False,updated=datetime.date.today().isoformat(),source='Digital Sansad official roster endpoints; source-reported membership',members=rows)
+    path.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+'\n')
+    with (data/'members.csv').open('w',encoding='utf-8',newline='') as f:
+        w=csv.DictWriter(f,fieldnames=['name','house','state','constituency','party','source','official_namespace','official_id','member_category'],extrasaction='ignore');w.writeheader();w.writerows(rows)
+if __name__=='__main__': main()
+
+````
+
+## collectors/reconcile_official.py
+
+````
+"""Conservative reconciliation: unique exact normalized name + state + LS seat, no fuzzy merges."""
+import json, pathlib, re, unicodedata, collections, csv
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+def norm(s):
+    s=unicodedata.normalize('NFKC',s).casefold()
+    s=re.sub(r'^(?:(?:shri|smt|dr|prof|adv|thiru|chh|com|kumari|sh|shrimat[iy])\.?\s+)+','',s)
+    return ' '.join(re.findall(r'\w+',s))
+def signature(r):
+    st=norm(r['state'])
+    st={'nct of delhi':'delhi','national capital territory of delhi':'delhi','jammu kashmir':'jammu and kashmir','keralam':'kerala','orissa':'odisha'}.get(st,st)
+    return (r['house'],st,norm(r['name']),norm(r.get('constituency','')))
+def label_key(r): return '|'.join(' '.join(unicodedata.normalize('NFKC',r[k]).casefold().split()) for k in ('house','state','name'))
+def reconcile(old,new,registry):
+    a=collections.defaultdict(list); b=collections.defaultdict(list)
+    for r in old: a[signature(r)].append(r)
+    for r in new: b[signature(r)].append(r)
+    pending=[]; links=[]
+    for r in new:
+        ns=r['official_namespace']; ext=r['official_id']; key=ns+'|'+ext
+        if key in registry: continue
+        candidates=a[signature(r)]
+        if len(candidates)==len(b[signature(r)])==1:
+            p=registry.get(label_key(candidates[0]))
+            if p and p not in [x['person_id'] for x in links] and p not in [v for k,v in registry.items() if k.startswith(ns+'|')]:
+                registry[key]=p
+                links.append(dict(namespace=ns,external_id=ext,person_id=p,method='unique_exact_name_state_seat',status='provisional_exact_match'))
+                continue
+        pending.append(dict(namespace=ns,external_id=ext,name=r['name'],state=r['state'],constituency=r.get('constituency'),candidate_count=len(candidates)))
+    return links,pending
+def main():
+    data=ROOT/'data'
+    import subprocess
+    old=json.loads(subprocess.check_output(['git','show','HEAD:data/members.json'],cwd=ROOT))
+    new=json.loads((data/'members.json').read_text())
+    reg=data/'identity-registry.json'; registry=json.loads(reg.read_text())
+    links,pending=reconcile(old['members'],new['members'],registry)
+    reg.write_text(json.dumps(registry,sort_keys=True,indent=2)+'\n')
+    # Retain historical evidence, rather than rewriting it on the next unchanged run.
+    path=data/'identity-reconciliation.json'; previous=json.loads(path.read_text()) if path.exists() else {'links':[]}
+    previous['links']+=links
+    previous['pending']=pending
+    path.write_text(json.dumps(previous,ensure_ascii=False,indent=2)+'\n')
+if __name__=='__main__': main()
+
+````
+
+## collectors/normalize.py
+
+````
+"""Publish normalized, provisional identity observations without guessing cross-house matches."""
+import csv, json, pathlib, re, unicodedata, uuid, collections, hashlib, datetime
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+NS=uuid.UUID("2144c8b4-3489-49f6-8f41-8b0ce1e2dcf2")
+def canonical(s):
+    return " ".join(unicodedata.normalize("NFKC",s).casefold().split())
+def uid(kind,key): return kind+":"+str(uuid.uuid5(NS,kind+"|"+key))
+def identity_key(row):
+    if row.get("official_id"): return row["official_namespace"]+"|"+row["official_id"]
+    return "|".join(canonical(row[k]) for k in ("house","state","name"))
+def normalize(snapshot,registry):
+    rows=snapshot["members"]
+    stamp=snapshot["updated"]
+    datetime.date.fromisoformat(stamp)
+    counts=collections.Counter(r["house"] for r in rows)
+    if set(counts)!={"LS","RS"} or not 480<=counts["LS"]<=543 or not 210<=counts["RS"]<=245: raise ValueError("Unexpected house coverage")
+    keys=[identity_key(r) for r in rows]
+    if len(set(keys))!=len(keys): raise ValueError("Duplicate source identities")
+    people={}; parties={}; observations=[]; seats={}
+    for row,key in zip(rows,keys):
+        if any(not isinstance(row[k],str) or not row[k].strip() for k in ("name","state","party","house")): raise ValueError("Missing required field")
+        if key not in registry: registry[key]=uid("person",key) if row.get("official_id") else "person:"+str(uuid.uuid4())
+        person=registry[key]
+        if person in people: raise ValueError("Conflicting simultaneous identity assignments")
+        party=uid("party-label",canonical(row["party"]))
+        parties[party]={"id":party,"label":row["party"],"status":"source_label_unresolved"}
+        seat=None
+        if row["house"]=="LS" and row.get("constituency"):
+            seat=uid("seat-label",canonical(row["state"])+"|"+canonical(row["constituency"]))
+            if seat in seats: raise ValueError("Multiple observed representatives for one seat")
+            seats[seat]={"id":seat,"name":row["constituency"],"state":row["state"],"status":"provisional_not_eci_id"}
+        provenance={"source":snapshot["source"],"imported_on":stamp,"official_directory":row["source"],"retrieved_url":row.get("retrieved_url"),"verification_url":row["source"],"reported_notification_date":row.get("reported_notification_date"),"reported_expiration_date":row.get("reported_expiration_date"),"member_category":row.get("member_category")}
+        people[person]={"id":person,"name":row["name"],"identity_status":"provisional","identifiers":[{"scheme":row["official_namespace"],"identifier":row["official_id"]}] if row.get("official_id") else [],"provenance":provenance}
+        observations.append({"id":uid("observation",person+"|"+stamp),"person_id":person,"party_id":party,"constituency_id":seat,"house":row["house"],"state":row["state"],"observed_on":stamp,"term_start":None,"term_end":None,"status":"reported_current_unverified","provenance":provenance})
+    quality={"imported_on":stamp,"records":len(rows),"by_house":dict(counts),"provisional_person_ids":len(people),"official_person_ids_verified":0,"missing_ls_constituency":sum(r["house"]=="LS" and not r.get("constituency") for r in rows),"membership_independently_verified":False,"identity_crosswalk_complete":False,"geography_complete":False,"notes":["Observation date is not term start.","Names are not globally unique; no automated cross-house merges.","Party and seat label IDs are not official identifiers."]}
+    return {"people":list(people.values()),"parties":list(parties.values()),"constituencies":list(seats.values()),"membership-observations":observations,"quality":quality,"identity-registry":registry}
+def write(path,obj):
+    tmp=path.with_suffix(path.suffix+".tmp")
+    tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2,sort_keys=True)+"\n",encoding="utf-8");tmp.replace(path)
+def main():
+    data=ROOT/"data"; snapshot=json.loads((data/"members.json").read_text(encoding="utf-8"))
+    reg=data/"identity-registry.json"
+    registry=json.loads(reg.read_text()) if reg.exists() else {}
+    tables=normalize(snapshot,registry)
+    history=data/"history"; history.mkdir(exist_ok=True)
+    digest=hashlib.sha256(json.dumps(snapshot,sort_keys=True,ensure_ascii=False).encode()).hexdigest()[:16]
+    historical=history/(snapshot["updated"]+"-"+digest+".json")
+    if not historical.exists(): write(historical,tables["membership-observations"])
+    for name,table in tables.items(): write(data/(name+".json"),table)
+    for name in ("people","parties","constituencies","membership-observations"):
+        path=data/(name+".jsonl");path.write_text("".join(json.dumps(r,ensure_ascii=False,sort_keys=True)+"\n" for r in tables[name]),encoding="utf-8")
+    print(json.dumps(tables["quality"],indent=2))
+if __name__=="__main__": main()
+
+````
+
+## collectors/validate_release.py
+
+````
+"""Publication gates for roster observations, retaining previous committed snapshot on failure."""
+import json, pathlib, os, datetime, hashlib, csv, subprocess
+from jsonschema import Draft202012Validator, FormatChecker
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+def read(name): return json.loads((ROOT/'data'/name).read_text())
+def validate():
+    obs=read('membership-observations.json')
+    schema=json.loads((ROOT/'schemas/membership-observations.schema.json').read_text())
+    Draft202012Validator(schema,format_checker=FormatChecker()).validate(obs)
+    ids={k:{r['id'] for r in read(k+'.json')} for k in ['people','parties','constituencies']}
+    if len({r['id'] for r in obs})!=len(obs): raise ValueError('duplicate observations')
+    for r in obs:
+        if r['person_id'] not in ids['people'] or r['party_id'] not in ids['parties'] or (r['constituency_id'] is not None and r['constituency_id'] not in ids['constituencies']): raise ValueError('broken foreign key')
+    old=subprocess.run(['git','show','HEAD:data/membership-observations.json'],cwd=ROOT,capture_output=True,text=True)
+    if old.returncode==0:
+        prior=json.loads(old.stdout)
+        a={r['person_id'] for r in prior}; b={r['person_id'] for r in obs}
+        if len(a-b)/max(len(a),1)>.02 and os.getenv('REVIEWED_TRANSITION')!='true': raise ValueError('Unexpected identity removals; review election/vacancy transition before publishing')
+    return obs
+def main():
+    obs=validate()
+    # A source label is only an observation key, not a verified external person identifier.
+    registry=read('identity-registry.json')
+    rows=[dict(person_id=v,namespace=k.split('|',1)[0] if k.startswith('digital-sansad-') else 'rti-wiki-observation-key',external_id=k.split('|',1)[1] if k.startswith('digital-sansad-') else k,review_status='source_reported' if k.startswith('digital-sansad-') else 'provisional',evidence_url='https://sansad.in/' if k.startswith('digital-sansad-') else 'https://righttoinformation.wiki/') for k,v in sorted(registry.items())]
+    with (ROOT/'data/identifiers.csv').open('w',encoding='utf-8',newline='') as f:
+        w=csv.DictWriter(f,fieldnames=['person_id','namespace','external_id','review_status','evidence_url']);w.writeheader();w.writerows(rows)
+    now=datetime.datetime.now(datetime.timezone.utc).isoformat()
+    payload=sorted((r['person_id'],r['party_id'],r['constituency_id'] or '',r['house'],r['state']) for r in obs)
+    digest=hashlib.sha256(json.dumps(payload).encode()).hexdigest()
+    path=ROOT/'data/status.json'
+    old=json.loads(path.read_text()) if path.exists() else {}
+    status=dict(last_attempted=now,last_success=now,last_change=old.get('last_change',now) if old.get('digest')==digest else now,digest=digest,records=len(obs),previous_good_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),scope='roster; success recorded only on published validated commit')
+    path.write_text(json.dumps(status,indent=2)+'\n')
+if __name__=='__main__': main()
+
+````
+
+## collectors/import_external_questions.py
+
+````
+"""Import pinned CC BY question metadata; preserve upstream rows and duplicate observations."""
+import csv, hashlib, io, json, pathlib, tempfile, urllib.request, urllib.error, time, os, gzip, shutil
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+DEST=ROOT/'data/external/knowmoreindia'
+BULK=ROOT/'build'/'questions'
+HEADER='lok_sabha,session,type,question_no,date,ministry,subject,members,pdf_url,pdf_url_hindi,doc_url,doc_url_hindi'.split(',')
+def main():
+    registry=json.loads((ROOT/'data/external/sources.json').read_text())
+    source=registry['sources'][0]
+    if source['repo']!='knowmoreindia/parliament-questions-data' or source['license']!='CC-BY-4.0': raise ValueError('Unexpected source or licence')
+    results=[]
+    with tempfile.TemporaryDirectory() as tmp:
+        stage=pathlib.Path(tmp)
+        for n,sha in source['question_blob_sha'].items():
+            path=f'data/questions/ls{n}.csv'
+            url='https://raw.githubusercontent.com/knowmoreindia/parliament-questions-data/main/'+path
+            for attempt in range(3):
+                try:
+                    with urllib.request.urlopen(url,timeout=120) as response:
+                        raw=response.read(100_000_001)
+                    break
+                except (OSError, urllib.error.URLError):
+                    if attempt==2: raise
+                    time.sleep(2**attempt)
+            if len(raw)>100_000_000: raise ValueError('oversize source')
+            blob=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+            if blob!=sha: raise ValueError(f'Upstream changed: {path}; review and repin')
+            reader=csv.DictReader(io.StringIO(raw.decode('utf-8-sig'),newline=''))
+            if reader.fieldnames!=HEADER: raise ValueError('schema mismatch')
+            count=0; keys=set(); duplicates=0
+            for row in reader:
+                if None in row or any(v is None for v in row.values()) or row['lok_sabha']!=n or not row['question_no'] or not row['session']: raise ValueError('invalid row')
+                key=tuple(row[k] for k in ('lok_sabha','session','type','question_no'))
+                duplicates+=key in keys; keys.add(key); count+=1
+            if count<10000: raise ValueError('unexpectedly incomplete source')
+            name=f'ls{n}.csv'; (stage/name).write_bytes(raw)
+            results.append(dict(file=name,rows=count,duplicate_keys=duplicates,source=url,git_blob_sha=sha,sha256=hashlib.sha256(raw).hexdigest()))
+        BULK.mkdir(parents=True,exist_ok=True)
+        import duckdb
+        db=duckdb.connect(str(BULK/'questions.duckdb'))
+        db.execute('CREATE OR REPLACE TABLE questions AS SELECT * FROM read_csv(?, all_varchar=true, header=true, union_by_name=true)', [[str(stage/r['file']) for r in results]])
+        db.execute('CREATE OR REPLACE VIEW question_participants AS SELECT lok_sabha, session, type, question_no, trim(member) AS source_member_name, NULL::VARCHAR AS person_id FROM questions, unnest(string_split(members, \';\')) AS t(member) WHERE trim(member) <> \'\'')
+        for table in ['questions','question_participants']:
+            db.execute(f'COPY (SELECT * FROM {table}) TO ? (FORMAT PARQUET, COMPRESSION ZSTD)', [str(BULK/(table+'.parquet'))])
+        db.close()
+        for r in results:
+            target=BULK/(r['file']+'.gz')
+            with target.open('wb') as dest, (stage/r['file']).open('rb') as src:
+                with gzip.GzipFile(filename='',mode='wb',fileobj=dest,mtime=0) as z: shutil.copyfileobj(src,z)
+        (BULK/'LICENSE').write_bytes((DEST/'LICENSE').read_bytes())
+        assets=[dict(file=p.name,bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in sorted(BULK.iterdir()) if p.is_file() and p.name!='manifest.json']
+        manifest=dict(license='CC-BY-4.0',attribution=source['attribution'],files=results,assets=assets,total_rows=sum(r['rows'] for r in results),identity_links='unresolved; no automatic name joins',dedup_key=['lok_sabha','session','type','question_no'],duplicate_policy='preserved upstream observations')
+        (BULK/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+if __name__=='__main__': main()
+
+````
+
+## .github/workflows/refresh.yml
+
+````
+name: Refresh public directory
+on:
+  workflow_dispatch:
+    inputs:
+      reviewed_transition:
+        description: 'Allow reviewed large roster transition'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - 'collectors/**'
+      - 'tests/**'
+      - '.github/workflows/refresh.yml'
+  schedule:
+    - cron: '23 3 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: sansad-data-publication
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install jsonschema==4.25.1
+      - run: python -m unittest discover -s tests
+      - run: python collectors/official_roster.py
+        if: github.event_name != 'push' && github.ref == 'refs/heads/main'
+      - run: python collectors/reconcile_official.py
+        if: github.event_name != 'push'
+      - run: python collectors/normalize.py
+      - run: python collectors/validate_release.py
+        env:
+          REVIEWED_TRANSITION: ${{ inputs.reviewed_transition }}
+      - run: python collectors/build_catalog.py
+      - run: python collectors/export_standards.py
+      - name: Publish validated snapshot
+        if: github.event_name != 'push'
+        run: |
+          set -euo pipefail
+          git config user.name "sansad-data-bot"
+          git config user.email "sansad-data-bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Refresh public directory"
+          # Never overwrite concurrent work or publish stale generated data.
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then exit 0; fi
+            git fetch origin main
+            if ! git diff --quiet HEAD^ origin/main -- collectors/ schemas/ tests/ data/ .github/workflows/; then
+              echo "::error::Source or data changed during refresh; rerun against current main."
+              exit 1
+            fi
+            git rebase origin/main
+            sleep "$attempt"
+          done
+          echo "::error::Publication failed after bounded retries."
+          exit 1
+
+````
+
+## .github/workflows/external-questions.yml
+
+````
+name: Import pinned external questions
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 4 * * 1'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/external-questions.yml'
+      - 'collectors/import_external_questions.py'
+      - 'data/external/sources.json'
+permissions:
+  contents: write
+concurrency:
+  group: sansad-data-publication
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install duckdb==1.4.3
+      - run: python -m py_compile collectors/import_external_questions.py
+      - run: python collectors/import_external_questions.py
+        if: github.event_name != 'push'
+      - name: Publish immutable bulk release
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="questions-$(sha256sum data/external/sources.json | cut -c1-16)"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Existing release; refusing to overwrite immutable assets."
+          else
+            gh release create "$tag" build/questions/* --target "$GITHUB_SHA" --title "Pinned parliamentary questions $tag" --notes "CC BY 4.0 — Know More India, from Digital Sansad. See manifest and licence. Duplicate source observations retained; participant identity links unresolved."
+          fi
+      - uses: actions/upload-artifact@v4
+        if: github.event_name != 'push'
+        with:
+          name: validated-question-assets
+          path: build/questions/
+
+````
