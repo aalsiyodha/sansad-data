@@ -1,0 +1,43 @@
+name: Publish application interoperability exports
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['collectors/build_interop.py','.github/workflows/interop.yml']
+  schedule:
+    - cron: '23 12 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: sansad-data-interop
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - name: Rebuild from latest main and publish with bounded retries
+        run: |
+          set -euo pipefail
+          git config user.name sansad-data-bot
+          git config user.email sansad-data-bot@users.noreply.github.com
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python -m collectors.build_interop
+            python collectors/build_catalog.py
+            python collectors/validate_catalog.py
+            python collectors/build_portal.py
+            git add data/interop/ data/catalog.json DATASETS.md
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Publish application interoperability exports"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep "$attempt"
+          done
+          exit 1

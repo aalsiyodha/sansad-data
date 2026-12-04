@@ -3,7 +3,7 @@
     "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/postal/boundaries/Datagov_Pincode_Boundaries.parquet",
     "source": "https://www.data.gov.in/catalog/all-india-pincode-boundary-geojson",
     "license": "Government Open Data License – India",
-    "sha256": null
+    "sha256": "6e9ea296b91f691e265656f4b596dc65546f37bf79518b37a9156c5aabc42a0e"
   },
   "electoral": {
     "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/india-pc-2024.parquet",

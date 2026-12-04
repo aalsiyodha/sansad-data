@@ -20,6 +20,9 @@ def build(root=ROOT):
     for path in sorted((data/'geography').glob('*/pincode-index.json')):
         specs.append(('pincode-'+path.parent.name,str(path.relative_to(data)),'json','Versioned approximate boundary intersection','See embedded source terms'))
     specs += [('party-directory','party-directory.json','json','Election Commission and public party office pages','Original factual compilation; see source terms'),('party-contacts','party-contacts.csv','csv','Public party office pages','Original factual compilation; see source terms')]
+    specs += [(i,'interop/'+p,'json','Sansad Data provisional source crosswalk','See source terms') for i,p in [('interop-directory','directory.json'),('person-crosswalk','person-crosswalk.json'),('seat-crosswalk','seat-crosswalk.json'),('unresolved-profiles','unresolved-profiles.json'),('interop-quality','quality.json')]]
+    for p in sorted((data/'interop/pins').glob('*.json')):
+        specs.append(('pincode-prefix-'+p.stem,str(p.relative_to(data)),'json','Approximate postal boundary intersection','See embedded source terms'))
     entries=[]
     for id,rel,fmt,source,license in specs:
         p=data/rel
