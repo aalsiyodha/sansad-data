@@ -1,0 +1,2478 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "610001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98685,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.01315,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610105": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610107": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610109": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610201": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610202": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610203": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610204": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610205": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610206": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "610207": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "611001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "611002": {
+      "ambiguous": true,
+      "coverage": 0.998797,
+      "matches": [
+        {
+          "fraction": 0.881729,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.117068,
+          "id": "Puducherry:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "611003": {
+      "ambiguous": false,
+      "coverage": 0.999904,
+      "matches": [
+        {
+          "fraction": 0.999904,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "611101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "611102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "611103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "611104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "611105": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "611106": {
+      "ambiguous": false,
+      "coverage": 0.983216,
+      "matches": [
+        {
+          "fraction": 0.983216,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "611108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "611109": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "611110": {
+      "ambiguous": false,
+      "coverage": 0.997886,
+      "matches": [
+        {
+          "fraction": 0.997886,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "611111": {
+      "ambiguous": true,
+      "coverage": 0.971434,
+      "matches": [
+        {
+          "fraction": 0.971434,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "611112": {
+      "ambiguous": false,
+      "coverage": 0.984054,
+      "matches": [
+        {
+          "fraction": 0.984054,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612105": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.519712,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.480288,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997991,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.002009,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "612203": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.818086,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.181914,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612204": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.763088,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.236912,
+          "id": "Tamil Nadu:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612303": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612401": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612402": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999997,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 3e-06,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "612501": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612502": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.896759,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.103241,
+          "id": "Tamil Nadu:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612503": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.886517,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.113483,
+          "id": "Tamil Nadu:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612504": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612601": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.963101,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.036899,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612602": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992982,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.007018,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612603": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612604": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.910911,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.089089,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612605": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.810975,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.189025,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612610": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612701": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983083,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.016917,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612702": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612703": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980318,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.019682,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612801": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612802": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982769,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.017231,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612803": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.971701,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.028299,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612804": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.657847,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.342153,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612901": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612902": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990965,
+          "id": "Tamil Nadu:27"
+        },
+        {
+          "fraction": 0.009035,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612903": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612904": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612905": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "612906": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.693131,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.306869,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.747545,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.252455,
+          "id": "Tamil Nadu:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.902671,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.097329,
+          "id": "Tamil Nadu:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.935282,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.064718,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613202": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613203": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.947398,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.051517,
+          "id": "Tamil Nadu:27"
+        },
+        {
+          "fraction": 0.001085,
+          "id": "Tamil Nadu:25"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "613204": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.738349,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.189228,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.072423,
+          "id": "Tamil Nadu:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613205": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995193,
+          "id": "Tamil Nadu:24"
+        },
+        {
+          "fraction": 0.004807,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "613303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.625251,
+          "id": "Tamil Nadu:24"
+        },
+        {
+          "fraction": 0.374749,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.8474,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.1526,
+          "id": "Tamil Nadu:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613402": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.854932,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.145068,
+          "id": "Tamil Nadu:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613403": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986356,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.013644,
+          "id": "Tamil Nadu:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.620363,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.379637,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613502": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980954,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.019046,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613503": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613504": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.919798,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.071256,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.008946,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613601": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613602": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613701": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613702": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987676,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.012324,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613703": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.944576,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.055424,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613704": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "613705": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614013": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614014": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986175,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.013825,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614015": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614016": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974933,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.025067,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614017": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.91967,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.08033,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614018": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614019": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.959551,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.040449,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614020": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.942595,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.057405,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.798706,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.201294,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.916643,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.083357,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614201": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984407,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.015593,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614203": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.700694,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.299306,
+          "id": "Tamil Nadu:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614204": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.811479,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.188521,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614206": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.612113,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.387887,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614207": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614208": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.538055,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.461945,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614210": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614211": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.510402,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.489598,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99427,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.00573,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.631003,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.306805,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.062192,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614402": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977049,
+          "id": "Tamil Nadu:28"
+        },
+        {
+          "fraction": 0.022951,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614403": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.805916,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.194084,
+          "id": "Tamil Nadu:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614404": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.519323,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.480677,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614601": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614602": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614612": {
+      "ambiguous": true,
+      "coverage": 0.998828,
+      "matches": [
+        {
+          "fraction": 0.922125,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.076703,
+          "id": "Tamil Nadu:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614613": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614614": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.93161,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.06839,
+          "id": "Tamil Nadu:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614615": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614616": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.820898,
+          "id": "Tamil Nadu:35"
+        },
+        {
+          "fraction": 0.174551,
+          "id": "Tamil Nadu:31"
+        },
+        {
+          "fraction": 0.004551,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "614617": {
+      "ambiguous": false,
+      "coverage": 0.999969,
+      "matches": [
+        {
+          "fraction": 0.999969,
+          "id": "Tamil Nadu:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614618": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614619": {
+      "ambiguous": false,
+      "coverage": 0.991435,
+      "matches": [
+        {
+          "fraction": 0.991435,
+          "id": "Tamil Nadu:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614620": {
+      "ambiguous": false,
+      "coverage": 0.99975,
+      "matches": [
+        {
+          "fraction": 0.99975,
+          "id": "Tamil Nadu:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614621": {
+      "ambiguous": false,
+      "coverage": 0.997959,
+      "matches": [
+        {
+          "fraction": 0.997959,
+          "id": "Tamil Nadu:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614622": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614623": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.91142,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.08858,
+          "id": "Tamil Nadu:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614624": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.939973,
+          "id": "Tamil Nadu:31"
+        },
+        {
+          "fraction": 0.060027,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614625": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614626": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614628": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.886307,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.103223,
+          "id": "Tamil Nadu:24"
+        },
+        {
+          "fraction": 0.01047,
+          "id": "Tamil Nadu:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614629": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614630": {
+      "ambiguous": true,
+      "coverage": 0.997931,
+      "matches": [
+        {
+          "fraction": 0.897228,
+          "id": "Tamil Nadu:35"
+        },
+        {
+          "fraction": 0.100703,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614701": {
+      "ambiguous": false,
+      "coverage": 0.99304,
+      "matches": [
+        {
+          "fraction": 0.99304,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614702": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614703": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614704": {
+      "ambiguous": true,
+      "coverage": 0.999892,
+      "matches": [
+        {
+          "fraction": 0.520284,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.479608,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614705": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999794,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.000206,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "614706": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614707": {
+      "ambiguous": false,
+      "coverage": 0.999097,
+      "matches": [
+        {
+          "fraction": 0.999097,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614708": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614710": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614711": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614712": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614713": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614714": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614715": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614716": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614717": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999658,
+          "id": "Tamil Nadu:29"
+        },
+        {
+          "fraction": 0.000342,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "614723": {
+      "ambiguous": false,
+      "coverage": 0.982881,
+      "matches": [
+        {
+          "fraction": 0.982881,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614738": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614801": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.828592,
+          "id": "Tamil Nadu:31"
+        },
+        {
+          "fraction": 0.144905,
+          "id": "Tamil Nadu:35"
+        },
+        {
+          "fraction": 0.026503,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614802": {
+      "ambiguous": false,
+      "coverage": 0.999744,
+      "matches": [
+        {
+          "fraction": 0.999744,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614803": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614804": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997712,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.002288,
+          "id": "Tamil Nadu:31"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "614805": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.420275,
+          "id": "Tamil Nadu:31"
+        },
+        {
+          "fraction": 0.410334,
+          "id": "Tamil Nadu:35"
+        },
+        {
+          "fraction": 0.169391,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614806": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614807": {
+      "ambiguous": true,
+      "coverage": 0.972582,
+      "matches": [
+        {
+          "fraction": 0.972582,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614808": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614809": {
+      "ambiguous": false,
+      "coverage": 0.985503,
+      "matches": [
+        {
+          "fraction": 0.985503,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614810": {
+      "ambiguous": false,
+      "coverage": 0.999432,
+      "matches": [
+        {
+          "fraction": 0.999432,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614901": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614902": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.855476,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.144524,
+          "id": "Tamil Nadu:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614903": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.899851,
+          "id": "Tamil Nadu:30"
+        },
+        {
+          "fraction": 0.100149,
+          "id": "Tamil Nadu:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614904": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614905": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "614906": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tamil Nadu:30"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Puducherry:1": {
+      "boundary_id": "in-pc-2024-reference:Puducherry:1",
+      "name": "Pondicherry",
+      "number": 1,
+      "state": "Puducherry"
+    },
+    "Tamil Nadu:24": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:24",
+      "name": "Tiruchirappalli",
+      "number": 24,
+      "state": "Tamil Nadu"
+    },
+    "Tamil Nadu:25": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:25",
+      "name": "Perambalur",
+      "number": 25,
+      "state": "Tamil Nadu"
+    },
+    "Tamil Nadu:27": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:27",
+      "name": "Chidambaram",
+      "number": 27,
+      "state": "Tamil Nadu"
+    },
+    "Tamil Nadu:28": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:28",
+      "name": "Mayiladuthurai",
+      "number": 28,
+      "state": "Tamil Nadu"
+    },
+    "Tamil Nadu:29": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:29",
+      "name": "Nagapattinam",
+      "number": 29,
+      "state": "Tamil Nadu"
+    },
+    "Tamil Nadu:30": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:30",
+      "name": "Thanjavur",
+      "number": 30,
+      "state": "Tamil Nadu"
+    },
+    "Tamil Nadu:31": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:31",
+      "name": "Sivaganga",
+      "number": 31,
+      "state": "Tamil Nadu"
+    },
+    "Tamil Nadu:35": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:35",
+      "name": "Ramanathapuram",
+      "number": 35,
+      "state": "Tamil Nadu"
+    }
+  }
+}

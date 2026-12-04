@@ -1,0 +1,1101 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "151001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151005": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99983,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.00017,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "151007": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967293,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.032707,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.892863,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.107137,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.946695,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.052131,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.001174,
+          "id": "Punjab:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "151104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.940631,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.032244,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.027125,
+          "id": "Punjab:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.827839,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.172161,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151106": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.969729,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.030271,
+          "id": "Punjab:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151108": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967142,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.032858,
+          "id": "Punjab:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151111": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.950104,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.049896,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.942245,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.057755,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.960967,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.039033,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151203": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151204": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.965276,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.034724,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151206": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.905066,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.094934,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151207": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151208": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151209": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996951,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.003049,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "151210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.816692,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.183308,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151211": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994343,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.005657,
+          "id": "Haryana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151212": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983629,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.016371,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151213": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993886,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.006114,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151214": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99388,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.00612,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992384,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.007616,
+          "id": "Haryana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99605,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.00395,
+          "id": "Haryana:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "151401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995907,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.003513,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.00058,
+          "id": "Haryana:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "151501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.861391,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.13367,
+          "id": "Punjab:12"
+        },
+        {
+          "fraction": 0.004939,
+          "id": "Haryana:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "151502": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.952258,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.047742,
+          "id": "Punjab:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151503": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995183,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.004817,
+          "id": "Haryana:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "151504": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.959394,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.040606,
+          "id": "Punjab:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151505": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99998,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 2e-05,
+          "id": "Haryana:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "151506": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996644,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.003356,
+          "id": "Haryana:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "151507": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98063,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.01937,
+          "id": "Haryana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151508": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151509": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "151510": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997102,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.002898,
+          "id": "Punjab:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "151511": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152002": {
+      "ambiguous": true,
+      "coverage": 0.999303,
+      "matches": [
+        {
+          "fraction": 0.998039,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.001264,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "152003": {
+      "ambiguous": true,
+      "coverage": 0.99549,
+      "matches": [
+        {
+          "fraction": 0.994212,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.001278,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "152004": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997082,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.002918,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "152005": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.823651,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.176349,
+          "id": "Punjab:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152020": {
+      "ambiguous": false,
+      "coverage": 0.998081,
+      "matches": [
+        {
+          "fraction": 0.998081,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152021": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.548506,
+          "id": "Punjab:3"
+        },
+        {
+          "fraction": 0.451494,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152022": {
+      "ambiguous": true,
+      "coverage": 0.999236,
+      "matches": [
+        {
+          "fraction": 0.996873,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.002363,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "152023": {
+      "ambiguous": false,
+      "coverage": 0.992677,
+      "matches": [
+        {
+          "fraction": 0.992677,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152024": {
+      "ambiguous": false,
+      "coverage": 0.997294,
+      "matches": [
+        {
+          "fraction": 0.997294,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152025": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.512005,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.487995,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152026": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996202,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.003798,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "152028": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.502298,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.497702,
+          "id": "Punjab:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152031": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.958902,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.034414,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.006684,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152032": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.916688,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.083312,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152033": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.71321,
+          "id": "Punjab:9"
+        },
+        {
+          "fraction": 0.245456,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.041334,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.530537,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.469459,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 4e-06,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "152112": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.780906,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.219094,
+          "id": "Punjab:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152113": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999993,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 7e-06,
+          "id": "Rajasthan:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "152114": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.687794,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.312206,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982097,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.017804,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 9.9e-05,
+          "id": "Rajasthan:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "152116": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152117": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.9865,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.0135,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998148,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.001734,
+          "id": "Punjab:11"
+        },
+        {
+          "fraction": 0.000118,
+          "id": "Rajasthan:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "152121": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152122": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987236,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.012764,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152123": {
+      "ambiguous": false,
+      "coverage": 0.994896,
+      "matches": [
+        {
+          "fraction": 0.994896,
+          "id": "Punjab:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152124": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987299,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.012701,
+          "id": "Punjab:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "152128": {
+      "ambiguous": true,
+      "coverage": 0.999469,
+      "matches": [
+        {
+          "fraction": 0.998607,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.000862,
+          "id": "Rajasthan:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "152132": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999338,
+          "id": "Punjab:10"
+        },
+        {
+          "fraction": 0.000662,
+          "id": "Rajasthan:1"
+        }
+      ],
+      "possible_sliver": true
+    }
+  },
+  "seats": {
+    "Haryana:3": {
+      "boundary_id": "in-pc-2024-reference:Haryana:3",
+      "name": "Sirsa",
+      "number": 3,
+      "state": "Haryana"
+    },
+    "Punjab:10": {
+      "boundary_id": "in-pc-2024-reference:Punjab:10",
+      "name": "Firozpur",
+      "number": 10,
+      "state": "Punjab"
+    },
+    "Punjab:11": {
+      "boundary_id": "in-pc-2024-reference:Punjab:11",
+      "name": "Bathinda",
+      "number": 11,
+      "state": "Punjab"
+    },
+    "Punjab:12": {
+      "boundary_id": "in-pc-2024-reference:Punjab:12",
+      "name": "Sangrur",
+      "number": 12,
+      "state": "Punjab"
+    },
+    "Punjab:3": {
+      "boundary_id": "in-pc-2024-reference:Punjab:3",
+      "name": "Khadoor Sahib",
+      "number": 3,
+      "state": "Punjab"
+    },
+    "Punjab:9": {
+      "boundary_id": "in-pc-2024-reference:Punjab:9",
+      "name": "Faridkot",
+      "number": 9,
+      "state": "Punjab"
+    },
+    "Rajasthan:1": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:1",
+      "name": "Ganganagar",
+      "number": 1,
+      "state": "Rajasthan"
+    }
+  }
+}

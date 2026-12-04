@@ -1,0 +1,5760 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "380001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380004": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998679,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.001321,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "380005": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.513896,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.486104,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380007": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97091,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.02909,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380013": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380015": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.663448,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.336552,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380016": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380018": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380019": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.966181,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.033819,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380022": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380024": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380026": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.950939,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.049061,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380027": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380028": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380049": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981595,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.018405,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380050": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.938647,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.061353,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380051": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998408,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.001592,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "380052": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.956828,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.043172,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380054": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.934889,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.065111,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380055": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.717449,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.177389,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.105163,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380057": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380058": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380059": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380060": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98355,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.01645,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380061": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.956984,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.043016,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "380063": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382006": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.892538,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.107462,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382016": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.905988,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.094012,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382028": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382041": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382042": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.852666,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.147334,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382045": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382050": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382055": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.673728,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.326272,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.745878,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.254122,
+          "id": "Gujarat:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.939517,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.060483,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382120": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.934897,
+          "id": "Gujarat:9"
+        },
+        {
+          "fraction": 0.065103,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382130": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382140": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.889756,
+          "id": "Gujarat:9"
+        },
+        {
+          "fraction": 0.110244,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382145": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982947,
+          "id": "Gujarat:9"
+        },
+        {
+          "fraction": 0.017053,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382150": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993417,
+          "id": "Gujarat:9"
+        },
+        {
+          "fraction": 0.005754,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.000829,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "382170": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.897039,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.075702,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.027259,
+          "id": "Gujarat:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.557727,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.395629,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.046644,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382213": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.796272,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.203728,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382220": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.727827,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.272173,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382225": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382230": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.614723,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.335222,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.049135,
+          "id": "Gujarat:9"
+        },
+        {
+          "fraction": 0.00092,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "382240": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.720918,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.279082,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382245": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998779,
+          "id": "Gujarat:9"
+        },
+        {
+          "fraction": 0.001221,
+          "id": "Gujarat:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "382250": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382255": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999666,
+          "id": "Gujarat:9"
+        },
+        {
+          "fraction": 0.000334,
+          "id": "Gujarat:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "382260": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99674,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.00326,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "382265": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988237,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.011763,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993455,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.006545,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382308": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.984619,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.00872,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.006662,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382315": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.662914,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.337086,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382320": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.672897,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.28584,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.041262,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382321": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.776716,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.223284,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382330": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.431234,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.409315,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.159451,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382340": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.891245,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.108755,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382345": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382350": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382355": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996612,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.003388,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "382405": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.639444,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.203167,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.122827,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.034562,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382415": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.899172,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.100796,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 3.2e-05,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "382418": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988239,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.011761,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382419": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.958143,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.041857,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382421": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993908,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.006092,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382422": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.636449,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.363551,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382423": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.815896,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.184104,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382424": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.965327,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.033594,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.001079,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "382425": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382426": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97968,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.02032,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382427": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382428": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.969898,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.030102,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382430": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.65456,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.335036,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.010404,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382433": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.849867,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.150133,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382435": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.891179,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.108821,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382443": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.966692,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.033308,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382445": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.787877,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.153912,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.058211,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382449": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.940854,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.05687,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.002276,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "382450": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987574,
+          "id": "Gujarat:9"
+        },
+        {
+          "fraction": 0.012426,
+          "id": "Gujarat:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382455": {
+      "ambiguous": true,
+      "coverage": 0.509018,
+      "matches": [
+        {
+          "fraction": 0.506699,
+          "id": "Gujarat:9"
+        },
+        {
+          "fraction": 0.001164,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.001155,
+          "id": "Gujarat:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "382460": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382463": {
+      "ambiguous": true,
+      "coverage": 0.924882,
+      "matches": [
+        {
+          "fraction": 0.924882,
+          "id": "Gujarat:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382465": {
+      "ambiguous": true,
+      "coverage": 0.823654,
+      "matches": [
+        {
+          "fraction": 0.757226,
+          "id": "Gujarat:9"
+        },
+        {
+          "fraction": 0.063642,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.002786,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "382470": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.516832,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.415442,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.067726,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382475": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97648,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.02352,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382480": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382481": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.695762,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.293212,
+          "id": "Gujarat:8"
+        },
+        {
+          "fraction": 0.011026,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.559735,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.440265,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382610": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.94336,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.05664,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382620": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382630": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382640": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.9472,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.0528,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382650": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.517002,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.456514,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.026484,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382721": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974063,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.025937,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382722": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999869,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.000131,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "382725": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.963477,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.033602,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.002921,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "382729": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977717,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.022283,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382735": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.763889,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.236111,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382740": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.975578,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.024422,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382810": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382835": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999931,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 6.9e-05,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "382845": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "382855": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997264,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.002736,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "383001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383030": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383110": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383120": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97976,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.02024,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383210": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383215": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997745,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.002255,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "383220": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993901,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.006099,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383225": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988355,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.008,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.003645,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "383230": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383235": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996184,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.002433,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.001383,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "383240": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383245": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99999,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 1e-05,
+          "id": "Rajasthan:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "383246": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988658,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.006472,
+          "id": "Rajasthan:20"
+        },
+        {
+          "fraction": 0.00487,
+          "id": "Rajasthan:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "383250": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383251": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991571,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.008429,
+          "id": "Rajasthan:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383255": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998396,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.001604,
+          "id": "Rajasthan:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "383260": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383270": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98829,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.006657,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.005053,
+          "id": "Rajasthan:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383275": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995112,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.004888,
+          "id": "Rajasthan:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "383276": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99683,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.00317,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "383307": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383310": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383315": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383316": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383317": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383320": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383325": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.969873,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.023837,
+          "id": "Gujarat:7"
+        },
+        {
+          "fraction": 0.00629,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383330": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993685,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.005608,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.000707,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "383335": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383340": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995533,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.004467,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "383345": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.979107,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.020893,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383350": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995679,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.002899,
+          "id": "Rajasthan:20"
+        },
+        {
+          "fraction": 0.001422,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "383355": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997931,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.002069,
+          "id": "Rajasthan:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "383410": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383421": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383422": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.970113,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.027092,
+          "id": "Rajasthan:19"
+        },
+        {
+          "fraction": 0.001439,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.001356,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "383430": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383434": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99217,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.00783,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383440": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383450": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383460": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993803,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.006197,
+          "id": "Rajasthan:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "383462": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988954,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.011046,
+          "id": "Rajasthan:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999065,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.000935,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "384002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.952672,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.047328,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384120": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384130": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.626082,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.373918,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384135": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.963657,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.036343,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384140": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998787,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.001213,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "384151": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.962892,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.037108,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384160": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998421,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.001579,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "384170": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994271,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.005729,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384220": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384221": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.877149,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.122851,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384225": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.950608,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.049392,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384229": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.882682,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.117318,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384230": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.963449,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.036551,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384240": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "384241": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996544,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.001413,
+          "id": "Gujarat:1"
+        },
+        {
+          "fraction": 0.001254,
+          "id": "Gujarat:9"
+        },
+        {
+          "fraction": 0.000789,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "384245": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997507,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.002493,
+          "id": "Gujarat:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "384246": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.989177,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.010383,
+          "id": "Gujarat:9"
+        },
+        {
+          "fraction": 0.000439,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "384255": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384260": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.515357,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.484643,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384265": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384266": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384272": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384275": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990162,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.009838,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384285": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995788,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.004212,
+          "id": "Gujarat:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "384290": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384305": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384310": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384315": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99597,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.00403,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "384316": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384320": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384325": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.914715,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.085285,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384330": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995434,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.004548,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 1.8e-05,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "384335": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997658,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.002342,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "384340": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990253,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.009747,
+          "id": "Gujarat:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384345": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384355": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.639003,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.360323,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.000673,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "384360": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984392,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.015608,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384410": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384412": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.921144,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.078856,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384415": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.884121,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.101516,
+          "id": "Gujarat:9"
+        },
+        {
+          "fraction": 0.014363,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384421": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974144,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.025856,
+          "id": "Gujarat:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384430": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.949016,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.050984,
+          "id": "Gujarat:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384435": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384440": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.99097,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.008695,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.000336,
+          "id": "Gujarat:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "384441": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.879591,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.120409,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384445": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991603,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.005305,
+          "id": "Gujarat:6"
+        },
+        {
+          "fraction": 0.003092,
+          "id": "Gujarat:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "384450": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990887,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.009113,
+          "id": "Gujarat:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384455": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384460": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384465": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384470": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384515": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384520": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384530": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384540": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384550": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384560": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384565": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "384570": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.980081,
+          "id": "Gujarat:4"
+        },
+        {
+          "fraction": 0.011557,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.008363,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.742423,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.257577,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996146,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.002929,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.000925,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "385120": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.903817,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.094919,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.001264,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "385130": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994582,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.005418,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385135": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999733,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.000267,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "385210": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385310": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996679,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.003321,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "385320": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.851919,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.146202,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.001879,
+          "id": "Gujarat:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "385330": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.947043,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.052957,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385340": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990218,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.009782,
+          "id": "Gujarat:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385350": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991864,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.008136,
+          "id": "Gujarat:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385360": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998228,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.001022,
+          "id": "Gujarat:1"
+        },
+        {
+          "fraction": 0.00075,
+          "id": "Gujarat:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "385410": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995466,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.004534,
+          "id": "Gujarat:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "385421": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385505": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998122,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.001878,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "385506": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385510": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997041,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.002959,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "385515": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.71112,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.28888,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385520": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385530": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.774773,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.225227,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385535": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.960572,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.039428,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385540": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.815501,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.184499,
+          "id": "Gujarat:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385545": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99295,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.00705,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385550": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981567,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 0.018433,
+          "id": "Gujarat:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385555": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999919,
+          "id": "Gujarat:3"
+        },
+        {
+          "fraction": 8.1e-05,
+          "id": "Gujarat:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "385560": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385565": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999361,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.000639,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "385566": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997832,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.002168,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "385570": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.843691,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.156309,
+          "id": "Gujarat:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "385575": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.963274,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.036247,
+          "id": "Gujarat:1"
+        },
+        {
+          "fraction": 0.000479,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "385581": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387105": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387110": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988528,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.011472,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387120": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387130": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.648282,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.351718,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387220": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387230": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387240": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.961869,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.038131,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999985,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 1.5e-05,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "387310": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980768,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.019232,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387315": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993824,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.006176,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387320": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387325": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988975,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.011025,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387330": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997409,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.002591,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "387335": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387340": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.968374,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.031626,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387345": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.828526,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.171474,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387350": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387355": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387360": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387365": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387370": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387375": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.584071,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.415929,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387380": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.530273,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.469727,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387411": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387430": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387510": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995347,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.004653,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "387520": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387530": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.866211,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.133789,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387540": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387550": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387560": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387570": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387610": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992363,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.007637,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387620": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.641497,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.355515,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.002988,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "387630": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387635": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99332,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.00668,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387640": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.935478,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.064522,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "387650": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.950447,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.047157,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.002096,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.000299,
+          "id": "Gujarat:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "387710": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.730447,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.269553,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388110": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388120": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388130": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388140": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388150": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388160": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388170": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388180": {
+      "ambiguous": true,
+      "coverage": 0.999458,
+      "matches": [
+        {
+          "fraction": 0.733696,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.26399,
+          "id": "Gujarat:17"
+        },
+        {
+          "fraction": 0.001772,
+          "id": "Gujarat:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "388205": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999449,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.000551,
+          "id": "Gujarat:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "388215": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.730788,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.269212,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388220": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.670901,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.234929,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.09417,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388225": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.956842,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.043158,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388230": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.947125,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.048608,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.004267,
+          "id": "Gujarat:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "388235": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388239": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388245": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99891,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.00109,
+          "id": "Gujarat:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "388250": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999296,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.000704,
+          "id": "Gujarat:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "388255": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388260": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.841237,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.158763,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388265": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.566092,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.433908,
+          "id": "Gujarat:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388270": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388305": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388306": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983557,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.016443,
+          "id": "Gujarat:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388307": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977914,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.022086,
+          "id": "Gujarat:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388310": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998753,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.001247,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "388315": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388320": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388325": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388330": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388335": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388340": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388345": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388350": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388355": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388360": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991803,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.008197,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388365": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994425,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.005575,
+          "id": "Gujarat:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388370": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388410": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388421": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.970573,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.029427,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388430": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388440": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.929742,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.070258,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388450": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388460": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388465": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388470": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388480": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388510": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998642,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.001358,
+          "id": "Gujarat:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "388520": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.968672,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.027721,
+          "id": "Gujarat:21"
+        },
+        {
+          "fraction": 0.003607,
+          "id": "Gujarat:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "388530": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.743081,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.256655,
+          "id": "Gujarat:21"
+        },
+        {
+          "fraction": 0.000264,
+          "id": "Gujarat:22"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "388540": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388543": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388545": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388550": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985798,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.014202,
+          "id": "Gujarat:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388560": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388570": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388580": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388590": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388610": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982834,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.017166,
+          "id": "Gujarat:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388620": {
+      "ambiguous": true,
+      "coverage": 0.999098,
+      "matches": [
+        {
+          "fraction": 0.998318,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.00078,
+          "id": "Gujarat:22"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "388625": {
+      "ambiguous": true,
+      "coverage": 0.99993,
+      "matches": [
+        {
+          "fraction": 0.998506,
+          "id": "Gujarat:16"
+        },
+        {
+          "fraction": 0.001424,
+          "id": "Gujarat:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "388630": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388640": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388710": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.833772,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.166228,
+          "id": "Gujarat:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "388713": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.927388,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.072612,
+          "id": "Gujarat:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.912256,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.087744,
+          "id": "Gujarat:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389120": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985567,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.014433,
+          "id": "Gujarat:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389130": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.94327,
+          "id": "Gujarat:19"
+        },
+        {
+          "fraction": 0.05673,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389140": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389146": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389151": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389152": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389154": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999624,
+          "id": "Gujarat:19"
+        },
+        {
+          "fraction": 0.000376,
+          "id": "Madhya Pradesh:24"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "389155": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993376,
+          "id": "Gujarat:19"
+        },
+        {
+          "fraction": 0.006624,
+          "id": "Madhya Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389160": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998308,
+          "id": "Gujarat:19"
+        },
+        {
+          "fraction": 0.001692,
+          "id": "Madhya Pradesh:24"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "389170": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99558,
+          "id": "Gujarat:19"
+        },
+        {
+          "fraction": 0.00442,
+          "id": "Rajasthan:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "389172": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98755,
+          "id": "Gujarat:19"
+        },
+        {
+          "fraction": 0.01245,
+          "id": "Rajasthan:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389175": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990668,
+          "id": "Gujarat:19"
+        },
+        {
+          "fraction": 0.009332,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389180": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.998693,
+          "id": "Gujarat:19"
+        },
+        {
+          "fraction": 0.000748,
+          "id": "Madhya Pradesh:24"
+        },
+        {
+          "fraction": 0.00056,
+          "id": "Rajasthan:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "389190": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999043,
+          "id": "Gujarat:19"
+        },
+        {
+          "fraction": 0.000957,
+          "id": "Rajasthan:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "389210": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389220": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389230": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.903486,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.096514,
+          "id": "Gujarat:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389232": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.901884,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.047919,
+          "id": "Gujarat:19"
+        },
+        {
+          "fraction": 0.042644,
+          "id": "Gujarat:5"
+        },
+        {
+          "fraction": 0.007553,
+          "id": "Rajasthan:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389235": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.829775,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.170225,
+          "id": "Gujarat:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389250": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.9591,
+          "id": "Gujarat:19"
+        },
+        {
+          "fraction": 0.025669,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.01523,
+          "id": "Rajasthan:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389260": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389265": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.948404,
+          "id": "Gujarat:19"
+        },
+        {
+          "fraction": 0.051596,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389310": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993568,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.006432,
+          "id": "Gujarat:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389320": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.963533,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.036467,
+          "id": "Gujarat:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389330": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.691179,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.256256,
+          "id": "Gujarat:21"
+        },
+        {
+          "fraction": 0.052565,
+          "id": "Gujarat:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389340": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389341": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999951,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 4.9e-05,
+          "id": "Gujarat:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "389350": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.895324,
+          "id": "Gujarat:21"
+        },
+        {
+          "fraction": 0.085598,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.019078,
+          "id": "Gujarat:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389360": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996276,
+          "id": "Gujarat:21"
+        },
+        {
+          "fraction": 0.003724,
+          "id": "Gujarat:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "389365": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.750304,
+          "id": "Gujarat:21"
+        },
+        {
+          "fraction": 0.249696,
+          "id": "Gujarat:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389370": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389380": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.706514,
+          "id": "Gujarat:19"
+        },
+        {
+          "fraction": 0.277074,
+          "id": "Gujarat:18"
+        },
+        {
+          "fraction": 0.016413,
+          "id": "Gujarat:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "389382": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.996376,
+          "id": "Gujarat:19"
+        },
+        {
+          "fraction": 0.002038,
+          "id": "Madhya Pradesh:24"
+        },
+        {
+          "fraction": 0.001587,
+          "id": "Gujarat:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "389390": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Gujarat:21"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Gujarat:1": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:1",
+      "name": "Kachchh",
+      "number": 1,
+      "state": "Gujarat"
+    },
+    "Gujarat:15": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:15",
+      "name": "Bhavnagar",
+      "number": 15,
+      "state": "Gujarat"
+    },
+    "Gujarat:16": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:16",
+      "name": "Anand",
+      "number": 16,
+      "state": "Gujarat"
+    },
+    "Gujarat:17": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:17",
+      "name": "Kheda",
+      "number": 17,
+      "state": "Gujarat"
+    },
+    "Gujarat:18": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:18",
+      "name": "Panchmahal",
+      "number": 18,
+      "state": "Gujarat"
+    },
+    "Gujarat:19": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:19",
+      "name": "Dahod",
+      "number": 19,
+      "state": "Gujarat"
+    },
+    "Gujarat:2": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:2",
+      "name": "Banaskantha",
+      "number": 2,
+      "state": "Gujarat"
+    },
+    "Gujarat:20": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:20",
+      "name": "Vadodara",
+      "number": 20,
+      "state": "Gujarat"
+    },
+    "Gujarat:21": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:21",
+      "name": "Chhota Udaipur",
+      "number": 21,
+      "state": "Gujarat"
+    },
+    "Gujarat:22": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:22",
+      "name": "Bharuch",
+      "number": 22,
+      "state": "Gujarat"
+    },
+    "Gujarat:3": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:3",
+      "name": "Patan",
+      "number": 3,
+      "state": "Gujarat"
+    },
+    "Gujarat:4": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:4",
+      "name": "Mahesana",
+      "number": 4,
+      "state": "Gujarat"
+    },
+    "Gujarat:5": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:5",
+      "name": "Sabarkantha",
+      "number": 5,
+      "state": "Gujarat"
+    },
+    "Gujarat:6": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:6",
+      "name": "Gandhinagar",
+      "number": 6,
+      "state": "Gujarat"
+    },
+    "Gujarat:7": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:7",
+      "name": "Ahmedabad East",
+      "number": 7,
+      "state": "Gujarat"
+    },
+    "Gujarat:8": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:8",
+      "name": "Ahmedabad West",
+      "number": 8,
+      "state": "Gujarat"
+    },
+    "Gujarat:9": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:9",
+      "name": "Surendranagar",
+      "number": 9,
+      "state": "Gujarat"
+    },
+    "Madhya Pradesh:24": {
+      "boundary_id": "in-pc-2024-reference:Madhya Pradesh:24",
+      "name": "Ratlam",
+      "number": 24,
+      "state": "Madhya Pradesh"
+    },
+    "Rajasthan:18": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:18",
+      "name": "Jalore",
+      "number": 18,
+      "state": "Rajasthan"
+    },
+    "Rajasthan:19": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:19",
+      "name": "Udaipur",
+      "number": 19,
+      "state": "Rajasthan"
+    },
+    "Rajasthan:20": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:20",
+      "name": "Banswara",
+      "number": 20,
+      "state": "Rajasthan"
+    }
+  }
+}

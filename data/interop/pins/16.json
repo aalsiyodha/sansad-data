@@ -1,0 +1,416 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "160001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986021,
+          "id": "Chandigarh:1"
+        },
+        {
+          "fraction": 0.008907,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.005072,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.925986,
+          "id": "Chandigarh:1"
+        },
+        {
+          "fraction": 0.063777,
+          "id": "Punjab:6"
+        },
+        {
+          "fraction": 0.010237,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160004": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.963663,
+          "id": "Punjab:6"
+        },
+        {
+          "fraction": 0.036337,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160012": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998594,
+          "id": "Chandigarh:1"
+        },
+        {
+          "fraction": 0.001406,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "160014": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.611817,
+          "id": "Chandigarh:1"
+        },
+        {
+          "fraction": 0.388183,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160015": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160017": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160018": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160019": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160020": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160022": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160025": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.921959,
+          "id": "Chandigarh:1"
+        },
+        {
+          "fraction": 0.078041,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160030": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160036": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160043": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997964,
+          "id": "Chandigarh:1"
+        },
+        {
+          "fraction": 0.002036,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "160047": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.946125,
+          "id": "Chandigarh:1"
+        },
+        {
+          "fraction": 0.053875,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160055": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.88327,
+          "id": "Punjab:6"
+        },
+        {
+          "fraction": 0.11673,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160059": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.928435,
+          "id": "Punjab:6"
+        },
+        {
+          "fraction": 0.071565,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160062": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.934202,
+          "id": "Punjab:6"
+        },
+        {
+          "fraction": 0.065798,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160071": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.959331,
+          "id": "Chandigarh:1"
+        },
+        {
+          "fraction": 0.031344,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.009325,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.926954,
+          "id": "Chandigarh:1"
+        },
+        {
+          "fraction": 0.073046,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.759192,
+          "id": "Punjab:6"
+        },
+        {
+          "fraction": 0.233418,
+          "id": "Chandigarh:1"
+        },
+        {
+          "fraction": 0.00739,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "160104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991461,
+          "id": "Punjab:13"
+        },
+        {
+          "fraction": 0.008539,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Chandigarh:1": {
+      "boundary_id": "in-pc-2024-reference:Chandigarh:1",
+      "name": "Chandigarh",
+      "number": 1,
+      "state": "Chandigarh"
+    },
+    "Haryana:1": {
+      "boundary_id": "in-pc-2024-reference:Haryana:1",
+      "name": "Ambala",
+      "number": 1,
+      "state": "Haryana"
+    },
+    "Punjab:13": {
+      "boundary_id": "in-pc-2024-reference:Punjab:13",
+      "name": "Patiala",
+      "number": 13,
+      "state": "Punjab"
+    },
+    "Punjab:6": {
+      "boundary_id": "in-pc-2024-reference:Punjab:6",
+      "name": "Anandpur Sahib",
+      "number": 6,
+      "state": "Punjab"
+    }
+  }
+}

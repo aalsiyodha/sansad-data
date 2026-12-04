@@ -1,0 +1,1293 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "190001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190007": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.753827,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 0.246173,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190014": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190015": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190017": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974943,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 0.025057,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190018": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998222,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 0.001778,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "190019": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190020": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190024": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190025": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "190099": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "191101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "191102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "191103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "191111": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.642201,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 0.357799,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "191112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "191113": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.931083,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 0.068917,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "191121": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "191131": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.712666,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 0.287334,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "191132": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999965,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 3.5e-05,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "191201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.852677,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 0.147323,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "191202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.641574,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 0.304866,
+          "id": "Jammu and Kashmir:1"
+        },
+        {
+          "fraction": 0.045808,
+          "id": "Ladakh:1"
+        },
+        {
+          "fraction": 0.007752,
+          "id": "Jammu and Kashmir:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192121": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192123": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972105,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 0.027895,
+          "id": "Jammu and Kashmir:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192124": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.653443,
+          "id": "Jammu and Kashmir:3"
+        },
+        {
+          "fraction": 0.346557,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192125": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192126": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.82248,
+          "id": "Jammu and Kashmir:3"
+        },
+        {
+          "fraction": 0.107008,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 0.043873,
+          "id": "Jammu and Kashmir:4"
+        },
+        {
+          "fraction": 0.026639,
+          "id": "Ladakh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.648134,
+          "id": "Jammu and Kashmir:3"
+        },
+        {
+          "fraction": 0.351866,
+          "id": "Jammu and Kashmir:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999761,
+          "id": "Jammu and Kashmir:3"
+        },
+        {
+          "fraction": 0.000239,
+          "id": "Jammu and Kashmir:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "192202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.739305,
+          "id": "Jammu and Kashmir:3"
+        },
+        {
+          "fraction": 0.260695,
+          "id": "Jammu and Kashmir:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192210": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192211": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192212": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974647,
+          "id": "Jammu and Kashmir:3"
+        },
+        {
+          "fraction": 0.025353,
+          "id": "Jammu and Kashmir:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192221": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192231": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192232": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99999,
+          "id": "Jammu and Kashmir:3"
+        },
+        {
+          "fraction": 1e-05,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "192233": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.901337,
+          "id": "Jammu and Kashmir:3"
+        },
+        {
+          "fraction": 0.067557,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 0.031019,
+          "id": "Jammu and Kashmir:5"
+        },
+        {
+          "fraction": 8.7e-05,
+          "id": "Jammu and Kashmir:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "192301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.578037,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 0.421963,
+          "id": "Jammu and Kashmir:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192304": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.964378,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 0.035622,
+          "id": "Jammu and Kashmir:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "192401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.929794,
+          "id": "Jammu and Kashmir:3"
+        },
+        {
+          "fraction": 0.070206,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193109": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.959663,
+          "id": "Jammu and Kashmir:1"
+        },
+        {
+          "fraction": 0.040337,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193123": {
+      "ambiguous": true,
+      "coverage": 0.246086,
+      "matches": [
+        {
+          "fraction": 0.225091,
+          "id": "Jammu and Kashmir:1"
+        },
+        {
+          "fraction": 0.020995,
+          "id": "Jammu and Kashmir:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193201": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193221": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193222": {
+      "ambiguous": true,
+      "coverage": 0.402426,
+      "matches": [
+        {
+          "fraction": 0.402426,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193223": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193224": {
+      "ambiguous": true,
+      "coverage": 0.406465,
+      "matches": [
+        {
+          "fraction": 0.406465,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193225": {
+      "ambiguous": true,
+      "coverage": 0.236921,
+      "matches": [
+        {
+          "fraction": 0.236921,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193303": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193306": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995192,
+          "id": "Jammu and Kashmir:1"
+        },
+        {
+          "fraction": 0.004808,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "193402": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193403": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.960867,
+          "id": "Jammu and Kashmir:1"
+        },
+        {
+          "fraction": 0.033569,
+          "id": "Jammu and Kashmir:3"
+        },
+        {
+          "fraction": 0.005565,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193404": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193411": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.74346,
+          "id": "Jammu and Kashmir:2"
+        },
+        {
+          "fraction": 0.255531,
+          "id": "Jammu and Kashmir:1"
+        },
+        {
+          "fraction": 0.001009,
+          "id": "Jammu and Kashmir:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "193501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.773129,
+          "id": "Jammu and Kashmir:1"
+        },
+        {
+          "fraction": 0.226871,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193502": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981022,
+          "id": "Jammu and Kashmir:1"
+        },
+        {
+          "fraction": 0.018978,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193503": {
+      "ambiguous": true,
+      "coverage": 0.881545,
+      "matches": [
+        {
+          "fraction": 0.875861,
+          "id": "Jammu and Kashmir:1"
+        },
+        {
+          "fraction": 0.004542,
+          "id": "Ladakh:1"
+        },
+        {
+          "fraction": 0.001142,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "193504": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.945091,
+          "id": "Jammu and Kashmir:1"
+        },
+        {
+          "fraction": 0.054909,
+          "id": "Jammu and Kashmir:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "193505": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "194101": {
+      "ambiguous": true,
+      "coverage": 0.683553,
+      "matches": [
+        {
+          "fraction": 0.683553,
+          "id": "Ladakh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "194102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Ladakh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "194103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Ladakh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "194104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Ladakh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "194106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Ladakh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "194107": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Ladakh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "194109": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Ladakh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "194201": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Ladakh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "194202": {
+      "ambiguous": true,
+      "coverage": 0.964719,
+      "matches": [
+        {
+          "fraction": 0.962414,
+          "id": "Ladakh:1"
+        },
+        {
+          "fraction": 0.002305,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "194301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Ladakh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "194302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997921,
+          "id": "Ladakh:1"
+        },
+        {
+          "fraction": 0.001495,
+          "id": "Jammu and Kashmir:4"
+        },
+        {
+          "fraction": 0.000584,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "194303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99989,
+          "id": "Ladakh:1"
+        },
+        {
+          "fraction": 0.00011,
+          "id": "Jammu and Kashmir:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "194401": {
+      "ambiguous": true,
+      "coverage": 0.204094,
+      "matches": [
+        {
+          "fraction": 0.20393,
+          "id": "Ladakh:1"
+        },
+        {
+          "fraction": 0.000164,
+          "id": "Jammu and Kashmir:1"
+        }
+      ],
+      "possible_sliver": true
+    }
+  },
+  "seats": {
+    "Himachal Pradesh:2": {
+      "boundary_id": "in-pc-2024-reference:Himachal Pradesh:2",
+      "name": "Mandi",
+      "number": 2,
+      "state": "Himachal Pradesh"
+    },
+    "Jammu and Kashmir:1": {
+      "boundary_id": "in-pc-2024-reference:Jammu and Kashmir:1",
+      "name": "Baramulla",
+      "number": 1,
+      "state": "Jammu and Kashmir"
+    },
+    "Jammu and Kashmir:2": {
+      "boundary_id": "in-pc-2024-reference:Jammu and Kashmir:2",
+      "name": "Srinagar",
+      "number": 2,
+      "state": "Jammu and Kashmir"
+    },
+    "Jammu and Kashmir:3": {
+      "boundary_id": "in-pc-2024-reference:Jammu and Kashmir:3",
+      "name": "Anantnag-Rajouri (ex Anantnag)",
+      "number": 3,
+      "state": "Jammu and Kashmir"
+    },
+    "Jammu and Kashmir:4": {
+      "boundary_id": "in-pc-2024-reference:Jammu and Kashmir:4",
+      "name": "Udhampur",
+      "number": 4,
+      "state": "Jammu and Kashmir"
+    },
+    "Jammu and Kashmir:5": {
+      "boundary_id": "in-pc-2024-reference:Jammu and Kashmir:5",
+      "name": "Jammu",
+      "number": 5,
+      "state": "Jammu and Kashmir"
+    },
+    "Ladakh:1": {
+      "boundary_id": "in-pc-2024-reference:Ladakh:1",
+      "name": "Ladakh",
+      "number": 1,
+      "state": "Ladakh"
+    }
+  }
+}

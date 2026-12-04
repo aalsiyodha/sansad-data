@@ -1,0 +1,1541 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "110001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.923915,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.055043,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.021042,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.637951,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.354189,
+          "id": "Delhi:1"
+        },
+        {
+          "fraction": 0.00786,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.929141,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.070859,
+          "id": "Delhi:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110005": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993189,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.006811,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110006": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.902821,
+          "id": "Delhi:1"
+        },
+        {
+          "fraction": 0.065615,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.026491,
+          "id": "Delhi:2"
+        },
+        {
+          "fraction": 0.005074,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110007": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.569461,
+          "id": "Delhi:1"
+        },
+        {
+          "fraction": 0.409414,
+          "id": "Delhi:2"
+        },
+        {
+          "fraction": 0.021125,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110008": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.948229,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.051771,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110010": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.953068,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.043711,
+          "id": "Delhi:6"
+        },
+        {
+          "fraction": 0.003221,
+          "id": "Delhi:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110013": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.860962,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.139038,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110014": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.832656,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.167344,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110015": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.678016,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.233268,
+          "id": "Delhi:6"
+        },
+        {
+          "fraction": 0.088716,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110016": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.948624,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.051376,
+          "id": "Delhi:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110017": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.763865,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.236135,
+          "id": "Delhi:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110018": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.899329,
+          "id": "Delhi:6"
+        },
+        {
+          "fraction": 0.073012,
+          "id": "Delhi:5"
+        },
+        {
+          "fraction": 0.027659,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110019": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.719849,
+          "id": "Delhi:7"
+        },
+        {
+          "fraction": 0.280151,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110020": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.908054,
+          "id": "Delhi:7"
+        },
+        {
+          "fraction": 0.091946,
+          "id": "Delhi:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110022": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110024": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.786749,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.213251,
+          "id": "Delhi:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110025": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.932808,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.03639,
+          "id": "Delhi:7"
+        },
+        {
+          "fraction": 0.030802,
+          "id": "Uttar Pradesh:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110026": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.562903,
+          "id": "Delhi:6"
+        },
+        {
+          "fraction": 0.360587,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.07651,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110027": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992246,
+          "id": "Delhi:6"
+        },
+        {
+          "fraction": 0.007754,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110028": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.876793,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.123207,
+          "id": "Delhi:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110029": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110030": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.952869,
+          "id": "Delhi:7"
+        },
+        {
+          "fraction": 0.047131,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110031": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.829437,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.170563,
+          "id": "Delhi:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110032": {
+      "ambiguous": true,
+      "coverage": 1.000558,
+      "matches": [
+        {
+          "fraction": 0.690543,
+          "id": "Delhi:2"
+        },
+        {
+          "fraction": 0.310015,
+          "id": "Delhi:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110033": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.499802,
+          "id": "Delhi:1"
+        },
+        {
+          "fraction": 0.460706,
+          "id": "Delhi:2"
+        },
+        {
+          "fraction": 0.039492,
+          "id": "Delhi:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110034": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.992711,
+          "id": "Delhi:1"
+        },
+        {
+          "fraction": 0.004323,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.002967,
+          "id": "Delhi:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110035": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.933365,
+          "id": "Delhi:1"
+        },
+        {
+          "fraction": 0.066635,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110036": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.87308,
+          "id": "Delhi:5"
+        },
+        {
+          "fraction": 0.116707,
+          "id": "Delhi:2"
+        },
+        {
+          "fraction": 0.00532,
+          "id": "Uttar Pradesh:12"
+        },
+        {
+          "fraction": 0.002907,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.001986,
+          "id": "Uttar Pradesh:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110037": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.457391,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.332128,
+          "id": "Delhi:6"
+        },
+        {
+          "fraction": 0.210481,
+          "id": "Delhi:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110038": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.915322,
+          "id": "Delhi:7"
+        },
+        {
+          "fraction": 0.077538,
+          "id": "Delhi:6"
+        },
+        {
+          "fraction": 0.00714,
+          "id": "Haryana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110039": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992276,
+          "id": "Delhi:5"
+        },
+        {
+          "fraction": 0.006061,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.001663,
+          "id": "Haryana:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110040": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987045,
+          "id": "Delhi:5"
+        },
+        {
+          "fraction": 0.012955,
+          "id": "Haryana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110041": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.65318,
+          "id": "Delhi:5"
+        },
+        {
+          "fraction": 0.337925,
+          "id": "Delhi:6"
+        },
+        {
+          "fraction": 0.006192,
+          "id": "Delhi:1"
+        },
+        {
+          "fraction": 0.002703,
+          "id": "Haryana:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110042": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.803211,
+          "id": "Delhi:5"
+        },
+        {
+          "fraction": 0.181591,
+          "id": "Delhi:2"
+        },
+        {
+          "fraction": 0.015198,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110043": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991818,
+          "id": "Delhi:6"
+        },
+        {
+          "fraction": 0.004124,
+          "id": "Haryana:9"
+        },
+        {
+          "fraction": 0.004058,
+          "id": "Haryana:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110044": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.952529,
+          "id": "Delhi:7"
+        },
+        {
+          "fraction": 0.028012,
+          "id": "Uttar Pradesh:13"
+        },
+        {
+          "fraction": 0.017493,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.001965,
+          "id": "Haryana:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110045": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110046": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110047": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994115,
+          "id": "Delhi:7"
+        },
+        {
+          "fraction": 0.005885,
+          "id": "Haryana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110048": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110049": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110051": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.951822,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.048178,
+          "id": "Delhi:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110052": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110053": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.92383,
+          "id": "Delhi:2"
+        },
+        {
+          "fraction": 0.07617,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110054": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.563789,
+          "id": "Delhi:1"
+        },
+        {
+          "fraction": 0.436211,
+          "id": "Delhi:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110055": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.544922,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.455078,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110056": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999218,
+          "id": "Delhi:1"
+        },
+        {
+          "fraction": 0.000782,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110057": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.852352,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.147648,
+          "id": "Delhi:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110058": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110059": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110060": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110061": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.952583,
+          "id": "Delhi:6"
+        },
+        {
+          "fraction": 0.029727,
+          "id": "Haryana:9"
+        },
+        {
+          "fraction": 0.01769,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110062": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.509841,
+          "id": "Delhi:4"
+        },
+        {
+          "fraction": 0.490159,
+          "id": "Delhi:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110063": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.748749,
+          "id": "Delhi:1"
+        },
+        {
+          "fraction": 0.171791,
+          "id": "Delhi:6"
+        },
+        {
+          "fraction": 0.07946,
+          "id": "Delhi:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110064": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110065": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.426989,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.331788,
+          "id": "Delhi:7"
+        },
+        {
+          "fraction": 0.241223,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110066": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110067": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.78476,
+          "id": "Delhi:7"
+        },
+        {
+          "fraction": 0.21524,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110068": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998911,
+          "id": "Delhi:7"
+        },
+        {
+          "fraction": 0.001089,
+          "id": "Haryana:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110069": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110070": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999872,
+          "id": "Delhi:7"
+        },
+        {
+          "fraction": 0.000128,
+          "id": "Delhi:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110071": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.964423,
+          "id": "Delhi:6"
+        },
+        {
+          "fraction": 0.035577,
+          "id": "Haryana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110072": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967757,
+          "id": "Delhi:6"
+        },
+        {
+          "fraction": 0.032243,
+          "id": "Haryana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110073": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.991726,
+          "id": "Delhi:6"
+        },
+        {
+          "fraction": 0.007733,
+          "id": "Haryana:7"
+        },
+        {
+          "fraction": 0.000542,
+          "id": "Haryana:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110074": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972172,
+          "id": "Delhi:7"
+        },
+        {
+          "fraction": 0.027498,
+          "id": "Haryana:10"
+        },
+        {
+          "fraction": 0.00033,
+          "id": "Haryana:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110075": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110076": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.653307,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.320821,
+          "id": "Delhi:7"
+        },
+        {
+          "fraction": 0.025872,
+          "id": "Uttar Pradesh:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110077": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110078": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110080": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985445,
+          "id": "Delhi:7"
+        },
+        {
+          "fraction": 0.014555,
+          "id": "Haryana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110081": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995084,
+          "id": "Delhi:5"
+        },
+        {
+          "fraction": 0.004916,
+          "id": "Haryana:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110082": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.923713,
+          "id": "Delhi:5"
+        },
+        {
+          "fraction": 0.076287,
+          "id": "Delhi:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110083": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.909185,
+          "id": "Delhi:5"
+        },
+        {
+          "fraction": 0.090815,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110084": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983261,
+          "id": "Delhi:2"
+        },
+        {
+          "fraction": 0.016739,
+          "id": "Delhi:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110085": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.781725,
+          "id": "Delhi:5"
+        },
+        {
+          "fraction": 0.218275,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110086": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110087": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110088": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110089": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.932242,
+          "id": "Delhi:5"
+        },
+        {
+          "fraction": 0.067758,
+          "id": "Delhi:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110090": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.967992,
+          "id": "Delhi:2"
+        },
+        {
+          "fraction": 0.018273,
+          "id": "Uttar Pradesh:12"
+        },
+        {
+          "fraction": 0.013734,
+          "id": "Delhi:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110091": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996359,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.003641,
+          "id": "Uttar Pradesh:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110092": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995372,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.004628,
+          "id": "Uttar Pradesh:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "110093": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986772,
+          "id": "Delhi:2"
+        },
+        {
+          "fraction": 0.013228,
+          "id": "Uttar Pradesh:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110094": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.960166,
+          "id": "Delhi:2"
+        },
+        {
+          "fraction": 0.039834,
+          "id": "Uttar Pradesh:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110095": {
+      "ambiguous": true,
+      "coverage": 1.146127,
+      "matches": [
+        {
+          "fraction": 0.706528,
+          "id": "Delhi:2"
+        },
+        {
+          "fraction": 0.407675,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.031924,
+          "id": "Uttar Pradesh:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110096": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.909129,
+          "id": "Delhi:3"
+        },
+        {
+          "fraction": 0.090871,
+          "id": "Uttar Pradesh:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110097": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "110099": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Delhi:5"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Delhi:1": {
+      "boundary_id": "in-pc-2024-reference:Delhi:1",
+      "name": "Chandni Chowk",
+      "number": 1,
+      "state": "Delhi"
+    },
+    "Delhi:2": {
+      "boundary_id": "in-pc-2024-reference:Delhi:2",
+      "name": "North East Delhi",
+      "number": 2,
+      "state": "Delhi"
+    },
+    "Delhi:3": {
+      "boundary_id": "in-pc-2024-reference:Delhi:3",
+      "name": "East Delhi",
+      "number": 3,
+      "state": "Delhi"
+    },
+    "Delhi:4": {
+      "boundary_id": "in-pc-2024-reference:Delhi:4",
+      "name": "New Delhi",
+      "number": 4,
+      "state": "Delhi"
+    },
+    "Delhi:5": {
+      "boundary_id": "in-pc-2024-reference:Delhi:5",
+      "name": "North West Delhi",
+      "number": 5,
+      "state": "Delhi"
+    },
+    "Delhi:6": {
+      "boundary_id": "in-pc-2024-reference:Delhi:6",
+      "name": "West Delhi",
+      "number": 6,
+      "state": "Delhi"
+    },
+    "Delhi:7": {
+      "boundary_id": "in-pc-2024-reference:Delhi:7",
+      "name": "South Delhi",
+      "number": 7,
+      "state": "Delhi"
+    },
+    "Haryana:10": {
+      "boundary_id": "in-pc-2024-reference:Haryana:10",
+      "name": "Faridabad",
+      "number": 10,
+      "state": "Haryana"
+    },
+    "Haryana:6": {
+      "boundary_id": "in-pc-2024-reference:Haryana:6",
+      "name": "Sonipat",
+      "number": 6,
+      "state": "Haryana"
+    },
+    "Haryana:7": {
+      "boundary_id": "in-pc-2024-reference:Haryana:7",
+      "name": "Rohtak",
+      "number": 7,
+      "state": "Haryana"
+    },
+    "Haryana:9": {
+      "boundary_id": "in-pc-2024-reference:Haryana:9",
+      "name": "Gurgaon",
+      "number": 9,
+      "state": "Haryana"
+    },
+    "Uttar Pradesh:11": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:11",
+      "name": "Baghpat",
+      "number": 11,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:12": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:12",
+      "name": "Ghaziabad",
+      "number": 12,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:13": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:13",
+      "name": "Gautam Buddha Nagar",
+      "number": 13,
+      "state": "Uttar Pradesh"
+    }
+  }
+}

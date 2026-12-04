@@ -1,0 +1,9591 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "500001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98968,
+          "id": "Telangana:8"
+        },
+        {
+          "fraction": 0.01032,
+          "id": "Telangana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.93654,
+          "id": "Telangana:9"
+        },
+        {
+          "fraction": 0.06346,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.824995,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.175005,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500004": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.913713,
+          "id": "Telangana:8"
+        },
+        {
+          "fraction": 0.086287,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500005": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.892978,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.106896,
+          "id": "Telangana:9"
+        },
+        {
+          "fraction": 0.000127,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "500006": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.524443,
+          "id": "Telangana:9"
+        },
+        {
+          "fraction": 0.475557,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500007": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.667252,
+          "id": "Telangana:8"
+        },
+        {
+          "fraction": 0.332748,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500008": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.735339,
+          "id": "Telangana:9"
+        },
+        {
+          "fraction": 0.255541,
+          "id": "Telangana:8"
+        },
+        {
+          "fraction": 0.009121,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500012": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.539038,
+          "id": "Telangana:8"
+        },
+        {
+          "fraction": 0.460962,
+          "id": "Telangana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500013": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.482274,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.481873,
+          "id": "Telangana:8"
+        },
+        {
+          "fraction": 0.035853,
+          "id": "Telangana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500014": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500015": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500016": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.726906,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.273094,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500017": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.764446,
+          "id": "Telangana:8"
+        },
+        {
+          "fraction": 0.235554,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500018": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500019": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999368,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.000632,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "500020": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500024": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.802367,
+          "id": "Telangana:9"
+        },
+        {
+          "fraction": 0.197633,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500026": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.955955,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.044045,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500027": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500028": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.954871,
+          "id": "Telangana:8"
+        },
+        {
+          "fraction": 0.045129,
+          "id": "Telangana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500029": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500030": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500031": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.668044,
+          "id": "Telangana:9"
+        },
+        {
+          "fraction": 0.331956,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500032": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.887059,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.112941,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500033": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.503153,
+          "id": "Telangana:8"
+        },
+        {
+          "fraction": 0.496847,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500034": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500035": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.782052,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.217948,
+          "id": "Telangana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500036": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.869381,
+          "id": "Telangana:9"
+        },
+        {
+          "fraction": 0.130619,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500037": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500038": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.790597,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.209403,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500039": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999695,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.000305,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "500040": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.964203,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.035797,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500041": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500042": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500043": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.927103,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.072897,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500044": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500045": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.615697,
+          "id": "Telangana:8"
+        },
+        {
+          "fraction": 0.384303,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500046": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500047": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500048": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.940423,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.059577,
+          "id": "Telangana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500049": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.66063,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.333814,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.005556,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500050": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.76972,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.23028,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500051": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500052": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997033,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.002967,
+          "id": "Telangana:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "500053": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.859184,
+          "id": "Telangana:9"
+        },
+        {
+          "fraction": 0.140816,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500054": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500055": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500056": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500057": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500058": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.660882,
+          "id": "Telangana:9"
+        },
+        {
+          "fraction": 0.329245,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.009872,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500059": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.956737,
+          "id": "Telangana:9"
+        },
+        {
+          "fraction": 0.043263,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500060": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.72113,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.27887,
+          "id": "Telangana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500061": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500062": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500064": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.539832,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.460168,
+          "id": "Telangana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500065": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500066": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.55203,
+          "id": "Telangana:8"
+        },
+        {
+          "fraction": 0.44797,
+          "id": "Telangana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500067": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500068": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993657,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.006343,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500069": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500070": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.569793,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.430207,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500072": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500073": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500074": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500075": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977472,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.022528,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500076": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.90505,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.09495,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500077": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500078": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985462,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.014538,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500079": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.691821,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.218709,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.089287,
+          "id": "Telangana:9"
+        },
+        {
+          "fraction": 0.000183,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "500080": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.897826,
+          "id": "Telangana:8"
+        },
+        {
+          "fraction": 0.102174,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500081": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500082": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500083": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500084": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.674672,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.325328,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500085": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500086": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500087": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500088": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992397,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.007603,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500089": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976136,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.021648,
+          "id": "Telangana:9"
+        },
+        {
+          "fraction": 0.002216,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "500090": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500091": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987314,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.012686,
+          "id": "Telangana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500092": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500094": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500096": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500097": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.880843,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.118524,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.000633,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "500098": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500100": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999932,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 6.8e-05,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "500102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.722339,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.213429,
+          "id": "Telangana:8"
+        },
+        {
+          "fraction": 0.049439,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.014793,
+          "id": "Telangana:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.544916,
+          "id": "Telangana:8"
+        },
+        {
+          "fraction": 0.413254,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.04183,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500112": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.937218,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.062782,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500113": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.989333,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.005784,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.004884,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "500114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500117": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "500118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.795704,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.204296,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501106": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997326,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.001925,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.000749,
+          "id": "Karnataka:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "501111": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.946228,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.053772,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995945,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.004055,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "501141": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999855,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.000145,
+          "id": "Karnataka:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "501142": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995742,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.004258,
+          "id": "Karnataka:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "501143": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980895,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.012668,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.006437,
+          "id": "Karnataka:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501144": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.906826,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.093174,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501158": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994762,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.002781,
+          "id": "Karnataka:5"
+        },
+        {
+          "fraction": 0.002457,
+          "id": "Karnataka:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "501202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.936814,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.054471,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.008715,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501203": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.925553,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.074447,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501218": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993615,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.006385,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.88726,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.11274,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97026,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.02974,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501359": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992905,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.007095,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982512,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.017488,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501502": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.968838,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.031162,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501503": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501504": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501505": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.770728,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.229272,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501506": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.834758,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.165242,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501508": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501509": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.900172,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.091232,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.005857,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.002738,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "501510": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.541457,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.458543,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501512": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "501513": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502032": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.829686,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.170314,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502033": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.989898,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.005076,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.005027,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502034": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.858449,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.141551,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999844,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.000156,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "502102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974619,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.025381,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.961312,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.038688,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502108": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983572,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.016428,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "502109": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502110": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502113": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.94401,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.05599,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967429,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.032571,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502117": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502125": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502130": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986549,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.013451,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.979259,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.020741,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.96678,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.027619,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.005601,
+          "id": "Karnataka:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502220": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502221": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990761,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.009239,
+          "id": "Karnataka:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502228": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992366,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.007634,
+          "id": "Karnataka:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502246": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502247": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502248": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502249": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985657,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.014343,
+          "id": "Karnataka:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502251": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990171,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.009829,
+          "id": "Karnataka:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502255": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502256": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998582,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.001418,
+          "id": "Karnataka:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "502257": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502267": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972209,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.027791,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502269": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502270": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.94823,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.05177,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502271": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502273": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.950978,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.049022,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502276": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972527,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.027473,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502277": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992714,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.007286,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502278": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502279": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.896892,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.096113,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.006995,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502280": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.844421,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.107423,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.048157,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502281": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981154,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.018846,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502284": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502285": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.969798,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.030202,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502286": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996352,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.003648,
+          "id": "Karnataka:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "502287": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502290": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502291": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.900396,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.095656,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.003948,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "502293": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.971526,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.028474,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502294": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984009,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.015991,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502295": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502296": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980913,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.019087,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502300": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994559,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.005441,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.960107,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.039893,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.932061,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.067939,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.702343,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.297657,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.83512,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.16488,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502306": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994299,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.005701,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502307": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502310": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.880355,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.119645,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502311": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983171,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.016829,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502312": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502313": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988185,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.011815,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502314": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976765,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.023235,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502316": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502318": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502319": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999688,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.000312,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "502321": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972864,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.027136,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502324": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502325": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.943604,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.056396,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502329": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502331": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99543,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.00457,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "502334": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502335": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502336": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.835877,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.164123,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502345": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.860747,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.089186,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.050067,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502371": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502372": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974753,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.025247,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502375": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.957282,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.037,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.005718,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "502381": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.929539,
+          "id": "Telangana:6"
+        },
+        {
+          "fraction": 0.070461,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.921164,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.078836,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503108": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.900109,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.099891,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.856089,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.143911,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503112": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999592,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.000408,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "503114": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.979813,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.020187,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503120": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503122": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993906,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.006094,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503123": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999994,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 6e-06,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "503124": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999729,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.000271,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "503125": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.917265,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.082735,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503144": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.845236,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.079049,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.075715,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503145": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989307,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.010693,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503164": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.923604,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.076396,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503165": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.860547,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.13684,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.002613,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "503174": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503175": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503180": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503185": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.829444,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.158978,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.011577,
+          "id": "Maharashtra:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503186": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503187": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503188": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999933,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 6.7e-05,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "503202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.963406,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.036594,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503206": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.848015,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.151985,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503207": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997356,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.002644,
+          "id": "Maharashtra:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "503212": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996328,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.003672,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "503213": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503217": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503218": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503219": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994725,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.005275,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503223": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503224": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503225": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503230": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.884321,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.115679,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503235": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999177,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.000823,
+          "id": "Maharashtra:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "503245": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999743,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.000257,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "503246": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995766,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.004234,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "503301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994679,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.004775,
+          "id": "Maharashtra:16"
+        },
+        {
+          "fraction": 0.000546,
+          "id": "Karnataka:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "503306": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503307": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503308": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98722,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.01278,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503309": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996928,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.003072,
+          "id": "Maharashtra:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "503310": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503311": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503321": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "503322": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985039,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.008685,
+          "id": "Maharashtra:16"
+        },
+        {
+          "fraction": 0.006276,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994913,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.005087,
+          "id": "Maharashtra:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993412,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.003306,
+          "id": "Maharashtra:16"
+        },
+        {
+          "fraction": 0.003282,
+          "id": "Maharashtra:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99787,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.00213,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988002,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.011998,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504106": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998945,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.001055,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504107": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504109": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996135,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.003865,
+          "id": "Maharashtra:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998349,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.001651,
+          "id": "Maharashtra:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999604,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.000396,
+          "id": "Maharashtra:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996977,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.003023,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504203": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999488,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.000512,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504204": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99945,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.000306,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.000244,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504206": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.906033,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.093967,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504207": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504208": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504209": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504214": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.966084,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.031219,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.002698,
+          "id": "Maharashtra:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504215": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504216": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504218": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99651,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.00349,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504219": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.771452,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.228548,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504220": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.763592,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.236408,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504231": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504251": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504272": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.943545,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.056455,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504273": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.63727,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.36273,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504292": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.937689,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.062311,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504293": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998772,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.001228,
+          "id": "Maharashtra:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504294": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504295": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996775,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.003225,
+          "id": "Maharashtra:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504296": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998683,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.000767,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.00055,
+          "id": "Maharashtra:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504297": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.842419,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.157581,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504299": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.995753,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.002955,
+          "id": "Maharashtra:13"
+        },
+        {
+          "fraction": 0.001293,
+          "id": "Maharashtra:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504300": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504303": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504304": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996726,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.003274,
+          "id": "Maharashtra:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504306": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996834,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.003166,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504307": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504308": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999365,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.000635,
+          "id": "Maharashtra:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504309": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99218,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.00782,
+          "id": "Maharashtra:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504310": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999452,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.000548,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504311": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998043,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.001957,
+          "id": "Maharashtra:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504312": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995813,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.002383,
+          "id": "Maharashtra:15"
+        },
+        {
+          "fraction": 0.001804,
+          "id": "Maharashtra:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "504313": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504314": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504323": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "504346": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.906434,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.093566,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505122": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.964005,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.035995,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999482,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.000518,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "505152": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976408,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.023592,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505153": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995306,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.004694,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "505162": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505172": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505174": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505184": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976079,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.023921,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505185": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996263,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.003737,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "505186": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.581374,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.418626,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505187": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505188": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505208": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505209": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505210": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505211": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505212": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505214": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505215": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505303": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505304": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.897378,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.056047,
+          "id": "Telangana:5"
+        },
+        {
+          "fraction": 0.046574,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982147,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.017853,
+          "id": "Telangana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505306": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984533,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.015467,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505307": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.807551,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.192449,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505325": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.952919,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.047081,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505326": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505327": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505330": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505331": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985483,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.014517,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505401": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505402": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999416,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.000584,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "505403": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505404": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980563,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.019437,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505405": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505415": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.618871,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.381129,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505416": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505425": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998223,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.001197,
+          "id": "Telangana:1"
+        },
+        {
+          "fraction": 0.00058,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "505445": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505450": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986282,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.013718,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505451": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505452": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.8553,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.127407,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.017293,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505453": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.735365,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.264635,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505454": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.612151,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.383318,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.00453,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "505455": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.811124,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.095078,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.093798,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505460": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.96755,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.025914,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.006536,
+          "id": "Telangana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505462": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.821119,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.178881,
+          "id": "Telangana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505466": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505467": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994983,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.005017,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505468": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505469": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992149,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.007851,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505470": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505471": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.842939,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.157061,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505472": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505473": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.960186,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.039814,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505474": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505475": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.89356,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.061678,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.044762,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505476": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.941526,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.058474,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505480": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505481": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505490": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505497": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505498": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505501": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505502": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998329,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.001671,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "505503": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.95099,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.047959,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.001051,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "505504": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.978604,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.011272,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.009041,
+          "id": "Maharashtra:12"
+        },
+        {
+          "fraction": 0.001083,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "505505": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.971274,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.028726,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505514": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505524": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505525": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.935971,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.064029,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505526": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505527": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505528": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.978093,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.021907,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505529": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.911856,
+          "id": "Telangana:4"
+        },
+        {
+          "fraction": 0.088144,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505530": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505531": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.808406,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.191594,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "505532": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506013": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506015": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506105": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506122": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.964819,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.035181,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506132": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506134": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506135": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506142": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998571,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.001429,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "506143": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506144": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506145": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.627245,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.318105,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.05465,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506146": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506151": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506163": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.96246,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.03754,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506164": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506165": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.935984,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.063768,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.000249,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "506166": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506167": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.89869,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.10131,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506168": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.639631,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.252099,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.10827,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506169": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.702314,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.233623,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.064064,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506170": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998852,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.001148,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "506172": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506175": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.845499,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.154501,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.729049,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.270951,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506221": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506222": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997424,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.002576,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "506223": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976944,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.023056,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506224": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506244": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.918049,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.081951,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506252": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.911969,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.088031,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987972,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.012028,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506303": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506310": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506313": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506314": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998057,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.001943,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "506315": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983738,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.0119,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.004362,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "506316": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506317": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506318": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.953815,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.046185,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506319": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506324": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.958798,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.022423,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.018779,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506325": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506329": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996723,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.003277,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "506330": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506331": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.690243,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.309757,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506332": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986448,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.013552,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506333": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506342": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.880877,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.119123,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506343": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.923373,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.076627,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506344": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980558,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.010692,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.00875,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506345": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.640142,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.359858,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506347": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980478,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.019522,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506348": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998905,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.001095,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "506349": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.706715,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.293285,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506350": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982947,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.017053,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506352": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506355": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.887336,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.112664,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506356": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981282,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.017304,
+          "id": "Telangana:2"
+        },
+        {
+          "fraction": 0.001414,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "506365": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996699,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.003301,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "506366": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988417,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.011583,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506367": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.917516,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.052477,
+          "id": "Telangana:3"
+        },
+        {
+          "fraction": 0.030007,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506368": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.890933,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.109067,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506369": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.699036,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.300964,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506370": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506371": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.860178,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.139822,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506381": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.879412,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.120588,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "506391": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991366,
+          "id": "Telangana:15"
+        },
+        {
+          "fraction": 0.008634,
+          "id": "Telangana:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997929,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.002071,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.947699,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.052301,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507114": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.797351,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.202649,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.869426,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.130574,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507116": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.906511,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.093489,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507117": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990664,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.009336,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.828876,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.171124,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507119": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507120": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.969944,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.030056,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507122": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.634139,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.365861,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507123": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.778958,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.221042,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507124": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507125": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507126": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997639,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.002361,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507127": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.933763,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.066237,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507128": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507133": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995819,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.004181,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507136": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995799,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.004201,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507137": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995289,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.004711,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507140": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991809,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.008191,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507154": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507157": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.970165,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.029835,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507158": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507159": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998417,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.001583,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507160": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998876,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.001124,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507161": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.890847,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.109153,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507163": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99419,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.00581,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507164": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986919,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.006896,
+          "id": "Andhra Pradesh:10"
+        },
+        {
+          "fraction": 0.006185,
+          "id": "Andhra Pradesh:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507165": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999864,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.000136,
+          "id": "Andhra Pradesh:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507166": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507167": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507168": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.963975,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.036025,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507169": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988672,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.010009,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.001319,
+          "id": "Andhra Pradesh:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507170": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507171": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507182": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.63547,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.36453,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507183": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.895466,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.104534,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.975045,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.024955,
+          "id": "Andhra Pradesh:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99573,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.00427,
+          "id": "Andhra Pradesh:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507203": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986401,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.013599,
+          "id": "Andhra Pradesh:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507204": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997954,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.002046,
+          "id": "Andhra Pradesh:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507208": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999462,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.000538,
+          "id": "Andhra Pradesh:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507209": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997682,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.002318,
+          "id": "Andhra Pradesh:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998389,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.001611,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507211": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997994,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.002006,
+          "id": "Andhra Pradesh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999793,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.000207,
+          "id": "Andhra Pradesh:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991166,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.008834,
+          "id": "Andhra Pradesh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507304": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993108,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.006892,
+          "id": "Andhra Pradesh:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507305": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507306": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995347,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.004653,
+          "id": "Andhra Pradesh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "507315": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507316": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "507318": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99406,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.00594,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.934519,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.065481,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.952488,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.047512,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.909927,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.090073,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508113": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986014,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.013986,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508116": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508117": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97386,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.021598,
+          "id": "Telangana:7"
+        },
+        {
+          "fraction": 0.004542,
+          "id": "Telangana:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "508126": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.951989,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.048011,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508201": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99274,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.00726,
+          "id": "Andhra Pradesh:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508204": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996611,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.003389,
+          "id": "Andhra Pradesh:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "508205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.839763,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.160237,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508206": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.941178,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.05718,
+          "id": "Telangana:17"
+        },
+        {
+          "fraction": 0.001643,
+          "id": "Andhra Pradesh:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "508207": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508208": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999364,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.000636,
+          "id": "Andhra Pradesh:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "508210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99823,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.00177,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "508211": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.829838,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.170162,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508212": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.924098,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.075902,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508213": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508214": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99957,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.00043,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "508217": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508218": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99811,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.00189,
+          "id": "Andhra Pradesh:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "508221": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.616728,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.33348,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.034256,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.015536,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508223": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.912014,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.087986,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508224": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.528776,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.471224,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508233": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508234": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.896516,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.103484,
+          "id": "Telangana:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508238": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994674,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.005326,
+          "id": "Andhra Pradesh:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508243": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.943937,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.056063,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508244": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.820323,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.179677,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508245": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.885791,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.114209,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508246": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990638,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.007521,
+          "id": "Andhra Pradesh:14"
+        },
+        {
+          "fraction": 0.001841,
+          "id": "Andhra Pradesh:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "508247": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999221,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.000779,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "508248": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995162,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.004548,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.00029,
+          "id": "Andhra Pradesh:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "508250": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.896479,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.103521,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508252": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508253": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508254": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.86849,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.13151,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508255": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.598655,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.401345,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508256": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.895556,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.104444,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508257": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977539,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.022461,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508258": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.916833,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.083167,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508266": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998284,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.001716,
+          "id": "Andhra Pradesh:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "508277": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.973072,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.026928,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508278": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508279": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508280": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.971835,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.027744,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.000421,
+          "id": "Telangana:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "508284": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99693,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.00307,
+          "id": "Telangana:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "508285": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508286": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508355": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995835,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.004165,
+          "id": "Andhra Pradesh:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "508373": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.691862,
+          "id": "Telangana:14"
+        },
+        {
+          "fraction": 0.308138,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508374": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.94393,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.05607,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508376": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.63764,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.36236,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "508377": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999754,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.000246,
+          "id": "Andhra Pradesh:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999478,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.000522,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.869707,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.130293,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.910153,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.089847,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994802,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.005198,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994583,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.005417,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509120": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509125": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509126": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993853,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.006147,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509127": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998878,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.001122,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509128": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999317,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.000683,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995153,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.00449,
+          "id": "Karnataka:6"
+        },
+        {
+          "fraction": 0.000357,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509130": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509131": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977171,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.022829,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509132": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509133": {
+      "ambiguous": true,
+      "coverage": 1.000984,
+      "matches": [
+        {
+          "fraction": 0.959473,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.040582,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.000929,
+          "id": "Karnataka:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509135": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998694,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.001306,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509152": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986879,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.010085,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.003036,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509153": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995789,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.004211,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509201": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.99845,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.000997,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.000554,
+          "id": "Andhra Pradesh:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985836,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.014164,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509203": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996861,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.003139,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509204": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509205": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509206": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509207": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.926501,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.073499,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509208": {
+      "ambiguous": true,
+      "coverage": 1.00028,
+      "matches": [
+        {
+          "fraction": 0.997335,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.001643,
+          "id": "Karnataka:5"
+        },
+        {
+          "fraction": 0.000933,
+          "id": "Karnataka:6"
+        },
+        {
+          "fraction": 0.000369,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509209": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988233,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.011767,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994551,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.005449,
+          "id": "Karnataka:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509215": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509216": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509217": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.873465,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.126535,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509219": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.952275,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.047725,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509228": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.910156,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.089844,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509235": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.916173,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.083827,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.857529,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.142471,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509311": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998619,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.001381,
+          "id": "Karnataka:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509320": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.603711,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.396289,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509321": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996159,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.003841,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509324": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987363,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.012637,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509325": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.698429,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.301571,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509326": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995411,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.00237,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.002001,
+          "id": "Andhra Pradesh:16"
+        },
+        {
+          "fraction": 0.000218,
+          "id": "Andhra Pradesh:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509327": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.878449,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.063034,
+          "id": "Telangana:13"
+        },
+        {
+          "fraction": 0.058518,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509328": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.89147,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.10853,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509334": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.954855,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.045145,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509335": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997862,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.002138,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509336": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.938602,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.058438,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.002961,
+          "id": "Karnataka:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509337": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.938447,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.061553,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509338": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.927553,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.072447,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509339": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.853791,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.146209,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509340": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.67746,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.32254,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509349": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.973305,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.026695,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509350": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987397,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.012603,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509351": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509352": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98949,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.008837,
+          "id": "Karnataka:6"
+        },
+        {
+          "fraction": 0.001673,
+          "id": "Karnataka:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509353": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509357": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.675067,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.324933,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509358": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.70272,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.221353,
+          "id": "Telangana:10"
+        },
+        {
+          "fraction": 0.075927,
+          "id": "Telangana:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509360": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999998,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 2e-06,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509371": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.928774,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.071226,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509375": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992262,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.007738,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509376": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.959526,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.040474,
+          "id": "Telangana:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509380": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.676697,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.323303,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509381": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.553891,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.446109,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509382": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.744844,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.255156,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509385": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999321,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.000679,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509406": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.79746,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.20254,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509407": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996849,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.003151,
+          "id": "Karnataka:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "509408": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.674104,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.307888,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.018007,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509409": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509410": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.810259,
+          "id": "Telangana:11"
+        },
+        {
+          "fraction": 0.189741,
+          "id": "Telangana:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509411": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "509412": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Andhra Pradesh:10": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:10",
+      "name": "Eluru",
+      "number": 10,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:12": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:12",
+      "name": "Vijayawada",
+      "number": 12,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:14": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:14",
+      "name": "Narasaraopet",
+      "number": 14,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:16": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:16",
+      "name": "Ongole",
+      "number": 16,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:17": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:17",
+      "name": "Nandyal",
+      "number": 17,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:18": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:18",
+      "name": "Kurnool",
+      "number": 18,
+      "state": "Andhra Pradesh"
+    },
+    "Chhattisgarh:10": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:10",
+      "name": "Bastar",
+      "number": 10,
+      "state": "Chhattisgarh"
+    },
+    "Karnataka:5": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:5",
+      "name": "Gulbarga",
+      "number": 5,
+      "state": "Karnataka"
+    },
+    "Karnataka:6": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:6",
+      "name": "Raichur",
+      "number": 6,
+      "state": "Karnataka"
+    },
+    "Karnataka:7": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:7",
+      "name": "Bidar",
+      "number": 7,
+      "state": "Karnataka"
+    },
+    "Maharashtra:12": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:12",
+      "name": "Gadchiroli-Chimur",
+      "number": 12,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:13": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:13",
+      "name": "Chandrapur",
+      "number": 13,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:15": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:15",
+      "name": "Hingoli",
+      "number": 15,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:16": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:16",
+      "name": "Nanded",
+      "number": 16,
+      "state": "Maharashtra"
+    },
+    "Telangana:1": {
+      "boundary_id": "in-pc-2024-reference:Telangana:1",
+      "name": "Adilabad",
+      "number": 1,
+      "state": "Telangana"
+    },
+    "Telangana:10": {
+      "boundary_id": "in-pc-2024-reference:Telangana:10",
+      "name": "Chevella",
+      "number": 10,
+      "state": "Telangana"
+    },
+    "Telangana:11": {
+      "boundary_id": "in-pc-2024-reference:Telangana:11",
+      "name": "Mahbubnagar",
+      "number": 11,
+      "state": "Telangana"
+    },
+    "Telangana:12": {
+      "boundary_id": "in-pc-2024-reference:Telangana:12",
+      "name": "Nagarkurnool",
+      "number": 12,
+      "state": "Telangana"
+    },
+    "Telangana:13": {
+      "boundary_id": "in-pc-2024-reference:Telangana:13",
+      "name": "Nalgonda",
+      "number": 13,
+      "state": "Telangana"
+    },
+    "Telangana:14": {
+      "boundary_id": "in-pc-2024-reference:Telangana:14",
+      "name": "Bhongir",
+      "number": 14,
+      "state": "Telangana"
+    },
+    "Telangana:15": {
+      "boundary_id": "in-pc-2024-reference:Telangana:15",
+      "name": "Warangal",
+      "number": 15,
+      "state": "Telangana"
+    },
+    "Telangana:16": {
+      "boundary_id": "in-pc-2024-reference:Telangana:16",
+      "name": "Mahabubabad",
+      "number": 16,
+      "state": "Telangana"
+    },
+    "Telangana:17": {
+      "boundary_id": "in-pc-2024-reference:Telangana:17",
+      "name": "Khammam",
+      "number": 17,
+      "state": "Telangana"
+    },
+    "Telangana:2": {
+      "boundary_id": "in-pc-2024-reference:Telangana:2",
+      "name": "Peddapalle",
+      "number": 2,
+      "state": "Telangana"
+    },
+    "Telangana:3": {
+      "boundary_id": "in-pc-2024-reference:Telangana:3",
+      "name": "Karimnagar",
+      "number": 3,
+      "state": "Telangana"
+    },
+    "Telangana:4": {
+      "boundary_id": "in-pc-2024-reference:Telangana:4",
+      "name": "Nizamabad",
+      "number": 4,
+      "state": "Telangana"
+    },
+    "Telangana:5": {
+      "boundary_id": "in-pc-2024-reference:Telangana:5",
+      "name": "Zahirabad",
+      "number": 5,
+      "state": "Telangana"
+    },
+    "Telangana:6": {
+      "boundary_id": "in-pc-2024-reference:Telangana:6",
+      "name": "Medak",
+      "number": 6,
+      "state": "Telangana"
+    },
+    "Telangana:7": {
+      "boundary_id": "in-pc-2024-reference:Telangana:7",
+      "name": "Malkajgiri",
+      "number": 7,
+      "state": "Telangana"
+    },
+    "Telangana:8": {
+      "boundary_id": "in-pc-2024-reference:Telangana:8",
+      "name": "Secunderabad",
+      "number": 8,
+      "state": "Telangana"
+    },
+    "Telangana:9": {
+      "boundary_id": "in-pc-2024-reference:Telangana:9",
+      "name": "Hyderabad",
+      "number": 9,
+      "state": "Telangana"
+    }
+  }
+}

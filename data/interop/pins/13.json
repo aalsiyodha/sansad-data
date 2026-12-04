@@ -1,0 +1,1935 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "131001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "131021": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997199,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.002801,
+          "id": "Uttar Pradesh:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "131022": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "131023": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98698,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.01302,
+          "id": "Uttar Pradesh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "131024": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "131027": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995004,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.004996,
+          "id": "Uttar Pradesh:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "131028": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.959641,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.027144,
+          "id": "Delhi:5"
+        },
+        {
+          "fraction": 0.013215,
+          "id": "Uttar Pradesh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "131029": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996059,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.003941,
+          "id": "Delhi:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "131030": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989477,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.010523,
+          "id": "Delhi:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "131039": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996438,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.003562,
+          "id": "Uttar Pradesh:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "131101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981956,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.017829,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.000215,
+          "id": "Uttar Pradesh:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "131102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998999,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.001001,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "131103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997566,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.002434,
+          "id": "Delhi:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "131301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.971874,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.01819,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.009936,
+          "id": "Haryana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "131302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "131304": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.937447,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.062553,
+          "id": "Haryana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "131305": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "131306": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.925009,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.074991,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "131402": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.762699,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.2347,
+          "id": "Haryana:7"
+        },
+        {
+          "fraction": 0.002602,
+          "id": "Delhi:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "131403": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "131408": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.925115,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.074885,
+          "id": "Haryana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "131409": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977945,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.022055,
+          "id": "Haryana:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132022": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.889701,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.110299,
+          "id": "Uttar Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132023": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994855,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.005145,
+          "id": "Uttar Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132024": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.973335,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.026665,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132035": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132036": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132037": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990238,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.009762,
+          "id": "Uttar Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132039": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.832465,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.123972,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.031355,
+          "id": "Haryana:4"
+        },
+        {
+          "fraction": 0.012208,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132040": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132041": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99945,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.00055,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "132046": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.892915,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.107085,
+          "id": "Haryana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132054": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.876847,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.119895,
+          "id": "Uttar Pradesh:2"
+        },
+        {
+          "fraction": 0.003258,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "132101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.961009,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.038991,
+          "id": "Haryana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.958807,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.041193,
+          "id": "Haryana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993282,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.005855,
+          "id": "Uttar Pradesh:2"
+        },
+        {
+          "fraction": 0.000863,
+          "id": "Uttar Pradesh:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "132105": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.965088,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.034912,
+          "id": "Haryana:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132113": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99748,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.00252,
+          "id": "Haryana:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "132114": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984133,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.015867,
+          "id": "Uttar Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.730565,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.202092,
+          "id": "Haryana:6"
+        },
+        {
+          "fraction": 0.067343,
+          "id": "Uttar Pradesh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132116": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132117": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.915962,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.084038,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132122": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998523,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.001477,
+          "id": "Uttar Pradesh:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "132140": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132145": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "132157": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.957316,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.042684,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133005": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999993,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 7e-06,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "133006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133008": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.957817,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.042183,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133010": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.962391,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.037609,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.912912,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.087088,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.881798,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.118202,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997837,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.002163,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "133201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.796411,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.203589,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.819987,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.180013,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133203": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133204": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992642,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.007358,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.689162,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.310838,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133206": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133207": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "133302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986016,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.013984,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134007": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981343,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.018657,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134008": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.86418,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.103104,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.032716,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134102": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.972386,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.024976,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.002637,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "134103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.957744,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.042256,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134105": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134107": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134109": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997854,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.002146,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "134112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134113": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.958899,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.032792,
+          "id": "Punjab:13"
+        },
+        {
+          "fraction": 0.008309,
+          "id": "Chandigarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134114": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.960057,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.039906,
+          "id": "Chandigarh:1"
+        },
+        {
+          "fraction": 3.7e-05,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "134116": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991162,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.008838,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134117": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.893267,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.106733,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991006,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.008994,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99502,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.00498,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "134202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999897,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.000103,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "134203": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999487,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.000513,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "134204": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "134205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99341,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.00659,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "135001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.521181,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.478819,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "135002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.923866,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.076134,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "135003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.859503,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.140497,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "135004": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982137,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.011464,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.006399,
+          "id": "Uttar Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "135021": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995647,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.004353,
+          "id": "Uttar Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "135101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.954225,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.042235,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.003048,
+          "id": "Uttar Pradesh:2"
+        },
+        {
+          "fraction": 0.000492,
+          "id": "Uttar Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "135102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997668,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.002332,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "135103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99611,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.00389,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "135106": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98308,
+          "id": "Haryana:1"
+        },
+        {
+          "fraction": 0.015388,
+          "id": "Uttar Pradesh:1"
+        },
+        {
+          "fraction": 0.001532,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "135133": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.956633,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.039842,
+          "id": "Haryana:5"
+        },
+        {
+          "fraction": 0.003525,
+          "id": "Uttar Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "136020": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.975662,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.024338,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136021": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.944335,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.055665,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136026": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.898649,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.101351,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136027": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976161,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.021363,
+          "id": "Haryana:3"
+        },
+        {
+          "fraction": 0.002476,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "136030": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136033": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136034": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.9828,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.0172,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136035": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994145,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.005855,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136038": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.931675,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.068325,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136042": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993869,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.006131,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136043": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.950045,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.049955,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136044": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.982223,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.015909,
+          "id": "Haryana:4"
+        },
+        {
+          "fraction": 0.001869,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "136117": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.948381,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.033943,
+          "id": "Haryana:3"
+        },
+        {
+          "fraction": 0.017675,
+          "id": "Haryana:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136118": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136119": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985206,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.014794,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136128": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998827,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.001173,
+          "id": "Punjab:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "136129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992419,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.007581,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136130": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Haryana:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136131": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999989,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 1.1e-05,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "136132": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.952741,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.047259,
+          "id": "Haryana:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136134": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.760222,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.239778,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136135": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.959966,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.040034,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136136": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.96789,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.03211,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "136156": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999886,
+          "id": "Haryana:2"
+        },
+        {
+          "fraction": 0.000114,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": true
+    }
+  },
+  "seats": {
+    "Chandigarh:1": {
+      "boundary_id": "in-pc-2024-reference:Chandigarh:1",
+      "name": "Chandigarh",
+      "number": 1,
+      "state": "Chandigarh"
+    },
+    "Delhi:5": {
+      "boundary_id": "in-pc-2024-reference:Delhi:5",
+      "name": "North West Delhi",
+      "number": 5,
+      "state": "Delhi"
+    },
+    "Haryana:1": {
+      "boundary_id": "in-pc-2024-reference:Haryana:1",
+      "name": "Ambala",
+      "number": 1,
+      "state": "Haryana"
+    },
+    "Haryana:2": {
+      "boundary_id": "in-pc-2024-reference:Haryana:2",
+      "name": "Kurukshetra",
+      "number": 2,
+      "state": "Haryana"
+    },
+    "Haryana:3": {
+      "boundary_id": "in-pc-2024-reference:Haryana:3",
+      "name": "Sirsa",
+      "number": 3,
+      "state": "Haryana"
+    },
+    "Haryana:4": {
+      "boundary_id": "in-pc-2024-reference:Haryana:4",
+      "name": "Hisar",
+      "number": 4,
+      "state": "Haryana"
+    },
+    "Haryana:5": {
+      "boundary_id": "in-pc-2024-reference:Haryana:5",
+      "name": "Karnal",
+      "number": 5,
+      "state": "Haryana"
+    },
+    "Haryana:6": {
+      "boundary_id": "in-pc-2024-reference:Haryana:6",
+      "name": "Sonipat",
+      "number": 6,
+      "state": "Haryana"
+    },
+    "Haryana:7": {
+      "boundary_id": "in-pc-2024-reference:Haryana:7",
+      "name": "Rohtak",
+      "number": 7,
+      "state": "Haryana"
+    },
+    "Himachal Pradesh:4": {
+      "boundary_id": "in-pc-2024-reference:Himachal Pradesh:4",
+      "name": "Shimla",
+      "number": 4,
+      "state": "Himachal Pradesh"
+    },
+    "Punjab:13": {
+      "boundary_id": "in-pc-2024-reference:Punjab:13",
+      "name": "Patiala",
+      "number": 13,
+      "state": "Punjab"
+    },
+    "Punjab:6": {
+      "boundary_id": "in-pc-2024-reference:Punjab:6",
+      "name": "Anandpur Sahib",
+      "number": 6,
+      "state": "Punjab"
+    },
+    "Uttar Pradesh:1": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:1",
+      "name": "Saharanpur",
+      "number": 1,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:11": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:11",
+      "name": "Baghpat",
+      "number": 11,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:2": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:2",
+      "name": "Kairana",
+      "number": 2,
+      "state": "Uttar Pradesh"
+    }
+  }
+}

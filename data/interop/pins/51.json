@@ -1,0 +1,5164 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "515001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.964705,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.035295,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.76272,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.23728,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.938968,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.061032,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515004": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.968682,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.031318,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515005": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.898775,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.101225,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515006": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.780631,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.219369,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998821,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.001179,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515110": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515123": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992179,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.007821,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515124": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997191,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.002809,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515133": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515134": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515144": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515154": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515159": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515164": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515201": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515202": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515211": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.978597,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.016432,
+          "id": "Karnataka:27"
+        },
+        {
+          "fraction": 0.004971,
+          "id": "Karnataka:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515212": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995092,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.004908,
+          "id": "Karnataka:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515231": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996931,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.003069,
+          "id": "Karnataka:27"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515241": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515261": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99952,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.00048,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515271": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997501,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.002499,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515281": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987718,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.012282,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515286": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993504,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.006496,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515291": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982751,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.017249,
+          "id": "Karnataka:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989333,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.006142,
+          "id": "Karnataka:18"
+        },
+        {
+          "fraction": 0.004525,
+          "id": "Karnataka:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991455,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.004587,
+          "id": "Karnataka:18"
+        },
+        {
+          "fraction": 0.003958,
+          "id": "Karnataka:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994855,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.005145,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515311": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.993329,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.003514,
+          "id": "Karnataka:19"
+        },
+        {
+          "fraction": 0.003156,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515321": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992807,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.007193,
+          "id": "Karnataka:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515331": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993483,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.006517,
+          "id": "Karnataka:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515341": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993624,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.006376,
+          "id": "Karnataka:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515401": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.888407,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.056119,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.055473,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515402": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.934396,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.057421,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.008183,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515405": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515408": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.963399,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.036601,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515411": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997763,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.002237,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515413": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.618884,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.381116,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515414": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998085,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.001915,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515415": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.915243,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.0835,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.001257,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515425": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990494,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.009506,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515435": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515445": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515455": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.960559,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.039441,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515465": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.964267,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.023178,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.012555,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515501": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515511": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99957,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.00043,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515521": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990144,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.005001,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.004855,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515531": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515541": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983919,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.016081,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515551": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515556": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98899,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.01101,
+          "id": "Karnataka:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515561": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995669,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.004331,
+          "id": "Karnataka:27"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515571": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982419,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.017581,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515581": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.813186,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.186814,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515591": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515601": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996065,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.003935,
+          "id": "Karnataka:27"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515611": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515621": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.576272,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.41931,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.004419,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515631": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.854428,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.143091,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.002481,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515641": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515651": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515661": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998561,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.001439,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515671": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515672": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99877,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.00123,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515701": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515711": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515721": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.808987,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.191013,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515722": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.969313,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.030687,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515731": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515741": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515751": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.731203,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.268797,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515761": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515763": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515765": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995939,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.004061,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515766": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993632,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.006368,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515767": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995443,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.004557,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515774": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515775": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515787": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515801": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.814777,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.185223,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515803": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.978354,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.021646,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515812": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515822": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515832": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515842": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.966379,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.033621,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515863": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997649,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.002351,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515865": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996324,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.003676,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515867": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "515870": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.959345,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.038664,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.001991,
+          "id": "Karnataka:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515871": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999021,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.000979,
+          "id": "Karnataka:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "515872": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98683,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.009882,
+          "id": "Karnataka:9"
+        },
+        {
+          "fraction": 0.003288,
+          "id": "Karnataka:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "516001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.730686,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.269314,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99886,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.00114,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "516004": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977362,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.022638,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.832349,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.137922,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.029729,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516105": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516107": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516110": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516115": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516126": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516127": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.690891,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.269854,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.039255,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516128": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.901701,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.098299,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516130": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516150": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516151": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.564197,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.435803,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516152": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516162": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516163": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516172": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516173": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516175": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999947,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 5.3e-05,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "516193": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.754103,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.242562,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.003324,
+          "id": "Andhra Pradesh:16"
+        },
+        {
+          "fraction": 1.1e-05,
+          "id": "Andhra Pradesh:22"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "516203": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516213": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.927535,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.072465,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516214": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516215": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516216": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516217": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.705688,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.294312,
+          "id": "Andhra Pradesh:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516218": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.960644,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.039356,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516227": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.956012,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.043988,
+          "id": "Andhra Pradesh:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516228": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.811441,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.188559,
+          "id": "Andhra Pradesh:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516233": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.714316,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.156092,
+          "id": "Andhra Pradesh:22"
+        },
+        {
+          "fraction": 0.129592,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516237": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.811561,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.188439,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516247": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993006,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.006994,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516257": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.955567,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.044433,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516259": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.940505,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.046332,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.013164,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516267": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.903344,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.048849,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.047807,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516268": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516269": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516270": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516289": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516293": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516309": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516310": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516311": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516312": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516321": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516329": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516330": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516339": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516349": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976838,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.023162,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516350": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516355": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516356": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516359": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995389,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.004611,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "516360": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516361": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516362": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516380": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516390": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.979034,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.020966,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516391": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516396": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.897822,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.09105,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.011128,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516401": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516411": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995653,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.004347,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "516421": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516431": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999248,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.000752,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "516432": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99367,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.00633,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "516433": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999867,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.000133,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "516434": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995933,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.004067,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "516439": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516444": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516454": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.975001,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.024999,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516464": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995685,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.004315,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "516474": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998244,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.001756,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "516484": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.919109,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.080891,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516502": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516503": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516504": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.860925,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.139075,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "516505": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.693371,
+          "id": "Andhra Pradesh:21"
+        },
+        {
+          "fraction": 0.296119,
+          "id": "Andhra Pradesh:22"
+        },
+        {
+          "fraction": 0.010509,
+          "id": "Andhra Pradesh:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993478,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.006522,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.746087,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.249904,
+          "id": "Andhra Pradesh:23"
+        },
+        {
+          "fraction": 0.004009,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517112": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998326,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.001674,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517113": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517123": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.817659,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.182341,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517124": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517125": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517126": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517127": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517128": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97327,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.02673,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517130": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.77956,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.22044,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517131": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517132": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.993974,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.005124,
+          "id": "Tamil Nadu:7"
+        },
+        {
+          "fraction": 0.000901,
+          "id": "Tamil Nadu:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517152": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.818895,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.181105,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517167": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998009,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.001991,
+          "id": "Tamil Nadu:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517172": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.788237,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.211763,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517192": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.651661,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.348339,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517193": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517194": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987399,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.012601,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517213": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517214": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.661491,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.338509,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517234": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517235": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517236": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517237": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517247": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.873069,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.122787,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.004144,
+          "id": "Karnataka:28"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517257": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.979792,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.020208,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517277": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517280": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517291": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517297": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517299": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517305": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517319": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517325": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517326": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99917,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.00083,
+          "id": "Karnataka:28"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517350": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517351": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517352": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517370": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99341,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.00659,
+          "id": "Karnataka:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517390": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.824865,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.175135,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517391": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.719367,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.272528,
+          "id": "Andhra Pradesh:20"
+        },
+        {
+          "fraction": 0.005413,
+          "id": "Karnataka:27"
+        },
+        {
+          "fraction": 0.002691,
+          "id": "Karnataka:28"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993122,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.003863,
+          "id": "Tamil Nadu:8"
+        },
+        {
+          "fraction": 0.003015,
+          "id": "Karnataka:28"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517403": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989998,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.010002,
+          "id": "Tamil Nadu:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517408": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992666,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.006738,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.000596,
+          "id": "Tamil Nadu:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517414": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.870385,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.129615,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517415": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995463,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.004525,
+          "id": "Karnataka:28"
+        },
+        {
+          "fraction": 1.2e-05,
+          "id": "Tamil Nadu:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517416": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517417": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990017,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.009983,
+          "id": "Karnataka:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517418": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999997,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 3e-06,
+          "id": "Andhra Pradesh:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517419": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997013,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.002987,
+          "id": "Tamil Nadu:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517421": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988483,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.011517,
+          "id": "Tamil Nadu:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517422": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99758,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.00242,
+          "id": "Tamil Nadu:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517423": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992099,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.007901,
+          "id": "Karnataka:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517424": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992188,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.004114,
+          "id": "Karnataka:28"
+        },
+        {
+          "fraction": 0.003698,
+          "id": "Tamil Nadu:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517425": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994329,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.00401,
+          "id": "Tamil Nadu:8"
+        },
+        {
+          "fraction": 0.001555,
+          "id": "Tamil Nadu:9"
+        },
+        {
+          "fraction": 0.000106,
+          "id": "Tamil Nadu:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517426": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995045,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.004537,
+          "id": "Karnataka:28"
+        },
+        {
+          "fraction": 0.000418,
+          "id": "Tamil Nadu:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517429": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998056,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.001944,
+          "id": "Tamil Nadu:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517432": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.994243,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.002981,
+          "id": "Karnataka:28"
+        },
+        {
+          "fraction": 0.002775,
+          "id": "Tamil Nadu:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998903,
+          "id": "Andhra Pradesh:23"
+        },
+        {
+          "fraction": 0.001097,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517502": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517503": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.658595,
+          "id": "Andhra Pradesh:23"
+        },
+        {
+          "fraction": 0.341405,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517504": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.798302,
+          "id": "Andhra Pradesh:23"
+        },
+        {
+          "fraction": 0.196039,
+          "id": "Andhra Pradesh:24"
+        },
+        {
+          "fraction": 0.005659,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517505": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.6151,
+          "id": "Andhra Pradesh:23"
+        },
+        {
+          "fraction": 0.3849,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517506": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517507": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517508": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.710148,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.289852,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517509": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517520": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972403,
+          "id": "Andhra Pradesh:23"
+        },
+        {
+          "fraction": 0.027578,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 1.9e-05,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517526": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517536": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517541": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999313,
+          "id": "Andhra Pradesh:23"
+        },
+        {
+          "fraction": 0.000687,
+          "id": "Tamil Nadu:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517551": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.534113,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.465887,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517561": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517569": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517571": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.874958,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.125042,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517581": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.563632,
+          "id": "Andhra Pradesh:23"
+        },
+        {
+          "fraction": 0.436368,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517582": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999585,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.000415,
+          "id": "Tamil Nadu:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517583": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.880153,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.119847,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517584": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984952,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.015048,
+          "id": "Tamil Nadu:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517586": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977001,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.020597,
+          "id": "Tamil Nadu:1"
+        },
+        {
+          "fraction": 0.002402,
+          "id": "Tamil Nadu:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517587": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.789357,
+          "id": "Andhra Pradesh:23"
+        },
+        {
+          "fraction": 0.210643,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517588": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993599,
+          "id": "Andhra Pradesh:23"
+        },
+        {
+          "fraction": 0.006401,
+          "id": "Tamil Nadu:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517589": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997051,
+          "id": "Andhra Pradesh:23"
+        },
+        {
+          "fraction": 0.002368,
+          "id": "Tamil Nadu:1"
+        },
+        {
+          "fraction": 0.000581,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517590": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985446,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.014554,
+          "id": "Tamil Nadu:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517591": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998014,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.001986,
+          "id": "Tamil Nadu:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517592": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999076,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.000924,
+          "id": "Tamil Nadu:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517599": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982146,
+          "id": "Andhra Pradesh:25"
+        },
+        {
+          "fraction": 0.017854,
+          "id": "Tamil Nadu:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517619": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517620": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.780307,
+          "id": "Andhra Pradesh:23"
+        },
+        {
+          "fraction": 0.219693,
+          "id": "Andhra Pradesh:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517640": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517641": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517642": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517643": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997185,
+          "id": "Andhra Pradesh:23"
+        },
+        {
+          "fraction": 0.002815,
+          "id": "Andhra Pradesh:25"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "517644": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517645": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "517646": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.890989,
+          "id": "Andhra Pradesh:23"
+        },
+        {
+          "fraction": 0.109011,
+          "id": "Tamil Nadu:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.776806,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.223194,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.573482,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.426518,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518004": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.882253,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.111272,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.006474,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518101": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.993887,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.004471,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.001641,
+          "id": "Andhra Pradesh:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983416,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.010143,
+          "id": "Andhra Pradesh:16"
+        },
+        {
+          "fraction": 0.006441,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518123": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98506,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.01494,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518124": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518134": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518135": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518145": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989619,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.010381,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518155": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987077,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.012923,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518165": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518166": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.826089,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.168434,
+          "id": "Andhra Pradesh:19"
+        },
+        {
+          "fraction": 0.005477,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518176": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518186": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518196": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518206": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518216": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.870534,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.129466,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518217": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.680043,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.319957,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518218": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.91577,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.08423,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518220": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.939846,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.060154,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518221": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.883275,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.090152,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.026574,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518222": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.833357,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.166643,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518225": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967699,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.032301,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518308": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998286,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.001714,
+          "id": "Karnataka:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518313": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99838,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.00162,
+          "id": "Karnataka:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518323": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518333": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989675,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.007994,
+          "id": "Karnataka:6"
+        },
+        {
+          "fraction": 0.002331,
+          "id": "Karnataka:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518343": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996723,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.003277,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518344": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998247,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.001753,
+          "id": "Karnataka:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518345": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991729,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.008271,
+          "id": "Karnataka:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518346": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996586,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.003414,
+          "id": "Karnataka:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518347": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518348": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.993343,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.005705,
+          "id": "Karnataka:9"
+        },
+        {
+          "fraction": 0.000951,
+          "id": "Karnataka:8"
+        },
+        {
+          "fraction": 0.0,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518349": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997031,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.002969,
+          "id": "Karnataka:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518350": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518360": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518380": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518385": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.947186,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.052814,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518390": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.973128,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.026872,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518395": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518396": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.952443,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.047557,
+          "id": "Andhra Pradesh:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998418,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.001582,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518405": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518411": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994425,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.005575,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518412": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518422": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996255,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.002147,
+          "id": "Telangana:12"
+        },
+        {
+          "fraction": 0.001598,
+          "id": "Andhra Pradesh:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518432": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998665,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.001335,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518442": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518452": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.577078,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.422922,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518462": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997184,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.002816,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518463": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518464": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518465": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518466": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.941462,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.057693,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.000845,
+          "id": "Telangana:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518467": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.630752,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.369248,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518468": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.805981,
+          "id": "Andhra Pradesh:18"
+        },
+        {
+          "fraction": 0.194019,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518501": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518502": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518508": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518510": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518511": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518512": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999467,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.000533,
+          "id": "Andhra Pradesh:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518513": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518523": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518533": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999902,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 9.8e-05,
+          "id": "Andhra Pradesh:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "518543": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.927349,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.072651,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518553": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986027,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.013973,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518563": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518573": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518583": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976154,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.023846,
+          "id": "Andhra Pradesh:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518593": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518594": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.864624,
+          "id": "Andhra Pradesh:17"
+        },
+        {
+          "fraction": 0.125764,
+          "id": "Andhra Pradesh:16"
+        },
+        {
+          "fraction": 0.009611,
+          "id": "Andhra Pradesh:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518598": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518599": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "518674": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Andhra Pradesh:17"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Andhra Pradesh:16": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:16",
+      "name": "Ongole",
+      "number": 16,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:17": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:17",
+      "name": "Nandyal",
+      "number": 17,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:18": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:18",
+      "name": "Kurnool",
+      "number": 18,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:19": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:19",
+      "name": "Anantapur",
+      "number": 19,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:20": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:20",
+      "name": "Hindupur",
+      "number": 20,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:21": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:21",
+      "name": "Kadapa",
+      "number": 21,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:22": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:22",
+      "name": "Nellore",
+      "number": 22,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:23": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:23",
+      "name": "Tirupati",
+      "number": 23,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:24": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:24",
+      "name": "Rajampet",
+      "number": 24,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:25": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:25",
+      "name": "Chittoor",
+      "number": 25,
+      "state": "Andhra Pradesh"
+    },
+    "Karnataka:18": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:18",
+      "name": "Chitradurga",
+      "number": 18,
+      "state": "Karnataka"
+    },
+    "Karnataka:19": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:19",
+      "name": "Tumkur",
+      "number": 19,
+      "state": "Karnataka"
+    },
+    "Karnataka:27": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:27",
+      "name": "Chikkballapur",
+      "number": 27,
+      "state": "Karnataka"
+    },
+    "Karnataka:28": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:28",
+      "name": "Kolar",
+      "number": 28,
+      "state": "Karnataka"
+    },
+    "Karnataka:6": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:6",
+      "name": "Raichur",
+      "number": 6,
+      "state": "Karnataka"
+    },
+    "Karnataka:8": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:8",
+      "name": "Koppal",
+      "number": 8,
+      "state": "Karnataka"
+    },
+    "Karnataka:9": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:9",
+      "name": "Bellary",
+      "number": 9,
+      "state": "Karnataka"
+    },
+    "Tamil Nadu:1": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:1",
+      "name": "Tiruvallur",
+      "number": 1,
+      "state": "Tamil Nadu"
+    },
+    "Tamil Nadu:11": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:11",
+      "name": "Tiruvannamalai",
+      "number": 11,
+      "state": "Tamil Nadu"
+    },
+    "Tamil Nadu:7": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:7",
+      "name": "Arakkonam",
+      "number": 7,
+      "state": "Tamil Nadu"
+    },
+    "Tamil Nadu:8": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:8",
+      "name": "Vellore",
+      "number": 8,
+      "state": "Tamil Nadu"
+    },
+    "Tamil Nadu:9": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:9",
+      "name": "Krishnagiri",
+      "number": 9,
+      "state": "Tamil Nadu"
+    },
+    "Telangana:12": {
+      "boundary_id": "in-pc-2024-reference:Telangana:12",
+      "name": "Nagarkurnool",
+      "number": 12,
+      "state": "Telangana"
+    }
+  }
+}

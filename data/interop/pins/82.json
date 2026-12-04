@@ -1,0 +1,4036 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "821015": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.90841,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.09159,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998621,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.001379,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "821103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996812,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.003188,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "821104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821105": {
+      "ambiguous": true,
+      "coverage": 1.000124,
+      "matches": [
+        {
+          "fraction": 0.709021,
+          "id": "Bihar:33"
+        },
+        {
+          "fraction": 0.280188,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.009154,
+          "id": "Uttar Pradesh:76"
+        },
+        {
+          "fraction": 0.001447,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.000314,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "821106": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98486,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.012238,
+          "id": "Bihar:33"
+        },
+        {
+          "fraction": 0.002902,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "821107": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821109": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996961,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.003039,
+          "id": "Bihar:33"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "821110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.718042,
+          "id": "Bihar:33"
+        },
+        {
+          "fraction": 0.280065,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.001893,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "821111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821112": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.787015,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.212985,
+          "id": "Bihar:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821113": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99537,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.00463,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "821114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821115": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.86486,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.13514,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821303": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821304": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99002,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.009583,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.000397,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "821305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.7155,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.2845,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821306": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821307": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821308": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.962229,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.037771,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821309": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99102,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.00898,
+          "id": "Bihar:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821310": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986092,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.013908,
+          "id": "Bihar:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "821311": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997628,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.001557,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.000815,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "821312": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.948346,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.051654,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "822101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "822102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "822110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999841,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.000159,
+          "id": "Jharkhand:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "822111": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.812957,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.187043,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "822112": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.996524,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.003258,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.000219,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "822113": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998908,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.001092,
+          "id": "Bihar:37"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "822114": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998596,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.001404,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "822115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998201,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.001799,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "822116": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997306,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.001088,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.00081,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.000796,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "822117": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993542,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.006458,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "822118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.825977,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.174023,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "822119": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994787,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.00346,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.001753,
+          "id": "Jharkhand:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "822120": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997963,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.002037,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "822121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996349,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.002651,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.001,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "822122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "822123": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.540808,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.453614,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.005578,
+          "id": "Bihar:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "822124": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "822125": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993088,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.003947,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.002965,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "822126": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.807528,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.192472,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "822128": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "822129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997896,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.002104,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "822131": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987054,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.012946,
+          "id": "Bihar:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "822132": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "822133": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "822134": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "823001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "823002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "823003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.832539,
+          "id": "Bihar:38"
+        },
+        {
+          "fraction": 0.167461,
+          "id": "Bihar:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "823004": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967139,
+          "id": "Bihar:38"
+        },
+        {
+          "fraction": 0.032861,
+          "id": "Bihar:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "823005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "823311": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.838768,
+          "id": "Bihar:36"
+        },
+        {
+          "fraction": 0.12781,
+          "id": "Bihar:38"
+        },
+        {
+          "fraction": 0.028254,
+          "id": "Bihar:29"
+        },
+        {
+          "fraction": 0.005169,
+          "id": "Bihar:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.744977,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.255023,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824111": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994994,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.005006,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824112": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999632,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.000368,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "824113": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824115": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824116": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.754194,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.245806,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824118": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824120": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.923609,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.076391,
+          "id": "Bihar:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.717603,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.282397,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824122": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.970674,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.029326,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824123": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.996046,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.00321,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.000745,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "824124": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.951909,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.048091,
+          "id": "Bihar:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824125": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.920924,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.079076,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824126": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.978935,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.021065,
+          "id": "Bihar:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824127": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.90121,
+          "id": "Bihar:36"
+        },
+        {
+          "fraction": 0.095225,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.003565,
+          "id": "Bihar:32"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "824129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994489,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.005511,
+          "id": "Bihar:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824143": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.962677,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.037323,
+          "id": "Bihar:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993721,
+          "id": "Bihar:38"
+        },
+        {
+          "fraction": 0.004065,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.002214,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "824202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999135,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.000865,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "824203": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.939899,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.041642,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.01846,
+          "id": "Bihar:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988978,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.011022,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824206": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.971001,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.025616,
+          "id": "Bihar:38"
+        },
+        {
+          "fraction": 0.002195,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.001188,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "824207": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997297,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.002703,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "824208": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.961196,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.038804,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824209": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.886006,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.113994,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984425,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.01404,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.001535,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "824211": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.788856,
+          "id": "Bihar:38"
+        },
+        {
+          "fraction": 0.211143,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 1e-06,
+          "id": "Jharkhand:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "824217": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.866975,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.133025,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824219": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.65924,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.34076,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824220": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996708,
+          "id": "Bihar:38"
+        },
+        {
+          "fraction": 0.003292,
+          "id": "Jharkhand:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "824221": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991988,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.008012,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824231": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824232": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.954624,
+          "id": "Bihar:38"
+        },
+        {
+          "fraction": 0.044153,
+          "id": "Bihar:39"
+        },
+        {
+          "fraction": 0.001223,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "824233": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.937871,
+          "id": "Bihar:36"
+        },
+        {
+          "fraction": 0.039626,
+          "id": "Bihar:29"
+        },
+        {
+          "fraction": 0.022502,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824234": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987796,
+          "id": "Bihar:38"
+        },
+        {
+          "fraction": 0.012204,
+          "id": "Bihar:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824235": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.927618,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.072102,
+          "id": "Bihar:36"
+        },
+        {
+          "fraction": 0.00028,
+          "id": "Bihar:35"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "824236": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.86393,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.13607,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824237": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.615252,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.384748,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.588464,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.411532,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 4e-06,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "824302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.893901,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.065007,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.041092,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "824303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.871927,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.119324,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.005054,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.003695,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "824304": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.901224,
+          "id": "Bihar:35"
+        },
+        {
+          "fraction": 0.097897,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.00088,
+          "id": "Bihar:37"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "825101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.957738,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.041993,
+          "id": "Jharkhand:8"
+        },
+        {
+          "fraction": 0.000269,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "825102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.942122,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.057878,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825106": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.865308,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.090945,
+          "id": "Jharkhand:5"
+        },
+        {
+          "fraction": 0.043747,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825108": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.971932,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.028068,
+          "id": "Jharkhand:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825109": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825132": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991696,
+          "id": "Jharkhand:5"
+        },
+        {
+          "fraction": 0.008304,
+          "id": "Bihar:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825167": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997009,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.002991,
+          "id": "Jharkhand:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "825301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.909312,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.090688,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99959,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.00041,
+          "id": "Jharkhand:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "825311": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998575,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.001425,
+          "id": "Jharkhand:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "825312": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.93787,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.056054,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.006076,
+          "id": "Jharkhand:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825313": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.683894,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.283815,
+          "id": "Jharkhand:5"
+        },
+        {
+          "fraction": 0.032292,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825314": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825315": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.900523,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.099477,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825316": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825317": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.915325,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.084675,
+          "id": "Jharkhand:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825318": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825319": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967538,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.030141,
+          "id": "Jharkhand:5"
+        },
+        {
+          "fraction": 0.002321,
+          "id": "Jharkhand:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "825320": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825321": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.564856,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.422899,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.012246,
+          "id": "Jharkhand:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825322": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.815681,
+          "id": "Jharkhand:5"
+        },
+        {
+          "fraction": 0.163477,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.020841,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825323": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.884837,
+          "id": "Jharkhand:5"
+        },
+        {
+          "fraction": 0.115163,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825324": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.797519,
+          "id": "Jharkhand:5"
+        },
+        {
+          "fraction": 0.202481,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825325": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.600527,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.399473,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825326": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825329": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825330": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825336": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99189,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.007127,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.000983,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "825402": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.920866,
+          "id": "Jharkhand:5"
+        },
+        {
+          "fraction": 0.079134,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825403": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995434,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.004566,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "825404": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996414,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.002411,
+          "id": "Bihar:37"
+        },
+        {
+          "fraction": 0.001175,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "825405": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.901352,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.098648,
+          "id": "Jharkhand:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825406": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97679,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.019993,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.003217,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "825407": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996778,
+          "id": "Jharkhand:5"
+        },
+        {
+          "fraction": 0.003222,
+          "id": "Bihar:39"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "825408": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.841217,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.158606,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.000177,
+          "id": "Bihar:38"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "825409": {
+      "ambiguous": true,
+      "coverage": 1.000916,
+      "matches": [
+        {
+          "fraction": 0.53791,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.457503,
+          "id": "Jharkhand:5"
+        },
+        {
+          "fraction": 0.003317,
+          "id": "Bihar:38"
+        },
+        {
+          "fraction": 0.002186,
+          "id": "Bihar:39"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "825410": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999103,
+          "id": "Jharkhand:5"
+        },
+        {
+          "fraction": 0.000897,
+          "id": "Bihar:39"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "825411": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.820522,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.162842,
+          "id": "Jharkhand:5"
+        },
+        {
+          "fraction": 0.016636,
+          "id": "Jharkhand:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825412": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825413": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.874311,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.125689,
+          "id": "Jharkhand:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825414": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825415": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825418": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "825421": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "826001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "826004": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996341,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.003659,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "826005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "826006": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.640495,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.359505,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "826007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "826008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "826009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "826010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "826011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "826012": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989954,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.010046,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "826013": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "827001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "827003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "827004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "827006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "827009": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.937078,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.062922,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "827010": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980662,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.010157,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.009181,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "827012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "827013": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976142,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.02063,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.003228,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "827014": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.901035,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.098965,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "827015": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "827016": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "827302": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.990221,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.008298,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.00148,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "828101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.609087,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.390913,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.72425,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.27575,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.5204,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.4796,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.642063,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.357937,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.962903,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.037097,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828109": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.506599,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.493401,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828110": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828113": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828115": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828116": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967895,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.032105,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828117": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828119": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828120": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.960845,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.039155,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828123": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828124": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828125": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828126": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828128": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.850304,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.149696,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828130": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828131": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828132": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828133": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828134": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989049,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.010951,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828135": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828142": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994276,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.005239,
+          "id": "Jharkhand:5"
+        },
+        {
+          "fraction": 0.000368,
+          "id": "Jharkhand:2"
+        },
+        {
+          "fraction": 0.000117,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "828201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992262,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.007395,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.000343,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "828202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972579,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.027421,
+          "id": "West Bengal:40"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828203": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828204": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999259,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.000741,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "828205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997956,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.002044,
+          "id": "Jharkhand:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "828206": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.966314,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.033608,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 7.9e-05,
+          "id": "West Bengal:40"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "828207": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.934068,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.060316,
+          "id": "Jharkhand:2"
+        },
+        {
+          "fraction": 0.005616,
+          "id": "West Bengal:40"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997169,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.002831,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "828304": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999984,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 1.6e-05,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "828306": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828307": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828309": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828401": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828402": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828403": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "828404": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983542,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.016458,
+          "id": "Jharkhand:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997175,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.002825,
+          "id": "Jharkhand:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "829106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829107": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829109": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829110": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.861293,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.070556,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.066138,
+          "id": "Jharkhand:8"
+        },
+        {
+          "fraction": 0.002012,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "829111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829112": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.678338,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.321662,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829113": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829116": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829117": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.673004,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.326996,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.957807,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.042193,
+          "id": "Jharkhand:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829119": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.859534,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.140466,
+          "id": "Jharkhand:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.975995,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.024005,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829123": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829124": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829125": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829126": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829127": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829128": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983514,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.016486,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829130": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829131": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829132": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829133": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829134": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.610597,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.389403,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829135": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829143": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995804,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.004196,
+          "id": "Jharkhand:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "829144": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.92231,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.07769,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829149": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829150": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.973068,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.026932,
+          "id": "Jharkhand:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.973153,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.026847,
+          "id": "Jharkhand:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999978,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 2.2e-05,
+          "id": "Jharkhand:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "829203": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.922421,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.077423,
+          "id": "Jharkhand:12"
+        },
+        {
+          "fraction": 0.000155,
+          "id": "Jharkhand:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "829204": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999707,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.000293,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "829205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.599964,
+          "id": "Jharkhand:8"
+        },
+        {
+          "fraction": 0.373217,
+          "id": "Jharkhand:12"
+        },
+        {
+          "fraction": 0.026819,
+          "id": "Jharkhand:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829206": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Jharkhand:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829207": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.808078,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.191922,
+          "id": "Jharkhand:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829208": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.69407,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.30593,
+          "id": "Jharkhand:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829209": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.613733,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.38584,
+          "id": "Jharkhand:8"
+        },
+        {
+          "fraction": 0.000427,
+          "id": "Jharkhand:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "829210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986814,
+          "id": "Jharkhand:8"
+        },
+        {
+          "fraction": 0.013186,
+          "id": "Jharkhand:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "829301": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.952822,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.043793,
+          "id": "Jharkhand:7"
+        },
+        {
+          "fraction": 0.003384,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": true
+    }
+  },
+  "seats": {
+    "Bihar:29": {
+      "boundary_id": "in-pc-2024-reference:Bihar:29",
+      "name": "Nalanda",
+      "number": 29,
+      "state": "Bihar"
+    },
+    "Bihar:32": {
+      "boundary_id": "in-pc-2024-reference:Bihar:32",
+      "name": "Arrah",
+      "number": 32,
+      "state": "Bihar"
+    },
+    "Bihar:33": {
+      "boundary_id": "in-pc-2024-reference:Bihar:33",
+      "name": "Buxar",
+      "number": 33,
+      "state": "Bihar"
+    },
+    "Bihar:34": {
+      "boundary_id": "in-pc-2024-reference:Bihar:34",
+      "name": "Sasaram",
+      "number": 34,
+      "state": "Bihar"
+    },
+    "Bihar:35": {
+      "boundary_id": "in-pc-2024-reference:Bihar:35",
+      "name": "Karakat",
+      "number": 35,
+      "state": "Bihar"
+    },
+    "Bihar:36": {
+      "boundary_id": "in-pc-2024-reference:Bihar:36",
+      "name": "Jahanabad",
+      "number": 36,
+      "state": "Bihar"
+    },
+    "Bihar:37": {
+      "boundary_id": "in-pc-2024-reference:Bihar:37",
+      "name": "Aurangabad",
+      "number": 37,
+      "state": "Bihar"
+    },
+    "Bihar:38": {
+      "boundary_id": "in-pc-2024-reference:Bihar:38",
+      "name": "Gaya",
+      "number": 38,
+      "state": "Bihar"
+    },
+    "Bihar:39": {
+      "boundary_id": "in-pc-2024-reference:Bihar:39",
+      "name": "Nawada",
+      "number": 39,
+      "state": "Bihar"
+    },
+    "Chhattisgarh:1": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:1",
+      "name": "Surguja",
+      "number": 1,
+      "state": "Chhattisgarh"
+    },
+    "Jharkhand:12": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:12",
+      "name": "Lohardaga",
+      "number": 12,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:13": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:13",
+      "name": "Palamu",
+      "number": 13,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:14": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:14",
+      "name": "Hazaribagh",
+      "number": 14,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:2": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:2",
+      "name": "Dumka",
+      "number": 2,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:4": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:4",
+      "name": "Chatra",
+      "number": 4,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:5": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:5",
+      "name": "Kodarma",
+      "number": 5,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:6": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:6",
+      "name": "Giridih",
+      "number": 6,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:7": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:7",
+      "name": "Dhanbad",
+      "number": 7,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:8": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:8",
+      "name": "Ranchi",
+      "number": 8,
+      "state": "Jharkhand"
+    },
+    "Uttar Pradesh:75": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:75",
+      "name": "Ghazipur",
+      "number": 75,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:76": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:76",
+      "name": "Chandauli",
+      "number": 76,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:80": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:80",
+      "name": "Robertsganj",
+      "number": 80,
+      "state": "Uttar Pradesh"
+    },
+    "West Bengal:35": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:35",
+      "name": "Purulia",
+      "number": 35,
+      "state": "West Bengal"
+    },
+    "West Bengal:36": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:36",
+      "name": "Bankura",
+      "number": 36,
+      "state": "West Bengal"
+    },
+    "West Bengal:40": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:40",
+      "name": "Asansol",
+      "number": 40,
+      "state": "West Bengal"
+    }
+  }
+}

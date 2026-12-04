@@ -1,0 +1,4189 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "490001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "490006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "490009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "490011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "490020": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "490021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "490022": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "490023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "490024": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "490025": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "490026": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "490036": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994101,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.005899,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "490042": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995612,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.004388,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.929738,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.070262,
+          "id": "Chhattisgarh:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98303,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.01697,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491111": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.941058,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.052741,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.0062,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491221": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.649261,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.350739,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491222": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.927207,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.049415,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.023378,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491223": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.566199,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.383027,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.050774,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491225": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.979219,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.020471,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.00031,
+          "id": "Chhattisgarh:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491226": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988271,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.011729,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491227": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.951661,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.048339,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491228": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999025,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.000975,
+          "id": "Chhattisgarh:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491229": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.911879,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.082624,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.005497,
+          "id": "Maharashtra:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491230": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.0,
+          "id": "Chhattisgarh:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491331": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.954563,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.045437,
+          "id": "Chhattisgarh:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491332": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992828,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.007172,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491335": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991951,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.00691,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.001139,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491336": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.923229,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.076771,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491337": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.968001,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.030926,
+          "id": "Chhattisgarh:5"
+        },
+        {
+          "fraction": 0.001072,
+          "id": "Chhattisgarh:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491338": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.807322,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.192678,
+          "id": "Chhattisgarh:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491340": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.844029,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.088793,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.067178,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491441": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.969818,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.030182,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491443": {
+      "ambiguous": true,
+      "coverage": 1.000461,
+      "matches": [
+        {
+          "fraction": 0.839261,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.107646,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.053554,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491444": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.9777,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.0223,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491445": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998719,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.000852,
+          "id": "Maharashtra:12"
+        },
+        {
+          "fraction": 0.000429,
+          "id": "Madhya Pradesh:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491557": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997557,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.002443,
+          "id": "Maharashtra:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491558": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998389,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.001611,
+          "id": "Maharashtra:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491559": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.931615,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.065682,
+          "id": "Chhattisgarh:5"
+        },
+        {
+          "fraction": 0.002032,
+          "id": "Madhya Pradesh:14"
+        },
+        {
+          "fraction": 0.000671,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491661": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.771133,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.228867,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491665": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.864471,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.133406,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.002123,
+          "id": "Maharashtra:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491666": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.944539,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.055461,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491668": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999676,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.000324,
+          "id": "Maharashtra:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491771": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.979506,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.020494,
+          "id": "Chhattisgarh:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491881": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999982,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 1.8e-05,
+          "id": "Madhya Pradesh:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491885": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.997296,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.001599,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.001104,
+          "id": "Madhya Pradesh:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491888": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.96497,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.032755,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.002275,
+          "id": "Madhya Pradesh:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491993": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.941339,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.058661,
+          "id": "Chhattisgarh:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "491995": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997201,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.001665,
+          "id": "Madhya Pradesh:15"
+        },
+        {
+          "fraction": 0.001134,
+          "id": "Madhya Pradesh:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "491996": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988745,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.011255,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993039,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.006961,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492013": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987959,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.012041,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492014": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492015": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999918,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 8.2e-05,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "492016": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492018": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492099": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982935,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.017065,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492109": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991527,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.008473,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "492112": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.534715,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.46324,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.002045,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995404,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.004596,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493113": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493116": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997774,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.002226,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493195": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.774741,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.225259,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493196": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493221": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.953496,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.046504,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493222": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493225": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.875278,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.124722,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493228": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.861216,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.113025,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.025758,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493229": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493331": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493332": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.813432,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.182036,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.004533,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493335": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493338": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.968351,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.031649,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493344": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493441": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999567,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.000433,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493445": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981304,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.018696,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493448": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997934,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.002066,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493449": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998612,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.001388,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493526": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999312,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.000558,
+          "id": "Chhattisgarh:5"
+        },
+        {
+          "fraction": 0.00013,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493551": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.571726,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.424231,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.003601,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.000332,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.00011,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493554": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493555": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.861529,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.138471,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493558": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.943593,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.028455,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.026394,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.001558,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493559": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.945672,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.054328,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493661": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989884,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.008257,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.001859,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493662": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.824432,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.175568,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493663": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.956147,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.033648,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.010205,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493770": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.96089,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.036659,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 0.002047,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.000404,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493773": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.696627,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.303373,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493776": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977605,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.022395,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493778": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493881": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999955,
+          "id": "Chhattisgarh:8"
+        },
+        {
+          "fraction": 4.5e-05,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493885": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.784959,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.215041,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493887": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967517,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.032483,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493888": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.712885,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.283765,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.002384,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.000967,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493889": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.809921,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.189224,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.000854,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493890": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989429,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.007677,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.002894,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493891": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994751,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.003679,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.00157,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "493992": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "493996": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997745,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.002255,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996994,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.003006,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494111": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998886,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.001114,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494114": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996433,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.002374,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.001193,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997226,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.002774,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494122": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999172,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.000828,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494220": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494221": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992502,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.007498,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494222": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996261,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.003739,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494223": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494224": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999716,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.000284,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494226": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97144,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.02856,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494228": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.82077,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.17923,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494229": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.743165,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.256835,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494230": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494237": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.992694,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.004119,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.003188,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494331": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494332": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494333": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.823264,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.176736,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494334": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494335": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494336": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981718,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.018282,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494337": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.904405,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.095595,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494347": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986048,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.012629,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.001323,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494441": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494442": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494444": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494446": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99533,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.00467,
+          "id": "Maharashtra:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494447": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998978,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.001022,
+          "id": "Telangana:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494448": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.998125,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.000998,
+          "id": "Maharashtra:12"
+        },
+        {
+          "fraction": 0.000704,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.000174,
+          "id": "Telangana:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494449": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494450": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999106,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.000894,
+          "id": "Maharashtra:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494552": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494553": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494556": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494635": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494661": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.650719,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.348793,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.000488,
+          "id": "Maharashtra:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494662": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494665": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494669": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980562,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.01823,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.001208,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494670": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494771": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989774,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.010226,
+          "id": "Chhattisgarh:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "494776": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.995521,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.003807,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.000673,
+          "id": "Maharashtra:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "494777": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974866,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.017304,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.00783,
+          "id": "Maharashtra:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495113": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99942,
+          "id": "Chhattisgarh:5"
+        },
+        {
+          "fraction": 0.00058,
+          "id": "Madhya Pradesh:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "495115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99248,
+          "id": "Chhattisgarh:5"
+        },
+        {
+          "fraction": 0.006784,
+          "id": "Chhattisgarh:6"
+        },
+        {
+          "fraction": 0.000736,
+          "id": "Madhya Pradesh:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "495116": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.911714,
+          "id": "Chhattisgarh:5"
+        },
+        {
+          "fraction": 0.088286,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495117": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.63595,
+          "id": "Chhattisgarh:5"
+        },
+        {
+          "fraction": 0.362109,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.001648,
+          "id": "Madhya Pradesh:12"
+        },
+        {
+          "fraction": 0.000293,
+          "id": "Madhya Pradesh:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "495118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99714,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.00286,
+          "id": "Madhya Pradesh:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "495119": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997272,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.002219,
+          "id": "Chhattisgarh:5"
+        },
+        {
+          "fraction": 0.000509,
+          "id": "Madhya Pradesh:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "495220": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495222": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495224": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988578,
+          "id": "Chhattisgarh:5"
+        },
+        {
+          "fraction": 0.011422,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495330": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495334": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.914947,
+          "id": "Chhattisgarh:5"
+        },
+        {
+          "fraction": 0.052931,
+          "id": "Chhattisgarh:7"
+        },
+        {
+          "fraction": 0.032122,
+          "id": "Chhattisgarh:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495335": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986696,
+          "id": "Chhattisgarh:5"
+        },
+        {
+          "fraction": 0.013304,
+          "id": "Chhattisgarh:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495442": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.778301,
+          "id": "Chhattisgarh:5"
+        },
+        {
+          "fraction": 0.176729,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.04497,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495444": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495445": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495446": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.683289,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.162819,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.153891,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495447": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495448": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.968593,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.031407,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495449": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.881692,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.118308,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495450": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495452": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495454": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495455": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495550": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976291,
+          "id": "Chhattisgarh:5"
+        },
+        {
+          "fraction": 0.023709,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495551": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994024,
+          "id": "Chhattisgarh:5"
+        },
+        {
+          "fraction": 0.00541,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.000566,
+          "id": "Chhattisgarh:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "495552": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998873,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.001127,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "495553": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495554": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987806,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.012194,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495555": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495556": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999883,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.000117,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "495557": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495559": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.675433,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.324567,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495660": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495661": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996726,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.003274,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "495663": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.965046,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.034954,
+          "id": "Chhattisgarh:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495668": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495669": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995538,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.004462,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "495671": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.512263,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.487737,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495674": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.970369,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.016462,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.013169,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495677": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495682": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495683": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495684": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.877815,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.122185,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495686": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495687": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982784,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.017216,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495688": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999519,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.000481,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "495689": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.944033,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.041179,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.014788,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495690": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495691": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999417,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.000583,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "495692": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.937159,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.062841,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "495695": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.964396,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.035604,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496001": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.992527,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.0058,
+          "id": "Chhattisgarh:3"
+        },
+        {
+          "fraction": 0.000904,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.00077,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "496005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496100": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.949859,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.050141,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998195,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.001805,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "496108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496109": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496113": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997824,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.002176,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "496115": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496116": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.77536,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.147953,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.076687,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985816,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.014184,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496220": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496223": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.914085,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.085915,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496224": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995926,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.004074,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "496225": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496227": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995388,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.002794,
+          "id": "Odisha:2"
+        },
+        {
+          "fraction": 0.001818,
+          "id": "Jharkhand:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "496242": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496245": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99292,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.00708,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496330": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.991263,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.007396,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.001342,
+          "id": "Jharkhand:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "496331": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.998947,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.000528,
+          "id": "Jharkhand:12"
+        },
+        {
+          "fraction": 0.000526,
+          "id": "Jharkhand:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "496334": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996275,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.003725,
+          "id": "Jharkhand:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "496336": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.923409,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.076019,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.000572,
+          "id": "Jharkhand:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "496338": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99442,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.00558,
+          "id": "Jharkhand:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496440": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995203,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.004178,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.000619,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "496445": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.952566,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.03489,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.012544,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496450": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981476,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.018524,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496551": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.906505,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.091711,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.001785,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "496554": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993417,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.006583,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496661": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987873,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.012127,
+          "id": "Chhattisgarh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "496665": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986152,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.013848,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.920362,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.079638,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497111": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.959822,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.040178,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497114": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.752711,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.247289,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497116": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497117": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497118": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.993046,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.005966,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.000737,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.000252,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "497119": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999057,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.000943,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "497220": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998111,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.001749,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 0.00014,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "497223": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497224": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.951202,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.046876,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.001342,
+          "id": "Jharkhand:4"
+        },
+        {
+          "fraction": 0.00058,
+          "id": "Jharkhand:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "497225": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997949,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.001488,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.000563,
+          "id": "Madhya Pradesh:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "497226": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497229": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497231": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.881495,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.118505,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497235": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497331": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.624096,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.375904,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497333": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.842519,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.157481,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497335": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.955082,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.044918,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497339": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.937979,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.060729,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.001291,
+          "id": "Madhya Pradesh:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "497442": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995934,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.004066,
+          "id": "Madhya Pradesh:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "497446": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497447": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981748,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.018252,
+          "id": "Madhya Pradesh:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497448": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992483,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.007517,
+          "id": "Madhya Pradesh:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497449": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999943,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 5.7e-05,
+          "id": "Madhya Pradesh:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "497450": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497451": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497553": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497555": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497557": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497559": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497773": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Chhattisgarh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "497778": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996389,
+          "id": "Chhattisgarh:4"
+        },
+        {
+          "fraction": 0.002402,
+          "id": "Madhya Pradesh:11"
+        },
+        {
+          "fraction": 0.001209,
+          "id": "Madhya Pradesh:12"
+        }
+      ],
+      "possible_sliver": true
+    }
+  },
+  "seats": {
+    "Chhattisgarh:1": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:1",
+      "name": "Surguja",
+      "number": 1,
+      "state": "Chhattisgarh"
+    },
+    "Chhattisgarh:10": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:10",
+      "name": "Bastar",
+      "number": 10,
+      "state": "Chhattisgarh"
+    },
+    "Chhattisgarh:11": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:11",
+      "name": "Kanker",
+      "number": 11,
+      "state": "Chhattisgarh"
+    },
+    "Chhattisgarh:2": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:2",
+      "name": "Raigarh",
+      "number": 2,
+      "state": "Chhattisgarh"
+    },
+    "Chhattisgarh:3": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:3",
+      "name": "Janjgir-Champa",
+      "number": 3,
+      "state": "Chhattisgarh"
+    },
+    "Chhattisgarh:4": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:4",
+      "name": "Korba",
+      "number": 4,
+      "state": "Chhattisgarh"
+    },
+    "Chhattisgarh:5": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:5",
+      "name": "Bilaspur",
+      "number": 5,
+      "state": "Chhattisgarh"
+    },
+    "Chhattisgarh:6": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:6",
+      "name": "Rajnandgaon",
+      "number": 6,
+      "state": "Chhattisgarh"
+    },
+    "Chhattisgarh:7": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:7",
+      "name": "Durg",
+      "number": 7,
+      "state": "Chhattisgarh"
+    },
+    "Chhattisgarh:8": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:8",
+      "name": "Raipur",
+      "number": 8,
+      "state": "Chhattisgarh"
+    },
+    "Chhattisgarh:9": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:9",
+      "name": "Mahasamund",
+      "number": 9,
+      "state": "Chhattisgarh"
+    },
+    "Jharkhand:11": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:11",
+      "name": "Khunti",
+      "number": 11,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:12": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:12",
+      "name": "Lohardaga",
+      "number": 12,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:13": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:13",
+      "name": "Palamu",
+      "number": 13,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:4": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:4",
+      "name": "Chatra",
+      "number": 4,
+      "state": "Jharkhand"
+    },
+    "Madhya Pradesh:11": {
+      "boundary_id": "in-pc-2024-reference:Madhya Pradesh:11",
+      "name": "Sidhi",
+      "number": 11,
+      "state": "Madhya Pradesh"
+    },
+    "Madhya Pradesh:12": {
+      "boundary_id": "in-pc-2024-reference:Madhya Pradesh:12",
+      "name": "Shahdol",
+      "number": 12,
+      "state": "Madhya Pradesh"
+    },
+    "Madhya Pradesh:14": {
+      "boundary_id": "in-pc-2024-reference:Madhya Pradesh:14",
+      "name": "Mandla",
+      "number": 14,
+      "state": "Madhya Pradesh"
+    },
+    "Madhya Pradesh:15": {
+      "boundary_id": "in-pc-2024-reference:Madhya Pradesh:15",
+      "name": "Balaghat",
+      "number": 15,
+      "state": "Madhya Pradesh"
+    },
+    "Maharashtra:12": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:12",
+      "name": "Gadchiroli-Chimur",
+      "number": 12,
+      "state": "Maharashtra"
+    },
+    "Odisha:1": {
+      "boundary_id": "in-pc-2024-reference:Odisha:1",
+      "name": "Bargarh",
+      "number": 1,
+      "state": "Odisha"
+    },
+    "Odisha:11": {
+      "boundary_id": "in-pc-2024-reference:Odisha:11",
+      "name": "Kalahandi",
+      "number": 11,
+      "state": "Odisha"
+    },
+    "Odisha:12": {
+      "boundary_id": "in-pc-2024-reference:Odisha:12",
+      "name": "Nabarangpur",
+      "number": 12,
+      "state": "Odisha"
+    },
+    "Odisha:2": {
+      "boundary_id": "in-pc-2024-reference:Odisha:2",
+      "name": "Sundargarh",
+      "number": 2,
+      "state": "Odisha"
+    },
+    "Telangana:16": {
+      "boundary_id": "in-pc-2024-reference:Telangana:16",
+      "name": "Mahabubabad",
+      "number": 16,
+      "state": "Telangana"
+    },
+    "Telangana:2": {
+      "boundary_id": "in-pc-2024-reference:Telangana:2",
+      "name": "Peddapalle",
+      "number": 2,
+      "state": "Telangana"
+    },
+    "Uttar Pradesh:80": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:80",
+      "name": "Robertsganj",
+      "number": 80,
+      "state": "Uttar Pradesh"
+    }
+  }
+}

@@ -1,0 +1,5218 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "760001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "760002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "760003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "760004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "760005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "760006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "760007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "760008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "760009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "760010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "760011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967055,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.032945,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.622438,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.377562,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761004": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999219,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.000781,
+          "id": "Andhra Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761005": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994651,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.005349,
+          "id": "Andhra Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761006": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.942352,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.057648,
+          "id": "Andhra Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761007": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991797,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.008203,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761008": {
+      "ambiguous": false,
+      "coverage": 0.999772,
+      "matches": [
+        {
+          "fraction": 0.999772,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761009": {
+      "ambiguous": true,
+      "coverage": 0.988951,
+      "matches": [
+        {
+          "fraction": 0.981773,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.007178,
+          "id": "Andhra Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761010": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998609,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.001391,
+          "id": "Andhra Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761012": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.551261,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.448739,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761013": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761014": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987062,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.012938,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761015": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.971819,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.027912,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.000269,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761016": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998258,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.001742,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761017": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761018": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761019": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.773232,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.226768,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761020": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761025": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761026": {
+      "ambiguous": true,
+      "coverage": 0.998578,
+      "matches": [
+        {
+          "fraction": 0.997664,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.000914,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761027": {
+      "ambiguous": true,
+      "coverage": 0.998996,
+      "matches": [
+        {
+          "fraction": 0.998203,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.000426,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.000367,
+          "id": "Odisha:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761028": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.617602,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.38202,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.000378,
+          "id": "Odisha:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761029": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991509,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.008491,
+          "id": "Odisha:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761030": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761031": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761032": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761035": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997422,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.002578,
+          "id": "Odisha:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761037": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761041": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761042": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761043": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761045": {
+      "ambiguous": true,
+      "coverage": 0.999988,
+      "matches": [
+        {
+          "fraction": 0.997531,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.002457,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761052": {
+      "ambiguous": false,
+      "coverage": 0.995869,
+      "matches": [
+        {
+          "fraction": 0.995869,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761054": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.798046,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.201954,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761055": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.89797,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.10203,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761100": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.723994,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.276006,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.978037,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.021963,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998091,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.001909,
+          "id": "Odisha:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761107": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761108": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.842926,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.157074,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761109": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.844415,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.132944,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.022641,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761110": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761115": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761116": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761117": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99847,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.00153,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761119": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.539914,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.460086,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761120": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.557783,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.442217,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761121": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.813964,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.146781,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.039256,
+          "id": "Odisha:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761123": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761124": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999537,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.000463,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761125": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761126": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761131": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999187,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.000813,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761132": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761133": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.750754,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.249246,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761140": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.765372,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.234628,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761141": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761143": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.997863,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.001159,
+          "id": "Odisha:17"
+        },
+        {
+          "fraction": 0.000977,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761144": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761146": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761151": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.706946,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.293054,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761200": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980926,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.019074,
+          "id": "Andhra Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990318,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.009682,
+          "id": "Andhra Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761206": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.979304,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.012946,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.006577,
+          "id": "Andhra Pradesh:1"
+        },
+        {
+          "fraction": 0.001173,
+          "id": "Andhra Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761207": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997744,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.002256,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761208": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997409,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.002591,
+          "id": "Andhra Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761209": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985375,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.014625,
+          "id": "Andhra Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761211": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997926,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.002074,
+          "id": "Andhra Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761212": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995538,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.004462,
+          "id": "Andhra Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "761213": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761214": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983098,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.016902,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761215": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994166,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.005834,
+          "id": "Andhra Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "761217": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992228,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.003962,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.00381,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "762001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762013": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99404,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.00596,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762014": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99149,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.00851,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762015": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990138,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.009862,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762016": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999778,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.000222,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "762017": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983443,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.016557,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762018": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994426,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.005574,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762019": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762020": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996931,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.003069,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "762021": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.913823,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.077716,
+          "id": "Odisha:19"
+        },
+        {
+          "fraction": 0.007912,
+          "id": "Odisha:20"
+        },
+        {
+          "fraction": 0.000549,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "762022": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762024": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997373,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.002627,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "762026": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762027": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762028": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762029": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762030": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762100": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.955712,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.044288,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.945364,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.054636,
+          "id": "Odisha:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.966252,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.033748,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "762107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992274,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.004498,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.003228,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "762109": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995376,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.004624,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "762110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991356,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.005152,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.003492,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "762112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "763001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "763002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "763003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "763004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "763008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.74117,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.258788,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 4.2e-05,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764005": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.72717,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.27283,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764014": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998515,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.001485,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764020": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764027": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991968,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.008032,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764028": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.909814,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.08914,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.001046,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764036": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999929,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 7.1e-05,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764037": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764038": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989731,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.010269,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764039": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992271,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.007729,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764040": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.953476,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.044038,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.002486,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764041": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99199,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.00801,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764042": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.634739,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.361796,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.003465,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764043": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.662828,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.335545,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.001628,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764044": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994682,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.003916,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.001402,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764045": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999225,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.000775,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764046": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.0,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764047": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997419,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.001686,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.000497,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.000398,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764048": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764049": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996379,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.003621,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764051": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764052": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994651,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.005349,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764055": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.678795,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.321205,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764056": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.533055,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.466945,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764057": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.943199,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.056801,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764058": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997196,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.002804,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764059": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764061": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988458,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.011542,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764062": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764063": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764070": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998229,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.001771,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764071": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995397,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.004603,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764072": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99903,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.000919,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 5.1e-05,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764073": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.996877,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.002193,
+          "id": "Chhattisgarh:10"
+        },
+        {
+          "fraction": 0.000929,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764074": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995136,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.003761,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.001103,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764075": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764076": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999267,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.000733,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764077": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.987657,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.00838,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.003964,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764078": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999969,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 3.1e-05,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764081": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764085": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977019,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.022981,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764086": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "764087": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99476,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.002929,
+          "id": "Telangana:16"
+        },
+        {
+          "fraction": 0.002311,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "764088": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991073,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.006465,
+          "id": "Chhattisgarh:11"
+        },
+        {
+          "fraction": 0.001715,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.000747,
+          "id": "Chhattisgarh:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "765001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "765002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997014,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.002986,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "765010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "765011": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995352,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.003706,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.000942,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "765013": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "765015": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996029,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.003971,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "765016": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99312,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.00688,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "765017": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997738,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.002262,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "765018": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "765019": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "765020": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991702,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.007576,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.000584,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.000138,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "765021": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.94849,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.045597,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.005912,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "765022": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986835,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.013165,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "765023": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995061,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.004939,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "765024": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "765025": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991507,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.008493,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "765026": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "765029": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998586,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.001414,
+          "id": "Andhra Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "765033": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997795,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.002205,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "765034": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972119,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.025226,
+          "id": "Andhra Pradesh:1"
+        },
+        {
+          "fraction": 0.002655,
+          "id": "Odisha:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766012": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994203,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.005797,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766013": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766014": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766015": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998299,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.001701,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766016": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766017": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766018": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996492,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.003508,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766019": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766020": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998136,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.001864,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766026": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99063,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.005204,
+          "id": "Odisha:21"
+        },
+        {
+          "fraction": 0.004166,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766027": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995439,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.004561,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766028": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992264,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.007736,
+          "id": "Odisha:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766029": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999303,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.000697,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766031": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985358,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.014642,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766032": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766036": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986965,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.013035,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766037": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996537,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.003463,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766100": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998379,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.001004,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.000617,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995884,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.003069,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.001047,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996825,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.001871,
+          "id": "Odisha:12"
+        },
+        {
+          "fraction": 0.001304,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990031,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.005913,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.004056,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766105": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.996686,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.001406,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.001356,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.000553,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766106": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996567,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.002486,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.000947,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984087,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.015913,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "766108": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995201,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.004799,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999132,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.000868,
+          "id": "Odisha:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766111": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998922,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.001078,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "766118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999372,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.000628,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "767001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767016": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97661,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.02339,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767017": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981254,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.018746,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767018": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976732,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.019304,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.003964,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "767019": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999826,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.000174,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "767020": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996469,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.003531,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "767021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767022": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982736,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.017264,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767023": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992542,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.007458,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767024": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767025": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993536,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.006464,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767026": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767027": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996382,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.003618,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "767028": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994599,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.005401,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767029": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767030": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991137,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.008863,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767032": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998582,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.001418,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "767033": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996532,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.003468,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "767035": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993598,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.006402,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767037": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767038": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996679,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.002977,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.000344,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "767039": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767040": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995841,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.004159,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "767041": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767042": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767045": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992059,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.007941,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767046": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974284,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.01762,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.008096,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767048": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767060": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998061,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.001939,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "767061": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994866,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.005134,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767062": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.996138,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.00196,
+          "id": "Odisha:13"
+        },
+        {
+          "fraction": 0.001877,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 2.4e-05,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "767065": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767066": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997749,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.002251,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "767067": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993949,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.006051,
+          "id": "Odisha:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767068": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767070": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "767071": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768006": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976825,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.023175,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768016": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.860925,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.139075,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768017": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.705328,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.294672,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768018": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768019": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.943447,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.056553,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768020": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768024": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98433,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.01567,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768025": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.859638,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.140362,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768027": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768028": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768029": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997281,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.002719,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768030": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999999,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 1e-06,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768031": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996995,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.003005,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768032": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999998,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 2e-06,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768033": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993436,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.005105,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.001459,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768034": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99684,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.00316,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768035": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.9955,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.00227,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.00223,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768036": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995385,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.002549,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.002066,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768037": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987303,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.012697,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768038": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768039": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997201,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.002634,
+          "id": "Odisha:10"
+        },
+        {
+          "fraction": 0.000165,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768040": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768042": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.990293,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.00625,
+          "id": "Chhattisgarh:9"
+        },
+        {
+          "fraction": 0.003458,
+          "id": "Odisha:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768045": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986127,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.013873,
+          "id": "Chhattisgarh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768048": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992961,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.007039,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768049": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998915,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.001085,
+          "id": "Chhattisgarh:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768050": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981385,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.011133,
+          "id": "Odisha:11"
+        },
+        {
+          "fraction": 0.007482,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768052": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768053": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.887928,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.112072,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995346,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.004654,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768105": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.991151,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.006834,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.002016,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768106": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996211,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.003789,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996766,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.003234,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768109": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998694,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.001306,
+          "id": "Odisha:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977467,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.020168,
+          "id": "Odisha:2"
+        },
+        {
+          "fraction": 0.002365,
+          "id": "Odisha:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768111": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.829974,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.170026,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768113": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.938396,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.061604,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.931404,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.068596,
+          "id": "Odisha:10"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768118": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768119": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768121": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768200": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768201": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988986,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.007346,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.003668,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768203": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768204": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.945829,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.054171,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.949836,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.050164,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768211": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995991,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.004009,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768212": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.884946,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.115054,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768213": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.970267,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.029733,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768214": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.846034,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.153966,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768215": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.968621,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.031379,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768216": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984176,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.015824,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768217": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986202,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.013798,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768218": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768219": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994297,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.005703,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768220": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984893,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.015107,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768221": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.585196,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.378262,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.036542,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768222": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998226,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.001774,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768224": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.796649,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.203351,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768225": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768226": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992041,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.006905,
+          "id": "Chhattisgarh:2"
+        },
+        {
+          "fraction": 0.001054,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "768227": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.965536,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.034464,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768228": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.760217,
+          "id": "Odisha:3"
+        },
+        {
+          "fraction": 0.215774,
+          "id": "Odisha:2"
+        },
+        {
+          "fraction": 0.024009,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768233": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "768234": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997855,
+          "id": "Odisha:1"
+        },
+        {
+          "fraction": 0.002145,
+          "id": "Odisha:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "769001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769013": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769014": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769015": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769016": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769042": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "769043": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Odisha:2"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Andhra Pradesh:1": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:1",
+      "name": "Araku",
+      "number": 1,
+      "state": "Andhra Pradesh"
+    },
+    "Andhra Pradesh:2": {
+      "boundary_id": "in-pc-2024-reference:Andhra Pradesh:2",
+      "name": "Srikakulam",
+      "number": 2,
+      "state": "Andhra Pradesh"
+    },
+    "Chhattisgarh:10": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:10",
+      "name": "Bastar",
+      "number": 10,
+      "state": "Chhattisgarh"
+    },
+    "Chhattisgarh:11": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:11",
+      "name": "Kanker",
+      "number": 11,
+      "state": "Chhattisgarh"
+    },
+    "Chhattisgarh:2": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:2",
+      "name": "Raigarh",
+      "number": 2,
+      "state": "Chhattisgarh"
+    },
+    "Chhattisgarh:9": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:9",
+      "name": "Mahasamund",
+      "number": 9,
+      "state": "Chhattisgarh"
+    },
+    "Odisha:1": {
+      "boundary_id": "in-pc-2024-reference:Odisha:1",
+      "name": "Bargarh",
+      "number": 1,
+      "state": "Odisha"
+    },
+    "Odisha:10": {
+      "boundary_id": "in-pc-2024-reference:Odisha:10",
+      "name": "Bolangir",
+      "number": 10,
+      "state": "Odisha"
+    },
+    "Odisha:11": {
+      "boundary_id": "in-pc-2024-reference:Odisha:11",
+      "name": "Kalahandi",
+      "number": 11,
+      "state": "Odisha"
+    },
+    "Odisha:12": {
+      "boundary_id": "in-pc-2024-reference:Odisha:12",
+      "name": "Nabarangpur",
+      "number": 12,
+      "state": "Odisha"
+    },
+    "Odisha:13": {
+      "boundary_id": "in-pc-2024-reference:Odisha:13",
+      "name": "Kandhamal",
+      "number": 13,
+      "state": "Odisha"
+    },
+    "Odisha:17": {
+      "boundary_id": "in-pc-2024-reference:Odisha:17",
+      "name": "Puri",
+      "number": 17,
+      "state": "Odisha"
+    },
+    "Odisha:19": {
+      "boundary_id": "in-pc-2024-reference:Odisha:19",
+      "name": "Aska",
+      "number": 19,
+      "state": "Odisha"
+    },
+    "Odisha:2": {
+      "boundary_id": "in-pc-2024-reference:Odisha:2",
+      "name": "Sundargarh",
+      "number": 2,
+      "state": "Odisha"
+    },
+    "Odisha:20": {
+      "boundary_id": "in-pc-2024-reference:Odisha:20",
+      "name": "Berhampur",
+      "number": 20,
+      "state": "Odisha"
+    },
+    "Odisha:21": {
+      "boundary_id": "in-pc-2024-reference:Odisha:21",
+      "name": "Koraput",
+      "number": 21,
+      "state": "Odisha"
+    },
+    "Odisha:3": {
+      "boundary_id": "in-pc-2024-reference:Odisha:3",
+      "name": "Sambalpur",
+      "number": 3,
+      "state": "Odisha"
+    },
+    "Odisha:9": {
+      "boundary_id": "in-pc-2024-reference:Odisha:9",
+      "name": "Dhenkanal",
+      "number": 9,
+      "state": "Odisha"
+    },
+    "Telangana:16": {
+      "boundary_id": "in-pc-2024-reference:Telangana:16",
+      "name": "Mahabubabad",
+      "number": 16,
+      "state": "Telangana"
+    }
+  }
+}

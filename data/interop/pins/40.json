@@ -1,0 +1,3650 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "400001": {
+      "ambiguous": true,
+      "coverage": 0.937079,
+      "matches": [
+        {
+          "fraction": 0.937079,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400002": {
+      "ambiguous": false,
+      "coverage": 0.998261,
+      "matches": [
+        {
+          "fraction": 0.998261,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400005": {
+      "ambiguous": true,
+      "coverage": 0.689799,
+      "matches": [
+        {
+          "fraction": 0.689799,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400006": {
+      "ambiguous": true,
+      "coverage": 0.94955,
+      "matches": [
+        {
+          "fraction": 0.94955,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400007": {
+      "ambiguous": true,
+      "coverage": 0.959727,
+      "matches": [
+        {
+          "fraction": 0.959727,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400009": {
+      "ambiguous": true,
+      "coverage": 0.862565,
+      "matches": [
+        {
+          "fraction": 0.862565,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400010": {
+      "ambiguous": true,
+      "coverage": 0.897841,
+      "matches": [
+        {
+          "fraction": 0.897841,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400012": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.948977,
+          "id": "Maharashtra:31"
+        },
+        {
+          "fraction": 0.051023,
+          "id": "Maharashtra:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400013": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.928471,
+          "id": "Maharashtra:31"
+        },
+        {
+          "fraction": 0.071529,
+          "id": "Maharashtra:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400014": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999992,
+          "id": "Maharashtra:30"
+        },
+        {
+          "fraction": 8e-06,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "400015": {
+      "ambiguous": true,
+      "coverage": 0.834182,
+      "matches": [
+        {
+          "fraction": 0.607182,
+          "id": "Maharashtra:31"
+        },
+        {
+          "fraction": 0.227,
+          "id": "Maharashtra:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400016": {
+      "ambiguous": true,
+      "coverage": 0.96108,
+      "matches": [
+        {
+          "fraction": 0.953479,
+          "id": "Maharashtra:30"
+        },
+        {
+          "fraction": 0.007601,
+          "id": "Maharashtra:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400017": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.730489,
+          "id": "Maharashtra:30"
+        },
+        {
+          "fraction": 0.269511,
+          "id": "Maharashtra:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400018": {
+      "ambiguous": true,
+      "coverage": 0.767582,
+      "matches": [
+        {
+          "fraction": 0.767582,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400019": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400020": {
+      "ambiguous": false,
+      "coverage": 0.999991,
+      "matches": [
+        {
+          "fraction": 0.999991,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400021": {
+      "ambiguous": true,
+      "coverage": 0.93151,
+      "matches": [
+        {
+          "fraction": 0.815772,
+          "id": "Maharashtra:33"
+        },
+        {
+          "fraction": 0.115738,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400022": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.671651,
+          "id": "Maharashtra:30"
+        },
+        {
+          "fraction": 0.328349,
+          "id": "Maharashtra:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400024": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400025": {
+      "ambiguous": true,
+      "coverage": 0.983409,
+      "matches": [
+        {
+          "fraction": 0.901903,
+          "id": "Maharashtra:30"
+        },
+        {
+          "fraction": 0.081506,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400026": {
+      "ambiguous": true,
+      "coverage": 0.818611,
+      "matches": [
+        {
+          "fraction": 0.818611,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400027": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400028": {
+      "ambiguous": false,
+      "coverage": 0.986973,
+      "matches": [
+        {
+          "fraction": 0.986973,
+          "id": "Maharashtra:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400029": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400030": {
+      "ambiguous": true,
+      "coverage": 0.431155,
+      "matches": [
+        {
+          "fraction": 0.276746,
+          "id": "Maharashtra:31"
+        },
+        {
+          "fraction": 0.154409,
+          "id": "Maharashtra:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400031": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400032": {
+      "ambiguous": true,
+      "coverage": 0.878874,
+      "matches": [
+        {
+          "fraction": 0.878874,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400033": {
+      "ambiguous": true,
+      "coverage": 0.92362,
+      "matches": [
+        {
+          "fraction": 0.92362,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400034": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400035": {
+      "ambiguous": true,
+      "coverage": 0.44705,
+      "matches": [
+        {
+          "fraction": 0.44705,
+          "id": "Maharashtra:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400037": {
+      "ambiguous": true,
+      "coverage": 0.703432,
+      "matches": [
+        {
+          "fraction": 0.703191,
+          "id": "Maharashtra:30"
+        },
+        {
+          "fraction": 0.000241,
+          "id": "Maharashtra:29"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "400042": {
+      "ambiguous": true,
+      "coverage": 0.306153,
+      "matches": [
+        {
+          "fraction": 0.306153,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400043": {
+      "ambiguous": true,
+      "coverage": 0.195506,
+      "matches": [
+        {
+          "fraction": 0.164611,
+          "id": "Maharashtra:28"
+        },
+        {
+          "fraction": 0.030895,
+          "id": "Maharashtra:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400049": {
+      "ambiguous": true,
+      "coverage": 0.891393,
+      "matches": [
+        {
+          "fraction": 0.891393,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400050": {
+      "ambiguous": true,
+      "coverage": 0.732581,
+      "matches": [
+        {
+          "fraction": 0.73058,
+          "id": "Maharashtra:29"
+        },
+        {
+          "fraction": 0.002001,
+          "id": "Maharashtra:30"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "400051": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400052": {
+      "ambiguous": true,
+      "coverage": 0.940419,
+      "matches": [
+        {
+          "fraction": 0.64449,
+          "id": "Maharashtra:29"
+        },
+        {
+          "fraction": 0.295929,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400053": {
+      "ambiguous": true,
+      "coverage": 0.991647,
+      "matches": [
+        {
+          "fraction": 0.937401,
+          "id": "Maharashtra:27"
+        },
+        {
+          "fraction": 0.054246,
+          "id": "Maharashtra:26"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400054": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.515266,
+          "id": "Maharashtra:29"
+        },
+        {
+          "fraction": 0.484734,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400055": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400056": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.729433,
+          "id": "Maharashtra:27"
+        },
+        {
+          "fraction": 0.270567,
+          "id": "Maharashtra:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400057": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.806014,
+          "id": "Maharashtra:29"
+        },
+        {
+          "fraction": 0.193986,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400058": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400059": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400060": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400061": {
+      "ambiguous": true,
+      "coverage": 0.925941,
+      "matches": [
+        {
+          "fraction": 0.766501,
+          "id": "Maharashtra:26"
+        },
+        {
+          "fraction": 0.15944,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400063": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.862754,
+          "id": "Maharashtra:27"
+        },
+        {
+          "fraction": 0.137246,
+          "id": "Maharashtra:26"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400064": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999618,
+          "id": "Maharashtra:26"
+        },
+        {
+          "fraction": 0.000382,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "400065": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.898567,
+          "id": "Maharashtra:27"
+        },
+        {
+          "fraction": 0.101433,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400066": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.456871,
+          "id": "Maharashtra:26"
+        },
+        {
+          "fraction": 0.408438,
+          "id": "Maharashtra:25"
+        },
+        {
+          "fraction": 0.134691,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400067": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:26"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400068": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.77581,
+          "id": "Maharashtra:26"
+        },
+        {
+          "fraction": 0.22419,
+          "id": "Maharashtra:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400069": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400070": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998629,
+          "id": "Maharashtra:29"
+        },
+        {
+          "fraction": 0.001076,
+          "id": "Maharashtra:27"
+        },
+        {
+          "fraction": 0.000295,
+          "id": "Maharashtra:30"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "400071": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.46252,
+          "id": "Maharashtra:29"
+        },
+        {
+          "fraction": 0.445506,
+          "id": "Maharashtra:30"
+        },
+        {
+          "fraction": 0.091974,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400072": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.449552,
+          "id": "Maharashtra:27"
+        },
+        {
+          "fraction": 0.415078,
+          "id": "Maharashtra:29"
+        },
+        {
+          "fraction": 0.13537,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400074": {
+      "ambiguous": true,
+      "coverage": 0.819022,
+      "matches": [
+        {
+          "fraction": 0.793794,
+          "id": "Maharashtra:30"
+        },
+        {
+          "fraction": 0.025228,
+          "id": "Maharashtra:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400075": {
+      "ambiguous": true,
+      "coverage": 0.796485,
+      "matches": [
+        {
+          "fraction": 0.796485,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400076": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.965461,
+          "id": "Maharashtra:28"
+        },
+        {
+          "fraction": 0.034539,
+          "id": "Maharashtra:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400077": {
+      "ambiguous": true,
+      "coverage": 0.873986,
+      "matches": [
+        {
+          "fraction": 0.813685,
+          "id": "Maharashtra:28"
+        },
+        {
+          "fraction": 0.060301,
+          "id": "Maharashtra:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400078": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400079": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99207,
+          "id": "Maharashtra:28"
+        },
+        {
+          "fraction": 0.00793,
+          "id": "Maharashtra:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400080": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.969864,
+          "id": "Maharashtra:28"
+        },
+        {
+          "fraction": 0.030136,
+          "id": "Maharashtra:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400081": {
+      "ambiguous": true,
+      "coverage": 0.387719,
+      "matches": [
+        {
+          "fraction": 0.360842,
+          "id": "Maharashtra:28"
+        },
+        {
+          "fraction": 0.026877,
+          "id": "Maharashtra:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400082": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400083": {
+      "ambiguous": true,
+      "coverage": 0.131952,
+      "matches": [
+        {
+          "fraction": 0.131952,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400084": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.907381,
+          "id": "Maharashtra:29"
+        },
+        {
+          "fraction": 0.092619,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400085": {
+      "ambiguous": true,
+      "coverage": 0.607121,
+      "matches": [
+        {
+          "fraction": 0.60671,
+          "id": "Maharashtra:30"
+        },
+        {
+          "fraction": 0.000411,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "400086": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.532093,
+          "id": "Maharashtra:29"
+        },
+        {
+          "fraction": 0.467907,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400087": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.929324,
+          "id": "Maharashtra:28"
+        },
+        {
+          "fraction": 0.070676,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400088": {
+      "ambiguous": true,
+      "coverage": 0.38302,
+      "matches": [
+        {
+          "fraction": 0.290991,
+          "id": "Maharashtra:30"
+        },
+        {
+          "fraction": 0.092029,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400089": {
+      "ambiguous": true,
+      "coverage": 0.840574,
+      "matches": [
+        {
+          "fraction": 0.46545,
+          "id": "Maharashtra:28"
+        },
+        {
+          "fraction": 0.351578,
+          "id": "Maharashtra:29"
+        },
+        {
+          "fraction": 0.023546,
+          "id": "Maharashtra:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400091": {
+      "ambiguous": true,
+      "coverage": 0.997349,
+      "matches": [
+        {
+          "fraction": 0.825386,
+          "id": "Maharashtra:26"
+        },
+        {
+          "fraction": 0.171963,
+          "id": "Maharashtra:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400092": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:26"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400093": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400094": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400095": {
+      "ambiguous": true,
+      "coverage": 0.977882,
+      "matches": [
+        {
+          "fraction": 0.977882,
+          "id": "Maharashtra:26"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400096": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400097": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.470874,
+          "id": "Maharashtra:27"
+        },
+        {
+          "fraction": 0.402799,
+          "id": "Maharashtra:26"
+        },
+        {
+          "fraction": 0.126326,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400098": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400099": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.678949,
+          "id": "Maharashtra:29"
+        },
+        {
+          "fraction": 0.321051,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.926946,
+          "id": "Maharashtra:26"
+        },
+        {
+          "fraction": 0.073054,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:27"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974405,
+          "id": "Maharashtra:26"
+        },
+        {
+          "fraction": 0.025595,
+          "id": "Maharashtra:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.82554,
+          "id": "Maharashtra:27"
+        },
+        {
+          "fraction": 0.17446,
+          "id": "Maharashtra:26"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400601": {
+      "ambiguous": true,
+      "coverage": 0.98568,
+      "matches": [
+        {
+          "fraction": 0.501443,
+          "id": "Maharashtra:24"
+        },
+        {
+          "fraction": 0.484237,
+          "id": "Maharashtra:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400602": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400603": {
+      "ambiguous": true,
+      "coverage": 0.485134,
+      "matches": [
+        {
+          "fraction": 0.466259,
+          "id": "Maharashtra:25"
+        },
+        {
+          "fraction": 0.018875,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400604": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.969077,
+          "id": "Maharashtra:25"
+        },
+        {
+          "fraction": 0.030923,
+          "id": "Maharashtra:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400605": {
+      "ambiguous": true,
+      "coverage": 0.985456,
+      "matches": [
+        {
+          "fraction": 0.964649,
+          "id": "Maharashtra:24"
+        },
+        {
+          "fraction": 0.020807,
+          "id": "Maharashtra:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400606": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400607": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.854839,
+          "id": "Maharashtra:25"
+        },
+        {
+          "fraction": 0.082633,
+          "id": "Maharashtra:24"
+        },
+        {
+          "fraction": 0.062528,
+          "id": "Maharashtra:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400608": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400610": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400612": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.975332,
+          "id": "Maharashtra:24"
+        },
+        {
+          "fraction": 0.024668,
+          "id": "Maharashtra:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400614": {
+      "ambiguous": true,
+      "coverage": 0.825362,
+      "matches": [
+        {
+          "fraction": 0.669904,
+          "id": "Maharashtra:25"
+        },
+        {
+          "fraction": 0.155458,
+          "id": "Maharashtra:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400615": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.922042,
+          "id": "Maharashtra:25"
+        },
+        {
+          "fraction": 0.052475,
+          "id": "Maharashtra:23"
+        },
+        {
+          "fraction": 0.025483,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400701": {
+      "ambiguous": true,
+      "coverage": 0.657344,
+      "matches": [
+        {
+          "fraction": 0.623417,
+          "id": "Maharashtra:25"
+        },
+        {
+          "fraction": 0.033927,
+          "id": "Maharashtra:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400702": {
+      "ambiguous": true,
+      "coverage": 0.572184,
+      "matches": [
+        {
+          "fraction": 0.572184,
+          "id": "Maharashtra:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400703": {
+      "ambiguous": true,
+      "coverage": 0.434263,
+      "matches": [
+        {
+          "fraction": 0.434263,
+          "id": "Maharashtra:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400704": {
+      "ambiguous": true,
+      "coverage": 0.357782,
+      "matches": [
+        {
+          "fraction": 0.357782,
+          "id": "Maharashtra:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400705": {
+      "ambiguous": true,
+      "coverage": 0.240783,
+      "matches": [
+        {
+          "fraction": 0.240783,
+          "id": "Maharashtra:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400706": {
+      "ambiguous": true,
+      "coverage": 0.182081,
+      "matches": [
+        {
+          "fraction": 0.182081,
+          "id": "Maharashtra:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400707": {
+      "ambiguous": true,
+      "coverage": 0.495128,
+      "matches": [
+        {
+          "fraction": 0.495128,
+          "id": "Maharashtra:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400708": {
+      "ambiguous": true,
+      "coverage": 0.798836,
+      "matches": [
+        {
+          "fraction": 0.430535,
+          "id": "Maharashtra:25"
+        },
+        {
+          "fraction": 0.368301,
+          "id": "Maharashtra:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400709": {
+      "ambiguous": true,
+      "coverage": 0.268781,
+      "matches": [
+        {
+          "fraction": 0.268781,
+          "id": "Maharashtra:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "400710": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.837947,
+          "id": "Maharashtra:25"
+        },
+        {
+          "fraction": 0.162053,
+          "id": "Maharashtra:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401101": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.855219,
+          "id": "Maharashtra:25"
+        },
+        {
+          "fraction": 0.142751,
+          "id": "Maharashtra:22"
+        },
+        {
+          "fraction": 0.002029,
+          "id": "Maharashtra:26"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "401102": {
+      "ambiguous": true,
+      "coverage": 0.911684,
+      "matches": [
+        {
+          "fraction": 0.911684,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401103": {
+      "ambiguous": true,
+      "coverage": 0.842272,
+      "matches": [
+        {
+          "fraction": 0.842272,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.76312,
+          "id": "Maharashtra:25"
+        },
+        {
+          "fraction": 0.23688,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401106": {
+      "ambiguous": true,
+      "coverage": 0.975427,
+      "matches": [
+        {
+          "fraction": 0.973386,
+          "id": "Maharashtra:25"
+        },
+        {
+          "fraction": 0.002041,
+          "id": "Maharashtra:26"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "401107": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.973441,
+          "id": "Maharashtra:25"
+        },
+        {
+          "fraction": 0.014758,
+          "id": "Maharashtra:26"
+        },
+        {
+          "fraction": 0.011802,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401201": {
+      "ambiguous": true,
+      "coverage": 0.865913,
+      "matches": [
+        {
+          "fraction": 0.865913,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401202": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401203": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401204": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.86458,
+          "id": "Maharashtra:23"
+        },
+        {
+          "fraction": 0.13542,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401206": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.824563,
+          "id": "Maharashtra:22"
+        },
+        {
+          "fraction": 0.175437,
+          "id": "Maharashtra:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401207": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401208": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.994351,
+          "id": "Maharashtra:22"
+        },
+        {
+          "fraction": 0.004909,
+          "id": "Maharashtra:25"
+        },
+        {
+          "fraction": 0.000741,
+          "id": "Maharashtra:23"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "401209": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401301": {
+      "ambiguous": false,
+      "coverage": 0.984684,
+      "matches": [
+        {
+          "fraction": 0.984684,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401302": {
+      "ambiguous": true,
+      "coverage": 0.806283,
+      "matches": [
+        {
+          "fraction": 0.806283,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984644,
+          "id": "Maharashtra:22"
+        },
+        {
+          "fraction": 0.015356,
+          "id": "Maharashtra:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401304": {
+      "ambiguous": true,
+      "coverage": 0.800663,
+      "matches": [
+        {
+          "fraction": 0.800663,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401305": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401401": {
+      "ambiguous": true,
+      "coverage": 0.776687,
+      "matches": [
+        {
+          "fraction": 0.776687,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401402": {
+      "ambiguous": true,
+      "coverage": 0.748067,
+      "matches": [
+        {
+          "fraction": 0.748067,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401403": {
+      "ambiguous": false,
+      "coverage": 0.999948,
+      "matches": [
+        {
+          "fraction": 0.999948,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401404": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401405": {
+      "ambiguous": true,
+      "coverage": 0.957904,
+      "matches": [
+        {
+          "fraction": 0.957904,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401501": {
+      "ambiguous": true,
+      "coverage": 0.906578,
+      "matches": [
+        {
+          "fraction": 0.906578,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401502": {
+      "ambiguous": true,
+      "coverage": 0.716707,
+      "matches": [
+        {
+          "fraction": 0.716707,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401503": {
+      "ambiguous": true,
+      "coverage": 0.958824,
+      "matches": [
+        {
+          "fraction": 0.958824,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401504": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401506": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401601": {
+      "ambiguous": true,
+      "coverage": 0.915057,
+      "matches": [
+        {
+          "fraction": 0.915057,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401602": {
+      "ambiguous": true,
+      "coverage": 0.954107,
+      "matches": [
+        {
+          "fraction": 0.954107,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401603": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99752,
+          "id": "Maharashtra:22"
+        },
+        {
+          "fraction": 0.001599,
+          "id": "Dadra and Nagar Haveli and Daman and Diu:2"
+        },
+        {
+          "fraction": 0.00047,
+          "id": "Gujarat:26"
+        },
+        {
+          "fraction": 0.000303,
+          "id": "Maharashtra:23"
+        },
+        {
+          "fraction": 0.000108,
+          "id": "Maharashtra:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "401604": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.997289,
+          "id": "Maharashtra:22"
+        },
+        {
+          "fraction": 0.001779,
+          "id": "Maharashtra:23"
+        },
+        {
+          "fraction": 0.000933,
+          "id": "Maharashtra:21"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "401605": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401606": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.99196,
+          "id": "Maharashtra:22"
+        },
+        {
+          "fraction": 0.004228,
+          "id": "Dadra and Nagar Haveli and Daman and Diu:2"
+        },
+        {
+          "fraction": 0.003811,
+          "id": "Gujarat:26"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "401607": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401608": {
+      "ambiguous": true,
+      "coverage": 0.089637,
+      "matches": [
+        {
+          "fraction": 0.089637,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401701": {
+      "ambiguous": true,
+      "coverage": 0.996808,
+      "matches": [
+        {
+          "fraction": 0.990908,
+          "id": "Maharashtra:22"
+        },
+        {
+          "fraction": 0.0059,
+          "id": "Gujarat:26"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401702": {
+      "ambiguous": false,
+      "coverage": 0.993938,
+      "matches": [
+        {
+          "fraction": 0.993938,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "401703": {
+      "ambiguous": false,
+      "coverage": 0.992367,
+      "matches": [
+        {
+          "fraction": 0.992367,
+          "id": "Maharashtra:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402105": {
+      "ambiguous": true,
+      "coverage": 0.932455,
+      "matches": [
+        {
+          "fraction": 0.932455,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402107": {
+      "ambiguous": true,
+      "coverage": 0.995467,
+      "matches": [
+        {
+          "fraction": 0.974758,
+          "id": "Maharashtra:32"
+        },
+        {
+          "fraction": 0.020709,
+          "id": "Maharashtra:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402108": {
+      "ambiguous": false,
+      "coverage": 0.994502,
+      "matches": [
+        {
+          "fraction": 0.994502,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402109": {
+      "ambiguous": true,
+      "coverage": 0.957305,
+      "matches": [
+        {
+          "fraction": 0.957305,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402110": {
+      "ambiguous": false,
+      "coverage": 0.992624,
+      "matches": [
+        {
+          "fraction": 0.992624,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402111": {
+      "ambiguous": true,
+      "coverage": 0.948245,
+      "matches": [
+        {
+          "fraction": 0.948245,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402112": {
+      "ambiguous": false,
+      "coverage": 0.99988,
+      "matches": [
+        {
+          "fraction": 0.99988,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402113": {
+      "ambiguous": true,
+      "coverage": 0.979784,
+      "matches": [
+        {
+          "fraction": 0.979784,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402115": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402116": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402117": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402120": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402125": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402126": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402201": {
+      "ambiguous": true,
+      "coverage": 0.576175,
+      "matches": [
+        {
+          "fraction": 0.576175,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402202": {
+      "ambiguous": true,
+      "coverage": 0.97458,
+      "matches": [
+        {
+          "fraction": 0.97458,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402203": {
+      "ambiguous": false,
+      "coverage": 0.992621,
+      "matches": [
+        {
+          "fraction": 0.992621,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402204": {
+      "ambiguous": true,
+      "coverage": 0.862646,
+      "matches": [
+        {
+          "fraction": 0.862646,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402207": {
+      "ambiguous": true,
+      "coverage": 0.932441,
+      "matches": [
+        {
+          "fraction": 0.932441,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402208": {
+      "ambiguous": true,
+      "coverage": 0.915763,
+      "matches": [
+        {
+          "fraction": 0.915763,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402209": {
+      "ambiguous": true,
+      "coverage": 0.910692,
+      "matches": [
+        {
+          "fraction": 0.910692,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.910969,
+          "id": "Maharashtra:32"
+        },
+        {
+          "fraction": 0.089031,
+          "id": "Maharashtra:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.944782,
+          "id": "Maharashtra:32"
+        },
+        {
+          "fraction": 0.032174,
+          "id": "Maharashtra:35"
+        },
+        {
+          "fraction": 0.023044,
+          "id": "Maharashtra:45"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402304": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.845935,
+          "id": "Maharashtra:32"
+        },
+        {
+          "fraction": 0.154065,
+          "id": "Maharashtra:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402306": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.954891,
+          "id": "Maharashtra:32"
+        },
+        {
+          "fraction": 0.045109,
+          "id": "Maharashtra:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402307": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402308": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991224,
+          "id": "Maharashtra:32"
+        },
+        {
+          "fraction": 0.008776,
+          "id": "Maharashtra:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402309": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402401": {
+      "ambiguous": true,
+      "coverage": 0.904633,
+      "matches": [
+        {
+          "fraction": 0.904633,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402402": {
+      "ambiguous": true,
+      "coverage": 0.60678,
+      "matches": [
+        {
+          "fraction": 0.60678,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402403": {
+      "ambiguous": true,
+      "coverage": 0.919589,
+      "matches": [
+        {
+          "fraction": 0.919589,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "402404": {
+      "ambiguous": false,
+      "coverage": 0.996099,
+      "matches": [
+        {
+          "fraction": 0.996099,
+          "id": "Maharashtra:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403001": {
+      "ambiguous": true,
+      "coverage": 0.482706,
+      "matches": [
+        {
+          "fraction": 0.482706,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403002": {
+      "ambiguous": true,
+      "coverage": 0.624064,
+      "matches": [
+        {
+          "fraction": 0.624064,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403004": {
+      "ambiguous": true,
+      "coverage": 0.305937,
+      "matches": [
+        {
+          "fraction": 0.305937,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403104": {
+      "ambiguous": true,
+      "coverage": 0.996464,
+      "matches": [
+        {
+          "fraction": 0.995859,
+          "id": "Goa:1"
+        },
+        {
+          "fraction": 0.000605,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "403105": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.953446,
+          "id": "Goa:1"
+        },
+        {
+          "fraction": 0.046554,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403108": {
+      "ambiguous": true,
+      "coverage": 0.805831,
+      "matches": [
+        {
+          "fraction": 0.805831,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403109": {
+      "ambiguous": true,
+      "coverage": 0.973298,
+      "matches": [
+        {
+          "fraction": 0.973298,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403110": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403114": {
+      "ambiguous": false,
+      "coverage": 0.994312,
+      "matches": [
+        {
+          "fraction": 0.994312,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.803749,
+          "id": "Goa:1"
+        },
+        {
+          "fraction": 0.196251,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403201": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403202": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403203": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403204": {
+      "ambiguous": true,
+      "coverage": 0.45825,
+      "matches": [
+        {
+          "fraction": 0.45825,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403206": {
+      "ambiguous": true,
+      "coverage": 0.472966,
+      "matches": [
+        {
+          "fraction": 0.472966,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.943022,
+          "id": "Goa:2"
+        },
+        {
+          "fraction": 0.056978,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403402": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403403": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403404": {
+      "ambiguous": true,
+      "coverage": 0.947152,
+      "matches": [
+        {
+          "fraction": 0.516331,
+          "id": "Goa:1"
+        },
+        {
+          "fraction": 0.430821,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403406": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.843748,
+          "id": "Goa:2"
+        },
+        {
+          "fraction": 0.151295,
+          "id": "Goa:1"
+        },
+        {
+          "fraction": 0.004957,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "403409": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403410": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996894,
+          "id": "Goa:2"
+        },
+        {
+          "fraction": 0.003106,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "403501": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403502": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403503": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997798,
+          "id": "Goa:1"
+        },
+        {
+          "fraction": 0.002202,
+          "id": "Maharashtra:46"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "403504": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99238,
+          "id": "Goa:1"
+        },
+        {
+          "fraction": 0.00762,
+          "id": "Maharashtra:46"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403505": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403506": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.990387,
+          "id": "Goa:1"
+        },
+        {
+          "fraction": 0.005973,
+          "id": "Karnataka:12"
+        },
+        {
+          "fraction": 0.002385,
+          "id": "Goa:2"
+        },
+        {
+          "fraction": 0.001256,
+          "id": "Maharashtra:46"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "403507": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403508": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403509": {
+      "ambiguous": true,
+      "coverage": 0.975227,
+      "matches": [
+        {
+          "fraction": 0.975227,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403510": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403511": {
+      "ambiguous": false,
+      "coverage": 0.994184,
+      "matches": [
+        {
+          "fraction": 0.994184,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403512": {
+      "ambiguous": true,
+      "coverage": 0.995404,
+      "matches": [
+        {
+          "fraction": 0.988847,
+          "id": "Goa:1"
+        },
+        {
+          "fraction": 0.006557,
+          "id": "Maharashtra:46"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403513": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403515": {
+      "ambiguous": true,
+      "coverage": 0.969988,
+      "matches": [
+        {
+          "fraction": 0.969988,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403516": {
+      "ambiguous": false,
+      "coverage": 0.986024,
+      "matches": [
+        {
+          "fraction": 0.986024,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403517": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403521": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403523": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403524": {
+      "ambiguous": true,
+      "coverage": 0.968672,
+      "matches": [
+        {
+          "fraction": 0.958232,
+          "id": "Goa:1"
+        },
+        {
+          "fraction": 0.01044,
+          "id": "Maharashtra:46"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403526": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403527": {
+      "ambiguous": false,
+      "coverage": 0.99439,
+      "matches": [
+        {
+          "fraction": 0.99439,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403529": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403530": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403601": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403602": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403701": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403702": {
+      "ambiguous": true,
+      "coverage": 0.994581,
+      "matches": [
+        {
+          "fraction": 0.9913,
+          "id": "Goa:2"
+        },
+        {
+          "fraction": 0.003281,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "403703": {
+      "ambiguous": false,
+      "coverage": 0.997283,
+      "matches": [
+        {
+          "fraction": 0.997283,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403704": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995795,
+          "id": "Goa:2"
+        },
+        {
+          "fraction": 0.004205,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "403705": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403706": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403707": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403708": {
+      "ambiguous": false,
+      "coverage": 0.998142,
+      "matches": [
+        {
+          "fraction": 0.998142,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403709": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403710": {
+      "ambiguous": true,
+      "coverage": 0.752132,
+      "matches": [
+        {
+          "fraction": 0.752132,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403711": {
+      "ambiguous": true,
+      "coverage": 0.344254,
+      "matches": [
+        {
+          "fraction": 0.344254,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403712": {
+      "ambiguous": false,
+      "coverage": 0.992628,
+      "matches": [
+        {
+          "fraction": 0.992628,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403713": {
+      "ambiguous": false,
+      "coverage": 0.988857,
+      "matches": [
+        {
+          "fraction": 0.988857,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403714": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403715": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403716": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403717": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403718": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403719": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403720": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403721": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403722": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403723": {
+      "ambiguous": false,
+      "coverage": 0.999982,
+      "matches": [
+        {
+          "fraction": 0.999982,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403724": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403725": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403726": {
+      "ambiguous": false,
+      "coverage": 0.994664,
+      "matches": [
+        {
+          "fraction": 0.994664,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403728": {
+      "ambiguous": true,
+      "coverage": 0.986289,
+      "matches": [
+        {
+          "fraction": 0.982319,
+          "id": "Goa:2"
+        },
+        {
+          "fraction": 0.00397,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "403729": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403731": {
+      "ambiguous": false,
+      "coverage": 0.999967,
+      "matches": [
+        {
+          "fraction": 0.999967,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403801": {
+      "ambiguous": true,
+      "coverage": 0.929097,
+      "matches": [
+        {
+          "fraction": 0.929097,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403802": {
+      "ambiguous": true,
+      "coverage": 0.359087,
+      "matches": [
+        {
+          "fraction": 0.359087,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403803": {
+      "ambiguous": true,
+      "coverage": 0.071372,
+      "matches": [
+        {
+          "fraction": 0.071372,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403804": {
+      "ambiguous": true,
+      "coverage": 0.955478,
+      "matches": [
+        {
+          "fraction": 0.955478,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "403806": {
+      "ambiguous": true,
+      "coverage": 0.804724,
+      "matches": [
+        {
+          "fraction": 0.804724,
+          "id": "Goa:2"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Dadra and Nagar Haveli and Daman and Diu:2": {
+      "boundary_id": "in-pc-2024-reference:Dadra and Nagar Haveli and Daman and Diu:2",
+      "name": "Dadra & Nagar Haveli",
+      "number": 2,
+      "state": "Dadra and Nagar Haveli and Daman and Diu"
+    },
+    "Goa:1": {
+      "boundary_id": "in-pc-2024-reference:Goa:1",
+      "name": "North Goa",
+      "number": 1,
+      "state": "Goa"
+    },
+    "Goa:2": {
+      "boundary_id": "in-pc-2024-reference:Goa:2",
+      "name": "South Goa",
+      "number": 2,
+      "state": "Goa"
+    },
+    "Gujarat:26": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:26",
+      "name": "Valsad",
+      "number": 26,
+      "state": "Gujarat"
+    },
+    "Karnataka:12": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:12",
+      "name": "Uttara Kannada",
+      "number": 12,
+      "state": "Karnataka"
+    },
+    "Maharashtra:21": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:21",
+      "name": "Nashik",
+      "number": 21,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:22": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:22",
+      "name": "Palghar",
+      "number": 22,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:23": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:23",
+      "name": "Bhiwandi",
+      "number": 23,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:24": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:24",
+      "name": "Kalyan",
+      "number": 24,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:25": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:25",
+      "name": "Thane",
+      "number": 25,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:26": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:26",
+      "name": "Mumbai North",
+      "number": 26,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:27": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:27",
+      "name": "Mumbai North-West",
+      "number": 27,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:28": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:28",
+      "name": "Mumbai North-East",
+      "number": 28,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:29": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:29",
+      "name": "Mumbai North-Central",
+      "number": 29,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:30": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:30",
+      "name": "Mumbai South -Central",
+      "number": 30,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:31": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:31",
+      "name": "Mumbai South",
+      "number": 31,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:32": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:32",
+      "name": "Raigad",
+      "number": 32,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:33": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:33",
+      "name": "Maval",
+      "number": 33,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:35": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:35",
+      "name": "Baramati",
+      "number": 35,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:45": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:45",
+      "name": "Satara",
+      "number": 45,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:46": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:46",
+      "name": "Ratnagiri -Sindhudurg",
+      "number": 46,
+      "state": "Maharashtra"
+    }
+  }
+}

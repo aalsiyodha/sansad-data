@@ -1,0 +1,4396 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "790001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "790002": {
+      "ambiguous": false,
+      "coverage": 0.996423,
+      "matches": [
+        {
+          "fraction": 0.996423,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "790003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "790101": {
+      "ambiguous": false,
+      "coverage": 0.997381,
+      "matches": [
+        {
+          "fraction": 0.997381,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "790102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "790103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99995,
+          "id": "Arunachal Pradesh:1"
+        },
+        {
+          "fraction": 5e-05,
+          "id": "Assam:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "790104": {
+      "ambiguous": true,
+      "coverage": 0.955465,
+      "matches": [
+        {
+          "fraction": 0.955465,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "790105": {
+      "ambiguous": false,
+      "coverage": 0.989543,
+      "matches": [
+        {
+          "fraction": 0.989543,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "790106": {
+      "ambiguous": false,
+      "coverage": 0.996233,
+      "matches": [
+        {
+          "fraction": 0.996233,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "790114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "790116": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.530773,
+          "id": "Arunachal Pradesh:1"
+        },
+        {
+          "fraction": 0.469227,
+          "id": "Arunachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.860672,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 0.139328,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791003": {
+      "ambiguous": true,
+      "coverage": 0.999801,
+      "matches": [
+        {
+          "fraction": 0.976712,
+          "id": "Arunachal Pradesh:1"
+        },
+        {
+          "fraction": 0.023089,
+          "id": "Arunachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.890758,
+          "id": "Arunachal Pradesh:1"
+        },
+        {
+          "fraction": 0.109242,
+          "id": "Arunachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999498,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 0.000502,
+          "id": "Assam:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "791103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791105": {
+      "ambiguous": true,
+      "coverage": 0.997234,
+      "matches": [
+        {
+          "fraction": 0.997191,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 4.3e-05,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "791109": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791110": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791113": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791118": {
+      "ambiguous": false,
+      "coverage": 0.994229,
+      "matches": [
+        {
+          "fraction": 0.994229,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791119": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791120": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999764,
+          "id": "Arunachal Pradesh:1"
+        },
+        {
+          "fraction": 0.000236,
+          "id": "Assam:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "791122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "791123": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997872,
+          "id": "Arunachal Pradesh:1"
+        },
+        {
+          "fraction": 0.002128,
+          "id": "Assam:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "791125": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.988574,
+          "id": "Arunachal Pradesh:1"
+        },
+        {
+          "fraction": 0.011232,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 0.000195,
+          "id": "Assam:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "792001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999985,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 1.5e-05,
+          "id": "Assam:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "792056": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999994,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 6e-06,
+          "id": "Assam:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "792101": {
+      "ambiguous": false,
+      "coverage": 0.984223,
+      "matches": [
+        {
+          "fraction": 0.984223,
+          "id": "Arunachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "792102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Arunachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "792103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996401,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 0.003599,
+          "id": "Assam:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "792104": {
+      "ambiguous": false,
+      "coverage": 0.991571,
+      "matches": [
+        {
+          "fraction": 0.991571,
+          "id": "Arunachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "792105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989416,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 0.009892,
+          "id": "Assam:13"
+        },
+        {
+          "fraction": 0.000692,
+          "id": "Assam:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "792110": {
+      "ambiguous": true,
+      "coverage": 0.999756,
+      "matches": [
+        {
+          "fraction": 0.999735,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 2.1e-05,
+          "id": "Assam:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "792111": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995088,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 0.004912,
+          "id": "Assam:12"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "792120": {
+      "ambiguous": true,
+      "coverage": 0.998044,
+      "matches": [
+        {
+          "fraction": 0.995703,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 0.002341,
+          "id": "Assam:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "792121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990577,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 0.009423,
+          "id": "Assam:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "792122": {
+      "ambiguous": false,
+      "coverage": 0.998523,
+      "matches": [
+        {
+          "fraction": 0.998523,
+          "id": "Arunachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "792123": {
+      "ambiguous": false,
+      "coverage": 0.993471,
+      "matches": [
+        {
+          "fraction": 0.993471,
+          "id": "Arunachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "792124": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994762,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 0.005238,
+          "id": "Assam:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "792129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996844,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 0.003156,
+          "id": "Assam:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "792130": {
+      "ambiguous": true,
+      "coverage": 0.997422,
+      "matches": [
+        {
+          "fraction": 0.996784,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 0.000443,
+          "id": "Assam:14"
+        },
+        {
+          "fraction": 0.000195,
+          "id": "Assam:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "792131": {
+      "ambiguous": true,
+      "coverage": 0.998112,
+      "matches": [
+        {
+          "fraction": 0.992994,
+          "id": "Arunachal Pradesh:2"
+        },
+        {
+          "fraction": 0.004694,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.000424,
+          "id": "Assam:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "793001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793014": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793015": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793016": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793017": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793018": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793019": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793022": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996349,
+          "id": "Meghalaya:1"
+        },
+        {
+          "fraction": 0.003651,
+          "id": "Assam:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "793102": {
+      "ambiguous": true,
+      "coverage": 1.00003,
+      "matches": [
+        {
+          "fraction": 0.996239,
+          "id": "Meghalaya:1"
+        },
+        {
+          "fraction": 0.002826,
+          "id": "Assam:5"
+        },
+        {
+          "fraction": 0.000797,
+          "id": "Assam:9"
+        },
+        {
+          "fraction": 0.000168,
+          "id": "Assam:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "793103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995279,
+          "id": "Meghalaya:1"
+        },
+        {
+          "fraction": 0.004721,
+          "id": "Assam:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "793106": {
+      "ambiguous": true,
+      "coverage": 0.980147,
+      "matches": [
+        {
+          "fraction": 0.968716,
+          "id": "Meghalaya:1"
+        },
+        {
+          "fraction": 0.011431,
+          "id": "Meghalaya:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793107": {
+      "ambiguous": true,
+      "coverage": 0.521273,
+      "matches": [
+        {
+          "fraction": 0.521273,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793109": {
+      "ambiguous": true,
+      "coverage": 0.97235,
+      "matches": [
+        {
+          "fraction": 0.97235,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793110": {
+      "ambiguous": false,
+      "coverage": 0.990186,
+      "matches": [
+        {
+          "fraction": 0.990186,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793112": {
+      "ambiguous": true,
+      "coverage": 0.959898,
+      "matches": [
+        {
+          "fraction": 0.959898,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793113": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793115": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793116": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99894,
+          "id": "Meghalaya:1"
+        },
+        {
+          "fraction": 0.00106,
+          "id": "Assam:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "793119": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998035,
+          "id": "Meghalaya:1"
+        },
+        {
+          "fraction": 0.001965,
+          "id": "Assam:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "793120": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793121": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793123": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993864,
+          "id": "Meghalaya:1"
+        },
+        {
+          "fraction": 0.006136,
+          "id": "Assam:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793126": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793150": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998748,
+          "id": "Meghalaya:1"
+        },
+        {
+          "fraction": 0.001252,
+          "id": "Assam:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "793151": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99777,
+          "id": "Meghalaya:1"
+        },
+        {
+          "fraction": 0.00223,
+          "id": "Assam:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "793160": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793161": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "793200": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999206,
+          "id": "Meghalaya:1"
+        },
+        {
+          "fraction": 0.000794,
+          "id": "Assam:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "793210": {
+      "ambiguous": true,
+      "coverage": 0.990326,
+      "matches": [
+        {
+          "fraction": 0.988948,
+          "id": "Meghalaya:1"
+        },
+        {
+          "fraction": 0.001092,
+          "id": "Assam:6"
+        },
+        {
+          "fraction": 0.000286,
+          "id": "Assam:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "794001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "794002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "794003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "794004": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999787,
+          "id": "Meghalaya:2"
+        },
+        {
+          "fraction": 0.000213,
+          "id": "Assam:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "794005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "794101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "794102": {
+      "ambiguous": true,
+      "coverage": 0.996997,
+      "matches": [
+        {
+          "fraction": 0.932318,
+          "id": "Meghalaya:2"
+        },
+        {
+          "fraction": 0.064679,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "794103": {
+      "ambiguous": false,
+      "coverage": 0.997337,
+      "matches": [
+        {
+          "fraction": 0.997337,
+          "id": "Meghalaya:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "794104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999108,
+          "id": "Meghalaya:2"
+        },
+        {
+          "fraction": 0.000892,
+          "id": "Assam:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "794105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994225,
+          "id": "Meghalaya:2"
+        },
+        {
+          "fraction": 0.005775,
+          "id": "Assam:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "794106": {
+      "ambiguous": false,
+      "coverage": 0.98527,
+      "matches": [
+        {
+          "fraction": 0.98527,
+          "id": "Meghalaya:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "794107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.765841,
+          "id": "Meghalaya:1"
+        },
+        {
+          "fraction": 0.234159,
+          "id": "Meghalaya:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "794108": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999721,
+          "id": "Meghalaya:2"
+        },
+        {
+          "fraction": 0.000279,
+          "id": "Assam:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "794109": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999725,
+          "id": "Meghalaya:2"
+        },
+        {
+          "fraction": 0.000275,
+          "id": "Assam:5"
+        },
+        {
+          "fraction": 0.0,
+          "id": "Assam:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "794110": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.693844,
+          "id": "Meghalaya:2"
+        },
+        {
+          "fraction": 0.302661,
+          "id": "Meghalaya:1"
+        },
+        {
+          "fraction": 0.003494,
+          "id": "Assam:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "794111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "794112": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997669,
+          "id": "Meghalaya:2"
+        },
+        {
+          "fraction": 0.002331,
+          "id": "Assam:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "794113": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Meghalaya:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "794114": {
+      "ambiguous": true,
+      "coverage": 0.987636,
+      "matches": [
+        {
+          "fraction": 0.915051,
+          "id": "Meghalaya:2"
+        },
+        {
+          "fraction": 0.072585,
+          "id": "Meghalaya:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "794115": {
+      "ambiguous": true,
+      "coverage": 0.99825,
+      "matches": [
+        {
+          "fraction": 0.998195,
+          "id": "Meghalaya:2"
+        },
+        {
+          "fraction": 5.5e-05,
+          "id": "Assam:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "795001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.511202,
+          "id": "Manipur:1"
+        },
+        {
+          "fraction": 0.488798,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795007": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995543,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.004457,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "795008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795009": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99916,
+          "id": "Manipur:1"
+        },
+        {
+          "fraction": 0.00084,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "795010": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.669044,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.330956,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795011": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.887645,
+          "id": "Manipur:1"
+        },
+        {
+          "fraction": 0.112355,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795015": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.970178,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.029822,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795102": {
+      "ambiguous": false,
+      "coverage": 0.987394,
+      "matches": [
+        {
+          "fraction": 0.987394,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999828,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.000172,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "795104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997931,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.002069,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "795106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97744,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.02256,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795113": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.812205,
+          "id": "Manipur:1"
+        },
+        {
+          "fraction": 0.187795,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795114": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.502377,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.497623,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998737,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.001263,
+          "id": "Assam:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "795116": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997646,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.002354,
+          "id": "Assam:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "795117": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985133,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.014867,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795121": {
+      "ambiguous": true,
+      "coverage": 0.999898,
+      "matches": [
+        {
+          "fraction": 0.98489,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.014927,
+          "id": "Mizoram:1"
+        },
+        {
+          "fraction": 8.1e-05,
+          "id": "Assam:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "795122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795124": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.680089,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.319911,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795125": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999108,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.000892,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "795126": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.881099,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.118901,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795127": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795128": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998305,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.001695,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "795129": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795130": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.948778,
+          "id": "Manipur:1"
+        },
+        {
+          "fraction": 0.051222,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795131": {
+      "ambiguous": false,
+      "coverage": 0.993876,
+      "matches": [
+        {
+          "fraction": 0.993876,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795132": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.548409,
+          "id": "Manipur:1"
+        },
+        {
+          "fraction": 0.451591,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795133": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.559145,
+          "id": "Manipur:1"
+        },
+        {
+          "fraction": 0.440855,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795134": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.741108,
+          "id": "Manipur:1"
+        },
+        {
+          "fraction": 0.258892,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795135": {
+      "ambiguous": false,
+      "coverage": 0.99254,
+      "matches": [
+        {
+          "fraction": 0.99254,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795136": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.524803,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.475197,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795138": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.75453,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.24547,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795139": {
+      "ambiguous": false,
+      "coverage": 0.996201,
+      "matches": [
+        {
+          "fraction": 0.996201,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795140": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795141": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996293,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.002054,
+          "id": "Assam:6"
+        },
+        {
+          "fraction": 0.000997,
+          "id": "Assam:8"
+        },
+        {
+          "fraction": 0.000656,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "795142": {
+      "ambiguous": true,
+      "coverage": 0.998917,
+      "matches": [
+        {
+          "fraction": 0.995715,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.003202,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "795144": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795145": {
+      "ambiguous": true,
+      "coverage": 0.990197,
+      "matches": [
+        {
+          "fraction": 0.982809,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.007388,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795146": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795147": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795148": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795149": {
+      "ambiguous": true,
+      "coverage": 0.992885,
+      "matches": [
+        {
+          "fraction": 0.876887,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.115998,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795150": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976333,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.023667,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "795159": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.927567,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.072433,
+          "id": "Manipur:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796014": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796015": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796017": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796070": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796081": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998145,
+          "id": "Mizoram:1"
+        },
+        {
+          "fraction": 0.001855,
+          "id": "Assam:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "796091": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.996812,
+          "id": "Mizoram:1"
+        },
+        {
+          "fraction": 0.001696,
+          "id": "Assam:8"
+        },
+        {
+          "fraction": 0.001491,
+          "id": "Assam:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "796101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993744,
+          "id": "Mizoram:1"
+        },
+        {
+          "fraction": 0.006252,
+          "id": "Assam:7"
+        },
+        {
+          "fraction": 4e-06,
+          "id": "Assam:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "796111": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.998074,
+          "id": "Mizoram:1"
+        },
+        {
+          "fraction": 0.001708,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.000217,
+          "id": "Assam:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "796161": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796181": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796184": {
+      "ambiguous": false,
+      "coverage": 0.998322,
+      "matches": [
+        {
+          "fraction": 0.998322,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796186": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796190": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796261": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999421,
+          "id": "Mizoram:1"
+        },
+        {
+          "fraction": 0.000579,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "796290": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997672,
+          "id": "Mizoram:1"
+        },
+        {
+          "fraction": 0.002328,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "796291": {
+      "ambiguous": true,
+      "coverage": 0.99276,
+      "matches": [
+        {
+          "fraction": 0.99147,
+          "id": "Mizoram:1"
+        },
+        {
+          "fraction": 0.00129,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "796310": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796320": {
+      "ambiguous": false,
+      "coverage": 0.992147,
+      "matches": [
+        {
+          "fraction": 0.992147,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796321": {
+      "ambiguous": false,
+      "coverage": 0.995386,
+      "matches": [
+        {
+          "fraction": 0.995386,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796370": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796410": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796421": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796431": {
+      "ambiguous": true,
+      "coverage": 0.996731,
+      "matches": [
+        {
+          "fraction": 0.996684,
+          "id": "Mizoram:1"
+        },
+        {
+          "fraction": 4.7e-05,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "796441": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982851,
+          "id": "Mizoram:1"
+        },
+        {
+          "fraction": 0.017149,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796470": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980331,
+          "id": "Mizoram:1"
+        },
+        {
+          "fraction": 0.017918,
+          "id": "Tripura:2"
+        },
+        {
+          "fraction": 0.001751,
+          "id": "Assam:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "796501": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796571": {
+      "ambiguous": false,
+      "coverage": 0.997812,
+      "matches": [
+        {
+          "fraction": 0.997812,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796691": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796701": {
+      "ambiguous": false,
+      "coverage": 0.999788,
+      "matches": [
+        {
+          "fraction": 0.999788,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796751": {
+      "ambiguous": false,
+      "coverage": 0.992813,
+      "matches": [
+        {
+          "fraction": 0.992813,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796770": {
+      "ambiguous": false,
+      "coverage": 0.995452,
+      "matches": [
+        {
+          "fraction": 0.995452,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796891": {
+      "ambiguous": false,
+      "coverage": 0.996849,
+      "matches": [
+        {
+          "fraction": 0.996849,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "796901": {
+      "ambiguous": false,
+      "coverage": 0.995488,
+      "matches": [
+        {
+          "fraction": 0.995488,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999929,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 7.1e-05,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "797003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797006": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989675,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.010325,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797099": {
+      "ambiguous": true,
+      "coverage": 1.000107,
+      "matches": [
+        {
+          "fraction": 0.993034,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.006164,
+          "id": "Assam:10"
+        },
+        {
+          "fraction": 0.000909,
+          "id": "Assam:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "797101": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.982041,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.017403,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.000555,
+          "id": "Assam:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "797103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99858,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.00142,
+          "id": "Assam:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "797104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797105": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980555,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.019445,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797108": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998811,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.001189,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "797109": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996447,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.001826,
+          "id": "Manipur:2"
+        },
+        {
+          "fraction": 0.001727,
+          "id": "Assam:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "797111": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999867,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.000133,
+          "id": "Assam:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "797112": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.783382,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.212756,
+          "id": "Assam:10"
+        },
+        {
+          "fraction": 0.003862,
+          "id": "Assam:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "797113": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981429,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.018571,
+          "id": "Assam:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797114": {
+      "ambiguous": true,
+      "coverage": 0.998584,
+      "matches": [
+        {
+          "fraction": 0.993092,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.005492,
+          "id": "Manipur:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797115": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797116": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797117": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.954431,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.045569,
+          "id": "Assam:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992901,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.007099,
+          "id": "Assam:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797119": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "797120": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798601": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798602": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981276,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.013194,
+          "id": "Assam:14"
+        },
+        {
+          "fraction": 0.00553,
+          "id": "Arunachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798603": {
+      "ambiguous": false,
+      "coverage": 0.997012,
+      "matches": [
+        {
+          "fraction": 0.997012,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798604": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.88789,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.112049,
+          "id": "Assam:14"
+        },
+        {
+          "fraction": 6.1e-05,
+          "id": "Assam:10"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "798607": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798611": {
+      "ambiguous": false,
+      "coverage": 0.998157,
+      "matches": [
+        {
+          "fraction": 0.998157,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798612": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798613": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798614": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798615": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798616": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798618": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798620": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798621": {
+      "ambiguous": true,
+      "coverage": 0.999071,
+      "matches": [
+        {
+          "fraction": 0.998194,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.000877,
+          "id": "Arunachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "798622": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996075,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.003925,
+          "id": "Assam:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "798623": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.806307,
+          "id": "Nagaland:1"
+        },
+        {
+          "fraction": 0.193693,
+          "id": "Assam:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798625": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798626": {
+      "ambiguous": false,
+      "coverage": 0.998482,
+      "matches": [
+        {
+          "fraction": 0.998482,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798627": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "798628": {
+      "ambiguous": false,
+      "coverage": 0.997369,
+      "matches": [
+        {
+          "fraction": 0.997369,
+          "id": "Nagaland:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799002": {
+      "ambiguous": false,
+      "coverage": 0.985333,
+      "matches": [
+        {
+          "fraction": 0.985333,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799003": {
+      "ambiguous": false,
+      "coverage": 0.988768,
+      "matches": [
+        {
+          "fraction": 0.988768,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799009": {
+      "ambiguous": false,
+      "coverage": 0.995178,
+      "matches": [
+        {
+          "fraction": 0.995178,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799011": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.917569,
+          "id": "Tripura:1"
+        },
+        {
+          "fraction": 0.082431,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799013": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.94645,
+          "id": "Tripura:1"
+        },
+        {
+          "fraction": 0.05355,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799014": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799015": {
+      "ambiguous": false,
+      "coverage": 0.993173,
+      "matches": [
+        {
+          "fraction": 0.993173,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799022": {
+      "ambiguous": false,
+      "coverage": 0.99569,
+      "matches": [
+        {
+          "fraction": 0.99569,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799035": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799045": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998771,
+          "id": "Tripura:1"
+        },
+        {
+          "fraction": 0.001229,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "799046": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.895245,
+          "id": "Tripura:2"
+        },
+        {
+          "fraction": 0.104755,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799102": {
+      "ambiguous": false,
+      "coverage": 0.991111,
+      "matches": [
+        {
+          "fraction": 0.991111,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799104": {
+      "ambiguous": true,
+      "coverage": 0.98854,
+      "matches": [
+        {
+          "fraction": 0.917347,
+          "id": "Tripura:2"
+        },
+        {
+          "fraction": 0.071193,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799105": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799113": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799114": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996416,
+          "id": "Tripura:1"
+        },
+        {
+          "fraction": 0.003584,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "799115": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799120": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799125": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799130": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799131": {
+      "ambiguous": true,
+      "coverage": 0.975869,
+      "matches": [
+        {
+          "fraction": 0.975869,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799132": {
+      "ambiguous": true,
+      "coverage": 0.956311,
+      "matches": [
+        {
+          "fraction": 0.956311,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799141": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.909072,
+          "id": "Tripura:2"
+        },
+        {
+          "fraction": 0.090928,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799142": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799143": {
+      "ambiguous": false,
+      "coverage": 0.995863,
+      "matches": [
+        {
+          "fraction": 0.995863,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799144": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.790517,
+          "id": "Tripura:1"
+        },
+        {
+          "fraction": 0.209483,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799145": {
+      "ambiguous": true,
+      "coverage": 0.940538,
+      "matches": [
+        {
+          "fraction": 0.940538,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799150": {
+      "ambiguous": false,
+      "coverage": 0.98851,
+      "matches": [
+        {
+          "fraction": 0.98851,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799153": {
+      "ambiguous": true,
+      "coverage": 0.969365,
+      "matches": [
+        {
+          "fraction": 0.969365,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799155": {
+      "ambiguous": true,
+      "coverage": 0.980316,
+      "matches": [
+        {
+          "fraction": 0.522088,
+          "id": "Tripura:2"
+        },
+        {
+          "fraction": 0.458228,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799156": {
+      "ambiguous": true,
+      "coverage": 0.973375,
+      "matches": [
+        {
+          "fraction": 0.973375,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799157": {
+      "ambiguous": true,
+      "coverage": 0.937224,
+      "matches": [
+        {
+          "fraction": 0.937224,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799201": {
+      "ambiguous": true,
+      "coverage": 0.984093,
+      "matches": [
+        {
+          "fraction": 0.975791,
+          "id": "Tripura:2"
+        },
+        {
+          "fraction": 0.008302,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799202": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799203": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.882493,
+          "id": "Tripura:2"
+        },
+        {
+          "fraction": 0.117507,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799204": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999817,
+          "id": "Tripura:2"
+        },
+        {
+          "fraction": 0.000183,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "799207": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.770303,
+          "id": "Tripura:2"
+        },
+        {
+          "fraction": 0.229697,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799210": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799211": {
+      "ambiguous": true,
+      "coverage": 0.992082,
+      "matches": [
+        {
+          "fraction": 0.974664,
+          "id": "Tripura:1"
+        },
+        {
+          "fraction": 0.017418,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799212": {
+      "ambiguous": true,
+      "coverage": 0.997882,
+      "matches": [
+        {
+          "fraction": 0.938054,
+          "id": "Tripura:1"
+        },
+        {
+          "fraction": 0.059828,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799250": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799251": {
+      "ambiguous": false,
+      "coverage": 0.992146,
+      "matches": [
+        {
+          "fraction": 0.992146,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799253": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799254": {
+      "ambiguous": false,
+      "coverage": 0.999467,
+      "matches": [
+        {
+          "fraction": 0.999467,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799256": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.995573,
+          "id": "Tripura:2"
+        },
+        {
+          "fraction": 0.004058,
+          "id": "Mizoram:1"
+        },
+        {
+          "fraction": 0.00037,
+          "id": "Assam:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "799260": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991295,
+          "id": "Tripura:2"
+        },
+        {
+          "fraction": 0.008705,
+          "id": "Assam:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799261": {
+      "ambiguous": true,
+      "coverage": 0.970096,
+      "matches": [
+        {
+          "fraction": 0.941688,
+          "id": "Tripura:2"
+        },
+        {
+          "fraction": 0.028408,
+          "id": "Assam:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799262": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.9876,
+          "id": "Tripura:2"
+        },
+        {
+          "fraction": 0.0124,
+          "id": "Assam:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799263": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799264": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799266": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799269": {
+      "ambiguous": true,
+      "coverage": 0.994104,
+      "matches": [
+        {
+          "fraction": 0.987871,
+          "id": "Tripura:2"
+        },
+        {
+          "fraction": 0.006233,
+          "id": "Mizoram:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799270": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799271": {
+      "ambiguous": false,
+      "coverage": 0.994854,
+      "matches": [
+        {
+          "fraction": 0.994854,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799273": {
+      "ambiguous": false,
+      "coverage": 0.99537,
+      "matches": [
+        {
+          "fraction": 0.99537,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799275": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799277": {
+      "ambiguous": true,
+      "coverage": 0.969339,
+      "matches": [
+        {
+          "fraction": 0.969339,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799278": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799279": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799280": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799281": {
+      "ambiguous": true,
+      "coverage": 0.935308,
+      "matches": [
+        {
+          "fraction": 0.935308,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799282": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799284": {
+      "ambiguous": false,
+      "coverage": 0.997002,
+      "matches": [
+        {
+          "fraction": 0.997002,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799285": {
+      "ambiguous": true,
+      "coverage": 0.960171,
+      "matches": [
+        {
+          "fraction": 0.960171,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799286": {
+      "ambiguous": false,
+      "coverage": 0.996434,
+      "matches": [
+        {
+          "fraction": 0.996434,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799287": {
+      "ambiguous": false,
+      "coverage": 0.982473,
+      "matches": [
+        {
+          "fraction": 0.982473,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799288": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799289": {
+      "ambiguous": false,
+      "coverage": 0.999153,
+      "matches": [
+        {
+          "fraction": 0.999153,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "799290": {
+      "ambiguous": false,
+      "coverage": 0.98472,
+      "matches": [
+        {
+          "fraction": 0.98472,
+          "id": "Tripura:2"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Arunachal Pradesh:1": {
+      "boundary_id": "in-pc-2024-reference:Arunachal Pradesh:1",
+      "name": "Arunachal West",
+      "number": 1,
+      "state": "Arunachal Pradesh"
+    },
+    "Arunachal Pradesh:2": {
+      "boundary_id": "in-pc-2024-reference:Arunachal Pradesh:2",
+      "name": "Arunachal East",
+      "number": 2,
+      "state": "Arunachal Pradesh"
+    },
+    "Assam:10": {
+      "boundary_id": "in-pc-2024-reference:Assam:10",
+      "name": "Kaziranga (ex Kaliabor)",
+      "number": 10,
+      "state": "Assam"
+    },
+    "Assam:11": {
+      "boundary_id": "in-pc-2024-reference:Assam:11",
+      "name": "Sonitpur (ex Tezpur)",
+      "number": 11,
+      "state": "Assam"
+    },
+    "Assam:12": {
+      "boundary_id": "in-pc-2024-reference:Assam:12",
+      "name": "Lakhimpur",
+      "number": 12,
+      "state": "Assam"
+    },
+    "Assam:13": {
+      "boundary_id": "in-pc-2024-reference:Assam:13",
+      "name": "Dibrugarh",
+      "number": 13,
+      "state": "Assam"
+    },
+    "Assam:14": {
+      "boundary_id": "in-pc-2024-reference:Assam:14",
+      "name": "Jorhat",
+      "number": 14,
+      "state": "Assam"
+    },
+    "Assam:2": {
+      "boundary_id": "in-pc-2024-reference:Assam:2",
+      "name": "Dhubri",
+      "number": 2,
+      "state": "Assam"
+    },
+    "Assam:5": {
+      "boundary_id": "in-pc-2024-reference:Assam:5",
+      "name": "Gauhati",
+      "number": 5,
+      "state": "Assam"
+    },
+    "Assam:6": {
+      "boundary_id": "in-pc-2024-reference:Assam:6",
+      "name": "Diphu (ex Autonomous District)",
+      "number": 6,
+      "state": "Assam"
+    },
+    "Assam:7": {
+      "boundary_id": "in-pc-2024-reference:Assam:7",
+      "name": "Karimganj",
+      "number": 7,
+      "state": "Assam"
+    },
+    "Assam:8": {
+      "boundary_id": "in-pc-2024-reference:Assam:8",
+      "name": "Silchar",
+      "number": 8,
+      "state": "Assam"
+    },
+    "Assam:9": {
+      "boundary_id": "in-pc-2024-reference:Assam:9",
+      "name": "Nagaon",
+      "number": 9,
+      "state": "Assam"
+    },
+    "Manipur:1": {
+      "boundary_id": "in-pc-2024-reference:Manipur:1",
+      "name": "Inner Manipur",
+      "number": 1,
+      "state": "Manipur"
+    },
+    "Manipur:2": {
+      "boundary_id": "in-pc-2024-reference:Manipur:2",
+      "name": "Outer Manipur",
+      "number": 2,
+      "state": "Manipur"
+    },
+    "Meghalaya:1": {
+      "boundary_id": "in-pc-2024-reference:Meghalaya:1",
+      "name": "Shillong",
+      "number": 1,
+      "state": "Meghalaya"
+    },
+    "Meghalaya:2": {
+      "boundary_id": "in-pc-2024-reference:Meghalaya:2",
+      "name": "Tura",
+      "number": 2,
+      "state": "Meghalaya"
+    },
+    "Mizoram:1": {
+      "boundary_id": "in-pc-2024-reference:Mizoram:1",
+      "name": "Mizoram",
+      "number": 1,
+      "state": "Mizoram"
+    },
+    "Nagaland:1": {
+      "boundary_id": "in-pc-2024-reference:Nagaland:1",
+      "name": "Nagaland",
+      "number": 1,
+      "state": "Nagaland"
+    },
+    "Tripura:1": {
+      "boundary_id": "in-pc-2024-reference:Tripura:1",
+      "name": "Tripura West",
+      "number": 1,
+      "state": "Tripura"
+    },
+    "Tripura:2": {
+      "boundary_id": "in-pc-2024-reference:Tripura:2",
+      "name": "Tripura East",
+      "number": 2,
+      "state": "Tripura"
+    }
+  }
+}

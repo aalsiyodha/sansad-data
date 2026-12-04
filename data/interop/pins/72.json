@@ -1,0 +1,3356 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "721101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.940087,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.059913,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.881526,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.118474,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721122": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.958001,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.041999,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721124": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721125": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.990333,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.00615,
+          "id": "Odisha:5"
+        },
+        {
+          "fraction": 0.003516,
+          "id": "Odisha:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721126": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721127": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.93724,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.032985,
+          "id": "West Bengal:29"
+        },
+        {
+          "fraction": 0.029775,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721128": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997152,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.002848,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721130": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.659965,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.240207,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.099828,
+          "id": "West Bengal:26"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721131": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.958054,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.041946,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721132": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721133": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999962,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 3.8e-05,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721134": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992787,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.007213,
+          "id": "West Bengal:26"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721135": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.549234,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.450766,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721136": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721137": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.993573,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.006292,
+          "id": "West Bengal:26"
+        },
+        {
+          "fraction": 0.000134,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721139": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.896961,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.103039,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721140": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721143": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721144": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.838421,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.155047,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.006532,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721145": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721146": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721147": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.61218,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.195369,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.192451,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721148": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988708,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.011292,
+          "id": "West Bengal:26"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721149": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.785512,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.214488,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721150": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.728378,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.260083,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.011539,
+          "id": "West Bengal:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721151": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.82592,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.17408,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721152": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.920832,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.079168,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721153": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967411,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.027527,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.005062,
+          "id": "West Bengal:26"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721154": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.828621,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.171379,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721155": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984725,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.015275,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721156": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993378,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.006622,
+          "id": "West Bengal:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721157": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.968243,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.031757,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721158": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.979959,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.020041,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721159": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993381,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.006619,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721160": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721161": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987612,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.012388,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721166": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.82245,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.17755,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721171": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721172": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.591732,
+          "id": "West Bengal:29"
+        },
+        {
+          "fraction": 0.329242,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.079026,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721211": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.856866,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.143134,
+          "id": "West Bengal:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721212": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.805674,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.191037,
+          "id": "West Bengal:29"
+        },
+        {
+          "fraction": 0.003289,
+          "id": "West Bengal:26"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721222": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.575411,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.424589,
+          "id": "West Bengal:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721232": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999447,
+          "id": "West Bengal:29"
+        },
+        {
+          "fraction": 0.000553,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721242": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721253": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721260": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.77749,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.141734,
+          "id": "West Bengal:29"
+        },
+        {
+          "fraction": 0.080776,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.499153,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.497487,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.00336,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721303": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721304": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.975746,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.024254,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.815671,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.184329,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721306": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721401": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721402": {
+      "ambiguous": false,
+      "coverage": 0.996197,
+      "matches": [
+        {
+          "fraction": 0.996197,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721403": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721404": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721405": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721406": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721420": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721422": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.553079,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.446921,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721423": {
+      "ambiguous": false,
+      "coverage": 0.991151,
+      "matches": [
+        {
+          "fraction": 0.991151,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721424": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.999999,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.0,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.0,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721425": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721426": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.940799,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.054914,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.004287,
+          "id": "Odisha:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721427": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721428": {
+      "ambiguous": true,
+      "coverage": 0.982986,
+      "matches": [
+        {
+          "fraction": 0.979799,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.003187,
+          "id": "Odisha:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721429": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.902476,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.097524,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721430": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.895783,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.104217,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721431": {
+      "ambiguous": true,
+      "coverage": 0.994015,
+      "matches": [
+        {
+          "fraction": 0.957499,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.036516,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721432": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.796452,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.203548,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721433": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721434": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.78012,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.21988,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721435": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721436": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995139,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.004861,
+          "id": "Odisha:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721437": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.961323,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.038677,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721438": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999993,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 7e-06,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721439": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.916089,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.076137,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.007774,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721440": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999784,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.000216,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721441": {
+      "ambiguous": false,
+      "coverage": 0.999092,
+      "matches": [
+        {
+          "fraction": 0.999092,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721442": {
+      "ambiguous": false,
+      "coverage": 0.992626,
+      "matches": [
+        {
+          "fraction": 0.992626,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721443": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.799156,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.200844,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721444": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721445": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980518,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.019482,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721446": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.870055,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.117596,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.012348,
+          "id": "Odisha:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721447": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999661,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.000339,
+          "id": "Odisha:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721448": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996052,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.00394,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 8e-06,
+          "id": "Odisha:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721449": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721450": {
+      "ambiguous": true,
+      "coverage": 0.932146,
+      "matches": [
+        {
+          "fraction": 0.932146,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721451": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99852,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.00148,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721452": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.589931,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.410069,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721453": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.658787,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.341213,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721454": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980146,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.019854,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721455": {
+      "ambiguous": true,
+      "coverage": 0.93811,
+      "matches": [
+        {
+          "fraction": 0.93811,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721456": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984781,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.015219,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721457": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990544,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.009456,
+          "id": "Odisha:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721458": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.936373,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.063627,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721463": {
+      "ambiguous": false,
+      "coverage": 0.997126,
+      "matches": [
+        {
+          "fraction": 0.997126,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721467": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.841237,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.155606,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.003157,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994736,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.002745,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.002519,
+          "id": "Jharkhand:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721503": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994453,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.005547,
+          "id": "Jharkhand:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721504": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.741373,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.258627,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721505": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999169,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.000831,
+          "id": "Jharkhand:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721506": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.996041,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.003471,
+          "id": "Jharkhand:9"
+        },
+        {
+          "fraction": 0.000487,
+          "id": "Odisha:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721507": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721513": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.905554,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.094295,
+          "id": "West Bengal:34"
+        },
+        {
+          "fraction": 0.000152,
+          "id": "Jharkhand:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721514": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.938191,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.061809,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721515": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721516": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.710283,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.289717,
+          "id": "West Bengal:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721517": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721601": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721602": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721603": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721604": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721606": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721607": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721624": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.866034,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.133966,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721625": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.814561,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.185439,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721626": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721627": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721628": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721629": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721631": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721632": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.952931,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.047069,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721633": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.9399,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.0601,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721634": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998508,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.001492,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721635": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721636": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721637": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721641": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.824073,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.175927,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721642": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.915836,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.07325,
+          "id": "West Bengal:32"
+        },
+        {
+          "fraction": 0.010914,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721643": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721644": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99997,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 3e-05,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "721645": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721646": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.942838,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.057162,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721647": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.771476,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.228524,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721648": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.925403,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.074597,
+          "id": "West Bengal:26"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721649": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721650": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.957687,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.042313,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721651": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721652": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99151,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.00849,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721653": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.845871,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.154129,
+          "id": "West Bengal:32"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721654": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721655": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986733,
+          "id": "West Bengal:31"
+        },
+        {
+          "fraction": 0.013267,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721656": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.694163,
+          "id": "West Bengal:30"
+        },
+        {
+          "fraction": 0.305837,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721657": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721658": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "721659": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.756618,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.243382,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.9768,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.0232,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722132": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722133": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.69847,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.30153,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722134": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722135": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.914542,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.082753,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.002706,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "722136": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.923157,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.067112,
+          "id": "West Bengal:37"
+        },
+        {
+          "fraction": 0.009731,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722137": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.930386,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.069614,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722138": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980232,
+          "id": "West Bengal:37"
+        },
+        {
+          "fraction": 0.017972,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.001796,
+          "id": "West Bengal:29"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "722139": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722140": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997414,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.002586,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "722141": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.885199,
+          "id": "West Bengal:37"
+        },
+        {
+          "fraction": 0.114054,
+          "id": "West Bengal:29"
+        },
+        {
+          "fraction": 0.000747,
+          "id": "West Bengal:38"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "722142": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.58769,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.41231,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722143": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999188,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.000812,
+          "id": "West Bengal:40"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "722144": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997055,
+          "id": "West Bengal:37"
+        },
+        {
+          "fraction": 0.002945,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "722146": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.927843,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.072157,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722147": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722148": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997616,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.002384,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "722149": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.694201,
+          "id": "West Bengal:37"
+        },
+        {
+          "fraction": 0.290818,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.014981,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722150": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.941289,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.058711,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722151": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.943277,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.056723,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722152": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.592401,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.407599,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722153": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722154": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722155": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.54302,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.45698,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722156": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.770463,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.229537,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722157": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722158": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998598,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.001402,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "722160": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722161": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.754367,
+          "id": "West Bengal:37"
+        },
+        {
+          "fraction": 0.245633,
+          "id": "West Bengal:29"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722162": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993538,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.006462,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722164": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.954961,
+          "id": "West Bengal:37"
+        },
+        {
+          "fraction": 0.045039,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722173": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.973101,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.026899,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722176": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.88992,
+          "id": "West Bengal:37"
+        },
+        {
+          "fraction": 0.11008,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722183": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722201": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996682,
+          "id": "West Bengal:37"
+        },
+        {
+          "fraction": 0.003318,
+          "id": "West Bengal:39"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "722203": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722204": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722205": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722206": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722207": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "722208": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99964,
+          "id": "West Bengal:37"
+        },
+        {
+          "fraction": 0.00036,
+          "id": "West Bengal:39"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "723101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.973059,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.026941,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993458,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.006542,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.522789,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.476864,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.000347,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "723126": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967154,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.032339,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.000507,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "723127": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984039,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.010663,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.005298,
+          "id": "Jharkhand:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723128": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.852402,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.147598,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.978894,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.014303,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.006803,
+          "id": "Jharkhand:9"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723130": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998214,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.001786,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "723131": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.501716,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.481982,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.016279,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 2.3e-05,
+          "id": "Jharkhand:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "723132": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723133": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.855306,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.144341,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.000353,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "723134": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.517707,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.482293,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723142": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723143": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.875403,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.118434,
+          "id": "West Bengal:33"
+        },
+        {
+          "fraction": 0.006104,
+          "id": "Jharkhand:8"
+        },
+        {
+          "fraction": 5.9e-05,
+          "id": "Jharkhand:9"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "723145": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.863635,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.129958,
+          "id": "West Bengal:36"
+        },
+        {
+          "fraction": 0.006407,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723146": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989901,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.010099,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723147": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999285,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.000715,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "723148": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723149": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994647,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.005353,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723151": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.969641,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.030359,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723152": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998798,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.001202,
+          "id": "Jharkhand:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "723153": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.840395,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.159605,
+          "id": "West Bengal:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723154": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723155": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723156": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998957,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.001043,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "723202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999429,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.000321,
+          "id": "Jharkhand:14"
+        },
+        {
+          "fraction": 0.000173,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 7.7e-05,
+          "id": "Jharkhand:8"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "723212": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994202,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.005798,
+          "id": "Jharkhand:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "723213": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.988008,
+          "id": "West Bengal:35"
+        },
+        {
+          "fraction": 0.007236,
+          "id": "Jharkhand:6"
+        },
+        {
+          "fraction": 0.004757,
+          "id": "Jharkhand:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "723215": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "West Bengal:35"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Jharkhand:14": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:14",
+      "name": "Hazaribagh",
+      "number": 14,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:6": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:6",
+      "name": "Giridih",
+      "number": 6,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:7": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:7",
+      "name": "Dhanbad",
+      "number": 7,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:8": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:8",
+      "name": "Ranchi",
+      "number": 8,
+      "state": "Jharkhand"
+    },
+    "Jharkhand:9": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:9",
+      "name": "Jamshedpur",
+      "number": 9,
+      "state": "Jharkhand"
+    },
+    "Odisha:5": {
+      "boundary_id": "in-pc-2024-reference:Odisha:5",
+      "name": "Mayurbhanj",
+      "number": 5,
+      "state": "Odisha"
+    },
+    "Odisha:6": {
+      "boundary_id": "in-pc-2024-reference:Odisha:6",
+      "name": "Balasore",
+      "number": 6,
+      "state": "Odisha"
+    },
+    "West Bengal:26": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:26",
+      "name": "Uluberia",
+      "number": 26,
+      "state": "West Bengal"
+    },
+    "West Bengal:29": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:29",
+      "name": "Arambag",
+      "number": 29,
+      "state": "West Bengal"
+    },
+    "West Bengal:30": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:30",
+      "name": "Tamluk",
+      "number": 30,
+      "state": "West Bengal"
+    },
+    "West Bengal:31": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:31",
+      "name": "Kanthi",
+      "number": 31,
+      "state": "West Bengal"
+    },
+    "West Bengal:32": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:32",
+      "name": "Ghatal",
+      "number": 32,
+      "state": "West Bengal"
+    },
+    "West Bengal:33": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:33",
+      "name": "Jhargram",
+      "number": 33,
+      "state": "West Bengal"
+    },
+    "West Bengal:34": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:34",
+      "name": "Medinipur",
+      "number": 34,
+      "state": "West Bengal"
+    },
+    "West Bengal:35": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:35",
+      "name": "Purulia",
+      "number": 35,
+      "state": "West Bengal"
+    },
+    "West Bengal:36": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:36",
+      "name": "Bankura",
+      "number": 36,
+      "state": "West Bengal"
+    },
+    "West Bengal:37": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:37",
+      "name": "Bishnupur",
+      "number": 37,
+      "state": "West Bengal"
+    },
+    "West Bengal:38": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:38",
+      "name": "Bardhaman Purba",
+      "number": 38,
+      "state": "West Bengal"
+    },
+    "West Bengal:39": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:39",
+      "name": "Bardhaman-Durgapur",
+      "number": 39,
+      "state": "West Bengal"
+    },
+    "West Bengal:40": {
+      "boundary_id": "in-pc-2024-reference:West Bengal:40",
+      "name": "Asansol",
+      "number": 40,
+      "state": "West Bengal"
+    }
+  }
+}

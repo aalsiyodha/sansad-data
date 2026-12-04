@@ -1,0 +1,3809 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "690101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.973491,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.026509,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.71283,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.28717,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992349,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.007651,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991477,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.008523,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690106": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998777,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.001223,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "690107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.921951,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.078049,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690110": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690112": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.921547,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.078453,
+          "id": "Kerala:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.963642,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.036358,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690502": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690503": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.833791,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.166209,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690504": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.616806,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.383194,
+          "id": "Kerala:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690505": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995325,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.004675,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "690506": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690507": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690508": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690509": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690510": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.663854,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.336146,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690511": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690512": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.918185,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.081815,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690513": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690514": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.675871,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.324129,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690515": {
+      "ambiguous": true,
+      "coverage": 0.909774,
+      "matches": [
+        {
+          "fraction": 0.909774,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690516": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690517": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984192,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.015808,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690518": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996796,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.003204,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "690519": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.72448,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.268893,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.006627,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690520": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998919,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.001081,
+          "id": "Kerala:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "690521": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984283,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.015717,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690522": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.773266,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.215554,
+          "id": "Kerala:17"
+        },
+        {
+          "fraction": 0.011179,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690523": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990235,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.009765,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690524": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.830849,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.169151,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690525": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690526": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988048,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.011952,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690527": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690528": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690529": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.951833,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.048167,
+          "id": "Kerala:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690530": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996454,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.003546,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "690531": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690532": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690533": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992471,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.007529,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690534": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690535": {
+      "ambiguous": true,
+      "coverage": 0.964818,
+      "matches": [
+        {
+          "fraction": 0.964818,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690536": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.852716,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.147284,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690537": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998083,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.001917,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "690538": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.629662,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.370338,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690539": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690540": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690542": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690544": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690546": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690547": {
+      "ambiguous": true,
+      "coverage": 0.974884,
+      "matches": [
+        {
+          "fraction": 0.974884,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690548": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690558": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690559": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690561": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.807822,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.186192,
+          "id": "Kerala:17"
+        },
+        {
+          "fraction": 0.005986,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690571": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690572": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "690573": {
+      "ambiguous": true,
+      "coverage": 0.977139,
+      "matches": [
+        {
+          "fraction": 0.972945,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.004194,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "690574": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.844513,
+          "id": "Kerala:15"
+        },
+        {
+          "fraction": 0.155487,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691003": {
+      "ambiguous": true,
+      "coverage": 0.95755,
+      "matches": [
+        {
+          "fraction": 0.95755,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691006": {
+      "ambiguous": true,
+      "coverage": 0.976416,
+      "matches": [
+        {
+          "fraction": 0.976416,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691007": {
+      "ambiguous": true,
+      "coverage": 0.970934,
+      "matches": [
+        {
+          "fraction": 0.970934,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691011": {
+      "ambiguous": false,
+      "coverage": 0.998233,
+      "matches": [
+        {
+          "fraction": 0.998233,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691012": {
+      "ambiguous": false,
+      "coverage": 0.992941,
+      "matches": [
+        {
+          "fraction": 0.992941,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691013": {
+      "ambiguous": false,
+      "coverage": 0.997638,
+      "matches": [
+        {
+          "fraction": 0.997638,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691014": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691015": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691016": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691019": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691020": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691301": {
+      "ambiguous": false,
+      "coverage": 0.993556,
+      "matches": [
+        {
+          "fraction": 0.993556,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972304,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.027696,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691303": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691304": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.777683,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.222317,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691306": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691307": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691308": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691309": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996627,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.003373,
+          "id": "Tamil Nadu:37"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "691310": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.866419,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.130225,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.002207,
+          "id": "Tamil Nadu:38"
+        },
+        {
+          "fraction": 0.001149,
+          "id": "Tamil Nadu:37"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "691311": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691312": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691319": {
+      "ambiguous": true,
+      "coverage": 0.961025,
+      "matches": [
+        {
+          "fraction": 0.909637,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.051388,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691322": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.622987,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.377013,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691331": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.978615,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.021385,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691332": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.789213,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.210787,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691333": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691334": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691500": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.93053,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.06947,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691502": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.805454,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.194546,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691503": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977751,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.022249,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691504": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691505": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993303,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.006697,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691506": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691507": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691508": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985696,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.014304,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691509": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.95913,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.04087,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691510": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999964,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 3.6e-05,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "691511": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691512": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691515": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967615,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.032385,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691516": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974123,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.025877,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691520": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.718855,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.281145,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691521": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987414,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.012586,
+          "id": "Kerala:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691522": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691523": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691524": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691525": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691526": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.722837,
+          "id": "Kerala:17"
+        },
+        {
+          "fraction": 0.277163,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691527": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691530": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.862715,
+          "id": "Kerala:17"
+        },
+        {
+          "fraction": 0.137285,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691531": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691532": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.698583,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.301417,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691533": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.926553,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.073447,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691534": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995629,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.004371,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "691535": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.979818,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.020182,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691536": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.964017,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.035983,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691537": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.824869,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.175131,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691538": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.894296,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.105704,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691540": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.86249,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.13751,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691541": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.619975,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.380025,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691543": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995555,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.004445,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "691551": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691552": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.657878,
+          "id": "Kerala:17"
+        },
+        {
+          "fraction": 0.342122,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691553": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.736963,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.263037,
+          "id": "Kerala:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691554": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994369,
+          "id": "Kerala:17"
+        },
+        {
+          "fraction": 0.005631,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691555": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691556": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.694751,
+          "id": "Kerala:17"
+        },
+        {
+          "fraction": 0.305249,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691557": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691559": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691560": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998151,
+          "id": "Kerala:16"
+        },
+        {
+          "fraction": 0.001849,
+          "id": "Kerala:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "691566": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691571": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691572": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691573": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691574": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.761538,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.238462,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691576": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998098,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.001902,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "691577": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691578": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972611,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.027389,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691579": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691581": {
+      "ambiguous": true,
+      "coverage": 0.951902,
+      "matches": [
+        {
+          "fraction": 0.951902,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691582": {
+      "ambiguous": false,
+      "coverage": 0.98617,
+      "matches": [
+        {
+          "fraction": 0.98617,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691583": {
+      "ambiguous": true,
+      "coverage": 0.986607,
+      "matches": [
+        {
+          "fraction": 0.953856,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.032751,
+          "id": "Kerala:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691584": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691585": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691589": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691590": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.875368,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.124632,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691601": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.858608,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.141392,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "691602": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.975442,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.024558,
+          "id": "Kerala:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695006": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98903,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.01097,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695007": {
+      "ambiguous": true,
+      "coverage": 0.881274,
+      "matches": [
+        {
+          "fraction": 0.881274,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695008": {
+      "ambiguous": true,
+      "coverage": 0.954604,
+      "matches": [
+        {
+          "fraction": 0.954604,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695013": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.642434,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.357566,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695014": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695015": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.922823,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.077177,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695016": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695017": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695018": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695019": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.825176,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.174824,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695020": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.697102,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.302898,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695021": {
+      "ambiguous": true,
+      "coverage": 0.792768,
+      "matches": [
+        {
+          "fraction": 0.792768,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695022": {
+      "ambiguous": true,
+      "coverage": 0.891473,
+      "matches": [
+        {
+          "fraction": 0.891473,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695024": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695025": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695026": {
+      "ambiguous": true,
+      "coverage": 0.977053,
+      "matches": [
+        {
+          "fraction": 0.977053,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695027": {
+      "ambiguous": false,
+      "coverage": 0.982364,
+      "matches": [
+        {
+          "fraction": 0.982364,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695028": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976836,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.023164,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695029": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695030": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695032": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.88207,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.11793,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695033": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695034": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695035": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695036": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695038": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695040": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695042": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998333,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.001667,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "695043": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.546968,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.453032,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695099": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695121": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695123": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695124": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977592,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.022408,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695125": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.964476,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.035524,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695126": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.725472,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.274528,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695132": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695133": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695134": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695141": {
+      "ambiguous": false,
+      "coverage": 0.997437,
+      "matches": [
+        {
+          "fraction": 0.997437,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695142": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695143": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695144": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695145": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695146": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998358,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.001642,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "695301": {
+      "ambiguous": true,
+      "coverage": 0.974503,
+      "matches": [
+        {
+          "fraction": 0.969286,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.005217,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695303": {
+      "ambiguous": false,
+      "coverage": 0.986581,
+      "matches": [
+        {
+          "fraction": 0.986581,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695304": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695305": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695306": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695307": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695308": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695309": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695310": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.882852,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.117148,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695311": {
+      "ambiguous": true,
+      "coverage": 0.998933,
+      "matches": [
+        {
+          "fraction": 0.93349,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.065443,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695312": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695313": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695316": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695317": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695318": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695501": {
+      "ambiguous": true,
+      "coverage": 0.996959,
+      "matches": [
+        {
+          "fraction": 0.830879,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.16608,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695502": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.965708,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.034292,
+          "id": "Tamil Nadu:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695503": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695504": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989027,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.010973,
+          "id": "Tamil Nadu:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695505": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.95973,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.027743,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.01188,
+          "id": "Tamil Nadu:39"
+        },
+        {
+          "fraction": 0.000648,
+          "id": "Tamil Nadu:38"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "695506": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974533,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.025467,
+          "id": "Tamil Nadu:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695507": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999743,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.000257,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "695508": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.975962,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.024038,
+          "id": "Tamil Nadu:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695512": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.951868,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.048132,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695513": {
+      "ambiguous": true,
+      "coverage": 0.88331,
+      "matches": [
+        {
+          "fraction": 0.874965,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.008345,
+          "id": "Tamil Nadu:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695521": {
+      "ambiguous": false,
+      "coverage": 0.991947,
+      "matches": [
+        {
+          "fraction": 0.991947,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695522": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695523": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695524": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695525": {
+      "ambiguous": true,
+      "coverage": 0.963369,
+      "matches": [
+        {
+          "fraction": 0.963369,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695526": {
+      "ambiguous": true,
+      "coverage": 0.933334,
+      "matches": [
+        {
+          "fraction": 0.933334,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695527": {
+      "ambiguous": true,
+      "coverage": 0.97559,
+      "matches": [
+        {
+          "fraction": 0.97559,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695528": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999102,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.000898,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "695541": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695542": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695543": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695547": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695551": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.888996,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.090183,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.016273,
+          "id": "Kerala:18"
+        },
+        {
+          "fraction": 0.004548,
+          "id": "Tamil Nadu:38"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "695561": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695562": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.943569,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.056431,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695563": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695564": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990315,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.009685,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695568": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695570": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695571": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999984,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 1.6e-05,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "695572": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.675845,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.324155,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695573": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984962,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.015038,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695574": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.924319,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.075681,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695575": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983535,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.016465,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695581": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999847,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.000153,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "695582": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.648956,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.351044,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695583": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695584": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.798905,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.201095,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695585": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.925846,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.074154,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695586": {
+      "ambiguous": true,
+      "coverage": 0.885107,
+      "matches": [
+        {
+          "fraction": 0.706162,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.178945,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695587": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98398,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.01602,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695588": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.927637,
+          "id": "Kerala:20"
+        },
+        {
+          "fraction": 0.072363,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695589": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695601": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695602": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695603": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995664,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.004336,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "695604": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.842996,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.157004,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695605": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695606": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695607": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695608": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994783,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.005217,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695609": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.910417,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.089583,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695610": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695611": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695612": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Kerala:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695614": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.940019,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.059981,
+          "id": "Kerala:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "695615": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997632,
+          "id": "Kerala:19"
+        },
+        {
+          "fraction": 0.002368,
+          "id": "Kerala:20"
+        }
+      ],
+      "possible_sliver": true
+    }
+  },
+  "seats": {
+    "Kerala:15": {
+      "boundary_id": "in-pc-2024-reference:Kerala:15",
+      "name": "Alappuzha",
+      "number": 15,
+      "state": "Kerala"
+    },
+    "Kerala:16": {
+      "boundary_id": "in-pc-2024-reference:Kerala:16",
+      "name": "Mavelikkara",
+      "number": 16,
+      "state": "Kerala"
+    },
+    "Kerala:17": {
+      "boundary_id": "in-pc-2024-reference:Kerala:17",
+      "name": "Pathanamthitta",
+      "number": 17,
+      "state": "Kerala"
+    },
+    "Kerala:18": {
+      "boundary_id": "in-pc-2024-reference:Kerala:18",
+      "name": "Kollam",
+      "number": 18,
+      "state": "Kerala"
+    },
+    "Kerala:19": {
+      "boundary_id": "in-pc-2024-reference:Kerala:19",
+      "name": "Attingal",
+      "number": 19,
+      "state": "Kerala"
+    },
+    "Kerala:20": {
+      "boundary_id": "in-pc-2024-reference:Kerala:20",
+      "name": "Thiruvananthapuram",
+      "number": 20,
+      "state": "Kerala"
+    },
+    "Tamil Nadu:37": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:37",
+      "name": "Tenkasi",
+      "number": 37,
+      "state": "Tamil Nadu"
+    },
+    "Tamil Nadu:38": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:38",
+      "name": "Tirunelveli",
+      "number": 38,
+      "state": "Tamil Nadu"
+    },
+    "Tamil Nadu:39": {
+      "boundary_id": "in-pc-2024-reference:Tamil Nadu:39",
+      "name": "Kanniyakumari",
+      "number": 39,
+      "state": "Tamil Nadu"
+    }
+  }
+}

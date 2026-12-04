@@ -1,0 +1,1709 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "590001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "590003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "590005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "590006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "590008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "590009": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996683,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.003317,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "590010": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.827269,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.172731,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "590011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "590014": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.932975,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.067025,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "590015": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.586524,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.413476,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "590016": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "590017": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999613,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.000387,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "590018": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.827448,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.172552,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "590019": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "590020": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.963969,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.036031,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.922504,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.04042,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.037076,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.624411,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.375589,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.89937,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.093604,
+          "id": "Karnataka:12"
+        },
+        {
+          "fraction": 0.007026,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.890366,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.084974,
+          "id": "Karnataka:12"
+        },
+        {
+          "fraction": 0.02466,
+          "id": "Karnataka:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591106": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989387,
+          "id": "Karnataka:12"
+        },
+        {
+          "fraction": 0.010613,
+          "id": "Karnataka:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990893,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.009107,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591108": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967254,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.025733,
+          "id": "Karnataka:12"
+        },
+        {
+          "fraction": 0.007013,
+          "id": "Maharashtra:47"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591109": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.809608,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.190392,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.680271,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.169931,
+          "id": "Karnataka:3"
+        },
+        {
+          "fraction": 0.149798,
+          "id": "Karnataka:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591113": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591115": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.796853,
+          "id": "Karnataka:12"
+        },
+        {
+          "fraction": 0.112175,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.090971,
+          "id": "Karnataka:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591117": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.891452,
+          "id": "Karnataka:12"
+        },
+        {
+          "fraction": 0.108548,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591119": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980629,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.019371,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591120": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.867687,
+          "id": "Karnataka:12"
+        },
+        {
+          "fraction": 0.132313,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591122": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.726671,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.273329,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591123": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993216,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.006784,
+          "id": "Karnataka:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591124": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.948959,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.051041,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591125": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.934326,
+          "id": "Karnataka:12"
+        },
+        {
+          "fraction": 0.065674,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591126": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.902867,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.095853,
+          "id": "Karnataka:11"
+        },
+        {
+          "fraction": 0.00128,
+          "id": "Karnataka:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591127": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.926784,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.073216,
+          "id": "Karnataka:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591128": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.918193,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.068543,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.013264,
+          "id": "Maharashtra:47"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591129": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591130": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987869,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.012131,
+          "id": "Karnataka:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591131": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.628889,
+          "id": "Karnataka:12"
+        },
+        {
+          "fraction": 0.371111,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591136": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982541,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.017459,
+          "id": "Karnataka:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591143": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.879572,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.115362,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.005065,
+          "id": "Maharashtra:47"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591147": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591153": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.952859,
+          "id": "Karnataka:12"
+        },
+        {
+          "fraction": 0.047141,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591156": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998787,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.000786,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.000427,
+          "id": "Maharashtra:47"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591173": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591201": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591211": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591212": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994951,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.005049,
+          "id": "Maharashtra:44"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591213": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999748,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.000252,
+          "id": "Maharashtra:48"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591214": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591215": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995465,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.003748,
+          "id": "Maharashtra:47"
+        },
+        {
+          "fraction": 0.000787,
+          "id": "Maharashtra:48"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591216": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98186,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.01814,
+          "id": "Maharashtra:48"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591217": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591218": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591219": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591220": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996583,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.003417,
+          "id": "Karnataka:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591221": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993072,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.006928,
+          "id": "Maharashtra:47"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591222": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991043,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.008957,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591223": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996953,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.00212,
+          "id": "Maharashtra:44"
+        },
+        {
+          "fraction": 0.000927,
+          "id": "Maharashtra:48"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591224": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.95095,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.04905,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591225": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972864,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.027136,
+          "id": "Maharashtra:47"
+        },
+        {
+          "fraction": 0.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591226": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591227": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591228": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591229": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97616,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.02384,
+          "id": "Maharashtra:47"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591230": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.894762,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.105238,
+          "id": "Karnataka:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591231": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992291,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.007709,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591232": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997723,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.002277,
+          "id": "Maharashtra:44"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591233": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591234": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995611,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.004389,
+          "id": "Maharashtra:44"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591235": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.957988,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.031277,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.010735,
+          "id": "Karnataka:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591236": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591237": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983919,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.016081,
+          "id": "Maharashtra:47"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591238": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591239": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999755,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.000245,
+          "id": "Maharashtra:48"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591240": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996835,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.003165,
+          "id": "Karnataka:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591241": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.984669,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.015331,
+          "id": "Maharashtra:47"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591242": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996741,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.003259,
+          "id": "Maharashtra:48"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591243": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999575,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.000425,
+          "id": "Maharashtra:47"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591244": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991097,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.008903,
+          "id": "Maharashtra:48"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591246": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591247": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591248": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.971916,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.028071,
+          "id": "Karnataka:3"
+        },
+        {
+          "fraction": 1.3e-05,
+          "id": "Maharashtra:44"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591254": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983479,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.016521,
+          "id": "Maharashtra:47"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591263": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997339,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.002661,
+          "id": "Maharashtra:48"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591265": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.724904,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.250458,
+          "id": "Karnataka:4"
+        },
+        {
+          "fraction": 0.02336,
+          "id": "Karnataka:3"
+        },
+        {
+          "fraction": 0.001279,
+          "id": "Maharashtra:44"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591287": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99916,
+          "id": "Karnataka:12"
+        },
+        {
+          "fraction": 0.00084,
+          "id": "Karnataka:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981061,
+          "id": "Karnataka:12"
+        },
+        {
+          "fraction": 0.018463,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.000476,
+          "id": "Goa:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591303": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591304": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998794,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.001206,
+          "id": "Karnataka:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976903,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.023097,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591306": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.7266,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.2734,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591307": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999995,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 5e-06,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591308": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591309": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990123,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.009877,
+          "id": "Karnataka:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591310": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98247,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.01753,
+          "id": "Karnataka:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591311": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591312": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.959951,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.025433,
+          "id": "Karnataka:3"
+        },
+        {
+          "fraction": 0.014616,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591313": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997013,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.002987,
+          "id": "Maharashtra:47"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591314": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987968,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.012032,
+          "id": "Maharashtra:47"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591315": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998515,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.001485,
+          "id": "Maharashtra:44"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591316": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591317": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591340": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Karnataka:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591344": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976893,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.023107,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "591345": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.975248,
+          "id": "Karnataka:12"
+        },
+        {
+          "fraction": 0.018012,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.002783,
+          "id": "Maharashtra:47"
+        },
+        {
+          "fraction": 0.002555,
+          "id": "Goa:1"
+        },
+        {
+          "fraction": 0.001401,
+          "id": "Maharashtra:46"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "591346": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.509694,
+          "id": "Karnataka:1"
+        },
+        {
+          "fraction": 0.278964,
+          "id": "Karnataka:2"
+        },
+        {
+          "fraction": 0.211342,
+          "id": "Karnataka:12"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Goa:1": {
+      "boundary_id": "in-pc-2024-reference:Goa:1",
+      "name": "North Goa",
+      "number": 1,
+      "state": "Goa"
+    },
+    "Karnataka:1": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:1",
+      "name": "Chikkodi",
+      "number": 1,
+      "state": "Karnataka"
+    },
+    "Karnataka:11": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:11",
+      "name": "Dharwad",
+      "number": 11,
+      "state": "Karnataka"
+    },
+    "Karnataka:12": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:12",
+      "name": "Uttara Kannada",
+      "number": 12,
+      "state": "Karnataka"
+    },
+    "Karnataka:2": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:2",
+      "name": "Belgaum",
+      "number": 2,
+      "state": "Karnataka"
+    },
+    "Karnataka:3": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:3",
+      "name": "Bagalkot",
+      "number": 3,
+      "state": "Karnataka"
+    },
+    "Karnataka:4": {
+      "boundary_id": "in-pc-2024-reference:Karnataka:4",
+      "name": "Bijapur",
+      "number": 4,
+      "state": "Karnataka"
+    },
+    "Maharashtra:44": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:44",
+      "name": "Sangli",
+      "number": 44,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:46": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:46",
+      "name": "Ratnagiri -Sindhudurg",
+      "number": 46,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:47": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:47",
+      "name": "Kolhapur",
+      "number": 47,
+      "state": "Maharashtra"
+    },
+    "Maharashtra:48": {
+      "boundary_id": "in-pc-2024-reference:Maharashtra:48",
+      "name": "Hatkanangle",
+      "number": 48,
+      "state": "Maharashtra"
+    }
+  }
+}

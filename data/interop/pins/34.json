@@ -1,0 +1,2217 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "341001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341002": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.997431,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.002013,
+          "id": "Rajasthan:2"
+        },
+        {
+          "fraction": 0.000557,
+          "id": "Rajasthan:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972456,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.027544,
+          "id": "Rajasthan:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341020": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.939281,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.038758,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.021961,
+          "id": "Rajasthan:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341021": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341022": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997484,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.002516,
+          "id": "Rajasthan:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341023": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999802,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.000198,
+          "id": "Rajasthan:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341024": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.861979,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.138021,
+          "id": "Rajasthan:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341025": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.913699,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.074298,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.012003,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341026": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341027": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341028": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.955137,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.044733,
+          "id": "Rajasthan:22"
+        },
+        {
+          "fraction": 0.000129,
+          "id": "Rajasthan:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341029": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.872939,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.127061,
+          "id": "Rajasthan:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341030": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999428,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.000572,
+          "id": "Rajasthan:22"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341031": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.534927,
+          "id": "Rajasthan:22"
+        },
+        {
+          "fraction": 0.465073,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992416,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.007584,
+          "id": "Rajasthan:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341303": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341304": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993105,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.006895,
+          "id": "Rajasthan:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341305": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341306": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998819,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.001181,
+          "id": "Rajasthan:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341307": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.998535,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.001261,
+          "id": "Rajasthan:5"
+        },
+        {
+          "fraction": 0.000203,
+          "id": "Rajasthan:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341309": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997504,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.002496,
+          "id": "Rajasthan:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341316": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995424,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.004576,
+          "id": "Rajasthan:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341317": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341318": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341319": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341501": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341502": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341503": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.681463,
+          "id": "Rajasthan:22"
+        },
+        {
+          "fraction": 0.318537,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341504": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.957949,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.042051,
+          "id": "Rajasthan:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341505": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341506": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341507": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992147,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.004823,
+          "id": "Rajasthan:6"
+        },
+        {
+          "fraction": 0.00303,
+          "id": "Rajasthan:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341508": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.978729,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.021271,
+          "id": "Rajasthan:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341509": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.911964,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.085215,
+          "id": "Rajasthan:13"
+        },
+        {
+          "fraction": 0.002821,
+          "id": "Rajasthan:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341510": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.976923,
+          "id": "Rajasthan:22"
+        },
+        {
+          "fraction": 0.022864,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.000213,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341511": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.545899,
+          "id": "Rajasthan:22"
+        },
+        {
+          "fraction": 0.454101,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341512": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.845272,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.154669,
+          "id": "Rajasthan:13"
+        },
+        {
+          "fraction": 5.9e-05,
+          "id": "Rajasthan:22"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341513": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.903366,
+          "id": "Rajasthan:22"
+        },
+        {
+          "fraction": 0.096634,
+          "id": "Rajasthan:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341514": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990668,
+          "id": "Rajasthan:22"
+        },
+        {
+          "fraction": 0.009332,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341515": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.583784,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.416216,
+          "id": "Rajasthan:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341516": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998782,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.001218,
+          "id": "Rajasthan:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "341517": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341518": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341519": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993643,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.006357,
+          "id": "Rajasthan:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341520": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341521": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341533": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.933381,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.066619,
+          "id": "Rajasthan:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "341551": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994595,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.005405,
+          "id": "Rajasthan:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342013": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342014": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994641,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.00517,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.000189,
+          "id": "Rajasthan:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "342015": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.914904,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.085096,
+          "id": "Rajasthan:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342016": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342017": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998548,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.001452,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "342021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342022": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.923068,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.076932,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342023": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.962996,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.034614,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.002391,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "342024": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.937264,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.062261,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.000474,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "342025": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342026": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342027": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.84333,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.15667,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342028": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342029": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989878,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.010122,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342030": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.578872,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.421128,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342037": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.963538,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.036462,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.740231,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.259769,
+          "id": "Rajasthan:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.637735,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.362265,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342304": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.961461,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.038539,
+          "id": "Rajasthan:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.806548,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.193452,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342306": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.597944,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.402056,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342307": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993523,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.006477,
+          "id": "Rajasthan:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342308": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342309": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.954352,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.045648,
+          "id": "Rajasthan:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342310": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.519246,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.480754,
+          "id": "Rajasthan:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342311": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996191,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.003809,
+          "id": "Rajasthan:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "342312": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.856261,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.140034,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.003129,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.000577,
+          "id": "Rajasthan:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "342314": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342601": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999503,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.000497,
+          "id": "Rajasthan:22"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "342602": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.88243,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.11757,
+          "id": "Rajasthan:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342603": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342604": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342605": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342606": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.969852,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.026259,
+          "id": "Rajasthan:22"
+        },
+        {
+          "fraction": 0.003889,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "342801": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972051,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.027949,
+          "id": "Rajasthan:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342802": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.910221,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.089779,
+          "id": "Rajasthan:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342901": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.949688,
+          "id": "Rajasthan:15"
+        },
+        {
+          "fraction": 0.050312,
+          "id": "Rajasthan:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "342902": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.593514,
+          "id": "Rajasthan:14"
+        },
+        {
+          "fraction": 0.337402,
+          "id": "Rajasthan:22"
+        },
+        {
+          "fraction": 0.069085,
+          "id": "Rajasthan:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "343001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "343002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "343021": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999078,
+          "id": "Rajasthan:18"
+        },
+        {
+          "fraction": 0.000922,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "343022": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994147,
+          "id": "Rajasthan:18"
+        },
+        {
+          "fraction": 0.005853,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "343023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "343024": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "343025": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "343027": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.993339,
+          "id": "Rajasthan:18"
+        },
+        {
+          "fraction": 0.006572,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 9e-05,
+          "id": "Gujarat:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "343028": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "343029": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "343030": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "343032": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995173,
+          "id": "Rajasthan:18"
+        },
+        {
+          "fraction": 0.004827,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "343039": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "343040": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99888,
+          "id": "Rajasthan:18"
+        },
+        {
+          "fraction": 0.00069,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.00043,
+          "id": "Gujarat:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "343041": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99738,
+          "id": "Rajasthan:18"
+        },
+        {
+          "fraction": 0.001676,
+          "id": "Gujarat:2"
+        },
+        {
+          "fraction": 0.000944,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "343042": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993546,
+          "id": "Rajasthan:18"
+        },
+        {
+          "fraction": 0.006454,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "343048": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995928,
+          "id": "Rajasthan:18"
+        },
+        {
+          "fraction": 0.004072,
+          "id": "Gujarat:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "343049": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344021": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.994214,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.002481,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.00243,
+          "id": "Rajasthan:18"
+        },
+        {
+          "fraction": 0.000874,
+          "id": "Rajasthan:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "344022": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344024": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344025": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344026": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.9961,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.0039,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "344027": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344031": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997603,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.002397,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "344032": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999996,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 4e-06,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "344033": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999918,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 8.2e-05,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "344034": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344035": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344037": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998218,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.001782,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "344043": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995141,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.004859,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "344044": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344501": {
+      "ambiguous": false,
+      "coverage": 0.99848,
+      "matches": [
+        {
+          "fraction": 0.99848,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344502": {
+      "ambiguous": false,
+      "coverage": 0.999497,
+      "matches": [
+        {
+          "fraction": 0.999497,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344701": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998801,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.001199,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "344702": {
+      "ambiguous": false,
+      "coverage": 0.999251,
+      "matches": [
+        {
+          "fraction": 0.999251,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344703": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344704": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999011,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.000989,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "344705": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344706": {
+      "ambiguous": true,
+      "coverage": 0.99817,
+      "matches": [
+        {
+          "fraction": 0.997974,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.000196,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "344708": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "344801": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997363,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.002637,
+          "id": "Rajasthan:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "344802": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99963,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.00037,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "345001": {
+      "ambiguous": true,
+      "coverage": 0.99966,
+      "matches": [
+        {
+          "fraction": 0.999212,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.000448,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "345021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "345022": {
+      "ambiguous": false,
+      "coverage": 0.999027,
+      "matches": [
+        {
+          "fraction": 0.999027,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "345023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "345024": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "345025": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998044,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.001956,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "345026": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.885798,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.114202,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "345027": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "345028": {
+      "ambiguous": true,
+      "coverage": 0.999613,
+      "matches": [
+        {
+          "fraction": 0.832829,
+          "id": "Rajasthan:16"
+        },
+        {
+          "fraction": 0.165823,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.000961,
+          "id": "Rajasthan:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "345031": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.527628,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.472372,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "345033": {
+      "ambiguous": true,
+      "coverage": 0.999794,
+      "matches": [
+        {
+          "fraction": 0.999794,
+          "id": "Rajasthan:17"
+        },
+        {
+          "fraction": 0.0,
+          "id": "Rajasthan:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "345034": {
+      "ambiguous": false,
+      "coverage": 0.99981,
+      "matches": [
+        {
+          "fraction": 0.99981,
+          "id": "Rajasthan:17"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Gujarat:2": {
+      "boundary_id": "in-pc-2024-reference:Gujarat:2",
+      "name": "Banaskantha",
+      "number": 2,
+      "state": "Gujarat"
+    },
+    "Rajasthan:13": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:13",
+      "name": "Ajmer",
+      "number": 13,
+      "state": "Rajasthan"
+    },
+    "Rajasthan:14": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:14",
+      "name": "Nagaur",
+      "number": 14,
+      "state": "Rajasthan"
+    },
+    "Rajasthan:15": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:15",
+      "name": "Pali",
+      "number": 15,
+      "state": "Rajasthan"
+    },
+    "Rajasthan:16": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:16",
+      "name": "Jodhpur",
+      "number": 16,
+      "state": "Rajasthan"
+    },
+    "Rajasthan:17": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:17",
+      "name": "Barmer",
+      "number": 17,
+      "state": "Rajasthan"
+    },
+    "Rajasthan:18": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:18",
+      "name": "Jalore",
+      "number": 18,
+      "state": "Rajasthan"
+    },
+    "Rajasthan:2": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:2",
+      "name": "Bikaner",
+      "number": 2,
+      "state": "Rajasthan"
+    },
+    "Rajasthan:22": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:22",
+      "name": "Rajsamand",
+      "number": 22,
+      "state": "Rajasthan"
+    },
+    "Rajasthan:3": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:3",
+      "name": "Churu",
+      "number": 3,
+      "state": "Rajasthan"
+    },
+    "Rajasthan:5": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:5",
+      "name": "Sikar",
+      "number": 5,
+      "state": "Rajasthan"
+    },
+    "Rajasthan:6": {
+      "boundary_id": "in-pc-2024-reference:Rajasthan:6",
+      "name": "Jaipur Rural",
+      "number": 6,
+      "state": "Rajasthan"
+    }
+  }
+}

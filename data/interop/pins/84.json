@@ -1,0 +1,5622 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "841101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.957799,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.033915,
+          "id": "Bihar:31"
+        },
+        {
+          "fraction": 0.006458,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.001828,
+          "id": "Bihar:30"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841201": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841202": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841203": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.934516,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.065484,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841204": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.831233,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.168767,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841205": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841206": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841207": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.860278,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.139722,
+          "id": "Bihar:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841208": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841209": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.79222,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.196805,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.010975,
+          "id": "Uttar Pradesh:72"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986707,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.008149,
+          "id": "Uttar Pradesh:72"
+        },
+        {
+          "fraction": 0.003023,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.002121,
+          "id": "Uttar Pradesh:71"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841211": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995798,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.004202,
+          "id": "Bihar:31"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841212": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.950031,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.049969,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841213": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.688609,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.311391,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841214": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.557526,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.442474,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841215": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.953822,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.046178,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841216": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841217": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992893,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.007107,
+          "id": "Bihar:31"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841218": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841219": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992649,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.006906,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.000445,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841220": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841221": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841222": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841223": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.74077,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.25923,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841224": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841225": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841226": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841227": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.958044,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.041868,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 8.8e-05,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841231": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841232": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.839284,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.160716,
+          "id": "Bihar:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841233": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998111,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.001889,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841234": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997546,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.002454,
+          "id": "Uttar Pradesh:71"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841235": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841236": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841237": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841238": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.564991,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.435009,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841239": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990658,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.009342,
+          "id": "Uttar Pradesh:71"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841240": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989509,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.010491,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841241": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841242": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.898279,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.101721,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841243": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.933824,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.056853,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.009322,
+          "id": "Uttar Pradesh:71"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841244": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.54266,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.45734,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841245": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841286": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841287": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986592,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.012874,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.000534,
+          "id": "Uttar Pradesh:72"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841311": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841312": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988397,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.011603,
+          "id": "Uttar Pradesh:72"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841313": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982684,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.013047,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.004269,
+          "id": "Uttar Pradesh:72"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841316": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.880697,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.119303,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.792523,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.19546,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.012017,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841402": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841403": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994774,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.005226,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841404": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.764868,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.235132,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841405": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.789188,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.210812,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841406": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841407": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.82076,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.17924,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841408": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841409": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.956523,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.042251,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.001226,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841410": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.861346,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.078797,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.059857,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841411": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.912176,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.087824,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841412": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.873108,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.126892,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841413": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.505894,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.263268,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.230838,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841414": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989794,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.010206,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841415": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841416": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.906362,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.093638,
+          "id": "Bihar:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841417": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841418": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.896261,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.103739,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841419": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841420": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.596745,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.403255,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841421": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841422": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841423": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.824076,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.175924,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841424": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.909275,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.074654,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.016071,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841425": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841426": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995983,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.004017,
+          "id": "Uttar Pradesh:71"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841427": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996084,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.003916,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841428": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980105,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.016404,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.003453,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 3.8e-05,
+          "id": "Uttar Pradesh:66"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841434": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.827738,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.172262,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841435": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987446,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.012554,
+          "id": "Uttar Pradesh:71"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841436": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.549185,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.450815,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841437": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994909,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.005091,
+          "id": "Uttar Pradesh:66"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841438": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.868343,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.131657,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841439": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841440": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841441": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997421,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.002579,
+          "id": "Uttar Pradesh:66"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841442": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991736,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.008264,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841443": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.66653,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.33347,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841446": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841447": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.562955,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.437045,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841460": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988565,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.010405,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.00103,
+          "id": "Uttar Pradesh:66"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841502": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989815,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.010185,
+          "id": "Uttar Pradesh:71"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841503": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987658,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.012342,
+          "id": "Uttar Pradesh:66"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841504": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995702,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.004298,
+          "id": "Uttar Pradesh:71"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841505": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841506": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.528924,
+          "id": "Bihar:19"
+        },
+        {
+          "fraction": 0.471076,
+          "id": "Bihar:18"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841507": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "841508": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980852,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.014988,
+          "id": "Uttar Pradesh:66"
+        },
+        {
+          "fraction": 0.00416,
+          "id": "Uttar Pradesh:71"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "841509": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993028,
+          "id": "Bihar:18"
+        },
+        {
+          "fraction": 0.006972,
+          "id": "Uttar Pradesh:71"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "842001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99687,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.00313,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "842002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "842003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.853932,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.146068,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "842004": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.675517,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.324483,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "842005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "842006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.978984,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.021016,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.618202,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.293289,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.088509,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.760262,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.239738,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.637282,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.338061,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.024657,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967421,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.032579,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.965445,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.033483,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.001072,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "843108": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985174,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.014826,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843109": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.971856,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.028144,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843111": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980685,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.019315,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843113": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.733464,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.266536,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843114": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.925171,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.052136,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.022693,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843115": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843116": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.979955,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.020045,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843117": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.646417,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.332054,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.021529,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843118": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843119": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843120": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987086,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.012914,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996218,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.003782,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "843122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843123": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843124": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843125": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.765389,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.198487,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.035972,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.000153,
+          "id": "Bihar:19"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "843126": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843127": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999961,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 3.9e-05,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "843128": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.950449,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.045441,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.002349,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.001761,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "843129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.876471,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.123529,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843130": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843131": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.885806,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.109956,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.004238,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "843132": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.906181,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.093819,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843311": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.958235,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.041765,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843312": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.971194,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.028806,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843313": {
+      "ambiguous": false,
+      "coverage": 0.999027,
+      "matches": [
+        {
+          "fraction": 0.999027,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843314": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843315": {
+      "ambiguous": true,
+      "coverage": 0.999417,
+      "matches": [
+        {
+          "fraction": 0.684089,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.315328,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843316": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.908278,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.091722,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843317": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843318": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.843246,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.153881,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.002873,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "843319": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.711376,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.288624,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843320": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.950586,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.049414,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843321": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.966751,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.033249,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843322": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994973,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.005027,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843323": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.961023,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.038977,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843324": {
+      "ambiguous": false,
+      "coverage": 0.989511,
+      "matches": [
+        {
+          "fraction": 0.989511,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843325": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999889,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.000111,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "843326": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843327": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.901077,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.098923,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843328": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.818466,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.126851,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.050073,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.00461,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "843329": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.971652,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.01398,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.011138,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.00323,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "843330": {
+      "ambiguous": false,
+      "coverage": 0.995132,
+      "matches": [
+        {
+          "fraction": 0.995132,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843331": {
+      "ambiguous": true,
+      "coverage": 0.996237,
+      "matches": [
+        {
+          "fraction": 0.979335,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.016902,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843332": {
+      "ambiguous": false,
+      "coverage": 0.996933,
+      "matches": [
+        {
+          "fraction": 0.996933,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843333": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999957,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 4.3e-05,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "843334": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843335": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "843360": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.919122,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.077807,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.003071,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "844101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.959559,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.040441,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.956987,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.043013,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.931815,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.068185,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844112": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.627539,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.371955,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.000506,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "844113": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.973342,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.017323,
+          "id": "Bihar:20"
+        },
+        {
+          "fraction": 0.009334,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844114": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.677201,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.322799,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844115": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844116": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.902194,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.097806,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844117": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.685535,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.241755,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.07271,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844119": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.885123,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.114877,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844120": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.597033,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.402967,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.954505,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.03577,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.009725,
+          "id": "Bihar:20"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844122": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.787547,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.121495,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.090957,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844123": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.808691,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.191309,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844124": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844125": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844126": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.596084,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.403916,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844127": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.944342,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.055658,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844128": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.919413,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.080587,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844502": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844503": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844504": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844505": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.900515,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.099485,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844506": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.620687,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.350231,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.029082,
+          "id": "Bihar:30"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844507": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "844508": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.866393,
+          "id": "Bihar:21"
+        },
+        {
+          "fraction": 0.101472,
+          "id": "Bihar:30"
+        },
+        {
+          "fraction": 0.028224,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.003911,
+          "id": "Bihar:28"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "844509": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998051,
+          "id": "Bihar:1"
+        },
+        {
+          "fraction": 0.001949,
+          "id": "Uttar Pradesh:65"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "845103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985638,
+          "id": "Bihar:1"
+        },
+        {
+          "fraction": 0.012358,
+          "id": "Uttar Pradesh:66"
+        },
+        {
+          "fraction": 0.002004,
+          "id": "Uttar Pradesh:65"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "845105": {
+      "ambiguous": true,
+      "coverage": 0.999787,
+      "matches": [
+        {
+          "fraction": 0.996597,
+          "id": "Bihar:1"
+        },
+        {
+          "fraction": 0.00258,
+          "id": "Uttar Pradesh:65"
+        },
+        {
+          "fraction": 0.00061,
+          "id": "Uttar Pradesh:63"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "845106": {
+      "ambiguous": false,
+      "coverage": 0.995862,
+      "matches": [
+        {
+          "fraction": 0.995862,
+          "id": "Bihar:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845107": {
+      "ambiguous": false,
+      "coverage": 0.990537,
+      "matches": [
+        {
+          "fraction": 0.990537,
+          "id": "Bihar:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845301": {
+      "ambiguous": false,
+      "coverage": 0.992665,
+      "matches": [
+        {
+          "fraction": 0.992665,
+          "id": "Bihar:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845302": {
+      "ambiguous": true,
+      "coverage": 0.993959,
+      "matches": [
+        {
+          "fraction": 0.787975,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.199304,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.00668,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845303": {
+      "ambiguous": true,
+      "coverage": 0.987118,
+      "matches": [
+        {
+          "fraction": 0.579418,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.4077,
+          "id": "Bihar:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845304": {
+      "ambiguous": false,
+      "coverage": 0.993607,
+      "matches": [
+        {
+          "fraction": 0.993607,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845305": {
+      "ambiguous": true,
+      "coverage": 0.988332,
+      "matches": [
+        {
+          "fraction": 0.986973,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.001359,
+          "id": "Bihar:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "845306": {
+      "ambiguous": false,
+      "coverage": 0.995205,
+      "matches": [
+        {
+          "fraction": 0.995205,
+          "id": "Bihar:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845307": {
+      "ambiguous": true,
+      "coverage": 0.999996,
+      "matches": [
+        {
+          "fraction": 0.828105,
+          "id": "Bihar:1"
+        },
+        {
+          "fraction": 0.171891,
+          "id": "Bihar:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845315": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.568947,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.417892,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.01316,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.851907,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.148093,
+          "id": "Bihar:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845402": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.607521,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.26796,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.124519,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845405": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.835421,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.164005,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.000574,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "845406": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.880667,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.119333,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845411": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845412": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.852271,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.147729,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845413": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845414": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983468,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.016532,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845415": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998228,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.001772,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "845416": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998281,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.001719,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "845417": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845418": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99299,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.00701,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845419": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845420": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.957293,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.042707,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845422": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845423": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.919572,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.080428,
+          "id": "Bihar:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845424": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.998295,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.001257,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.000449,
+          "id": "Bihar:16"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "845425": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.962943,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.034287,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.00277,
+          "id": "Bihar:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "845426": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.838952,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.115159,
+          "id": "Bihar:16"
+        },
+        {
+          "fraction": 0.045889,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845427": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845428": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845429": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.932264,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.065128,
+          "id": "Bihar:4"
+        },
+        {
+          "fraction": 0.002607,
+          "id": "Bihar:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "845430": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845431": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.897636,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.102364,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845432": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845433": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845434": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97027,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.02973,
+          "id": "Bihar:17"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845435": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.699755,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.300245,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845436": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.796183,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.203817,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845437": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845438": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994657,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.005343,
+          "id": "Bihar:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845439": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.654979,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.285691,
+          "id": "Bihar:1"
+        },
+        {
+          "fraction": 0.032884,
+          "id": "Bihar:17"
+        },
+        {
+          "fraction": 0.021401,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.005046,
+          "id": "Uttar Pradesh:66"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845440": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991824,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.008176,
+          "id": "Bihar:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845449": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.567537,
+          "id": "Bihar:1"
+        },
+        {
+          "fraction": 0.432463,
+          "id": "Bihar:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845450": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967749,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.032251,
+          "id": "Bihar:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845451": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845452": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.968542,
+          "id": "Bihar:1"
+        },
+        {
+          "fraction": 0.031458,
+          "id": "Bihar:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845453": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.85949,
+          "id": "Bihar:1"
+        },
+        {
+          "fraction": 0.14051,
+          "id": "Bihar:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845454": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.905707,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.069231,
+          "id": "Bihar:3"
+        },
+        {
+          "fraction": 0.025062,
+          "id": "Bihar:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845455": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845456": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.93797,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.06203,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845457": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845458": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "845459": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.855855,
+          "id": "Bihar:2"
+        },
+        {
+          "fraction": 0.144145,
+          "id": "Bihar:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "846001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977471,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.022529,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "846002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.603818,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.396182,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "846003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.930991,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.066594,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.002415,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "846004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "846005": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.658172,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.341828,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "846006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "846007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "846008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "846009": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.962989,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.037011,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "846010": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998963,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.001037,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "847101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.720157,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.279843,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.932457,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.067543,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98472,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.009521,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.005759,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.675066,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.324934,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847106": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.576248,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.387847,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.020727,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.015177,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.897838,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.091019,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.011143,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847108": {
+      "ambiguous": true,
+      "coverage": 0.99784,
+      "matches": [
+        {
+          "fraction": 0.887753,
+          "id": "Bihar:7"
+        },
+        {
+          "fraction": 0.110087,
+          "id": "Bihar:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847109": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982308,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.017692,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998956,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.001044,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "847122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847123": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.564612,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.435388,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.733208,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.266792,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847202": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992091,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.007909,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847203": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.503642,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.368872,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.116851,
+          "id": "Bihar:13"
+        },
+        {
+          "fraction": 0.010635,
+          "id": "Bihar:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847204": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.885138,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.114862,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847211": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.538724,
+          "id": "Bihar:7"
+        },
+        {
+          "fraction": 0.461276,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847212": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998307,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.001693,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "847213": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847214": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997474,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.002526,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "847215": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847222": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.965309,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.034691,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847223": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999393,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.000607,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "847224": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847225": {
+      "ambiguous": true,
+      "coverage": 0.999033,
+      "matches": [
+        {
+          "fraction": 0.822716,
+          "id": "Bihar:7"
+        },
+        {
+          "fraction": 0.176317,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847226": {
+      "ambiguous": true,
+      "coverage": 0.997145,
+      "matches": [
+        {
+          "fraction": 0.914626,
+          "id": "Bihar:7"
+        },
+        {
+          "fraction": 0.082519,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847227": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847228": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.93513,
+          "id": "Bihar:7"
+        },
+        {
+          "fraction": 0.06487,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847229": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.876981,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.123019,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847230": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.906314,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.093686,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847231": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.769639,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.230361,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847232": {
+      "ambiguous": false,
+      "coverage": 0.996451,
+      "matches": [
+        {
+          "fraction": 0.996451,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847233": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986211,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.013789,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847234": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847235": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847236": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.583713,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.416287,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847238": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847239": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.683622,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.316378,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847240": {
+      "ambiguous": true,
+      "coverage": 0.994752,
+      "matches": [
+        {
+          "fraction": 0.901935,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.092817,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.94836,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.05164,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.692182,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.306589,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.001229,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "847303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.88251,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.11749,
+          "id": "Bihar:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847304": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847305": {
+      "ambiguous": false,
+      "coverage": 0.993843,
+      "matches": [
+        {
+          "fraction": 0.993843,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847306": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.920271,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.079729,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847307": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.882675,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.069789,
+          "id": "Bihar:5"
+        },
+        {
+          "fraction": 0.047537,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847308": {
+      "ambiguous": false,
+      "coverage": 0.9972,
+      "matches": [
+        {
+          "fraction": 0.9972,
+          "id": "Bihar:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847337": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.833547,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.166453,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847401": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847402": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.94243,
+          "id": "Bihar:7"
+        },
+        {
+          "fraction": 0.05757,
+          "id": "Bihar:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847403": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.959745,
+          "id": "Bihar:7"
+        },
+        {
+          "fraction": 0.040255,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847404": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.970745,
+          "id": "Bihar:7"
+        },
+        {
+          "fraction": 0.029029,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.000227,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "847405": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847407": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.644927,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.355073,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847408": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.794978,
+          "id": "Bihar:7"
+        },
+        {
+          "fraction": 0.077111,
+          "id": "Bihar:13"
+        },
+        {
+          "fraction": 0.068764,
+          "id": "Bihar:8"
+        },
+        {
+          "fraction": 0.059147,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847409": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99338,
+          "id": "Bihar:7"
+        },
+        {
+          "fraction": 0.00662,
+          "id": "Bihar:8"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847410": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847411": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847412": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847421": {
+      "ambiguous": false,
+      "coverage": 0.996585,
+      "matches": [
+        {
+          "fraction": 0.996585,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847422": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847423": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847424": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.54607,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.247807,
+          "id": "Bihar:7"
+        },
+        {
+          "fraction": 0.206123,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847427": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.913996,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.070062,
+          "id": "Bihar:7"
+        },
+        {
+          "fraction": 0.015942,
+          "id": "Bihar:13"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847428": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.516399,
+          "id": "Bihar:6"
+        },
+        {
+          "fraction": 0.483601,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847429": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.939193,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.060807,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "847451": {
+      "ambiguous": true,
+      "coverage": 0.995885,
+      "matches": [
+        {
+          "fraction": 0.992635,
+          "id": "Bihar:8"
+        },
+        {
+          "fraction": 0.00325,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "847452": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982973,
+          "id": "Bihar:8"
+        },
+        {
+          "fraction": 0.017027,
+          "id": "Bihar:7"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.794395,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.205605,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848113": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848114": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985473,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.014527,
+          "id": "Bihar:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.923563,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.039681,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.036756,
+          "id": "Bihar:15"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848117": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980561,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.018048,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.001391,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "848121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982991,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.017009,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848122": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848125": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.79644,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.190816,
+          "id": "Bihar:15"
+        },
+        {
+          "fraction": 0.012743,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848127": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991991,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.008009,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848130": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.509258,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.490742,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848131": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.722333,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.277667,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848132": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.970044,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.029956,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848133": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848134": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.542371,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.457629,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848160": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.820363,
+          "id": "Bihar:24"
+        },
+        {
+          "fraction": 0.179637,
+          "id": "Bihar:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848202": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.966518,
+          "id": "Bihar:24"
+        },
+        {
+          "fraction": 0.019363,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.014118,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848203": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.866718,
+          "id": "Bihar:25"
+        },
+        {
+          "fraction": 0.110125,
+          "id": "Bihar:24"
+        },
+        {
+          "fraction": 0.023158,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848204": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.907273,
+          "id": "Bihar:24"
+        },
+        {
+          "fraction": 0.092727,
+          "id": "Bihar:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988199,
+          "id": "Bihar:25"
+        },
+        {
+          "fraction": 0.011801,
+          "id": "Bihar:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848206": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.837936,
+          "id": "Bihar:25"
+        },
+        {
+          "fraction": 0.162064,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848207": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.672202,
+          "id": "Bihar:25"
+        },
+        {
+          "fraction": 0.327798,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848208": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.555983,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.407878,
+          "id": "Bihar:25"
+        },
+        {
+          "fraction": 0.036139,
+          "id": "Bihar:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848209": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.758015,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.160281,
+          "id": "Bihar:14"
+        },
+        {
+          "fraction": 0.081703,
+          "id": "Bihar:25"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848210": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.990881,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.0042,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.003931,
+          "id": "Bihar:24"
+        },
+        {
+          "fraction": 0.000987,
+          "id": "Bihar:25"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "848211": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974531,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.021273,
+          "id": "Bihar:24"
+        },
+        {
+          "fraction": 0.004196,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "848213": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.907886,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 0.088088,
+          "id": "Bihar:25"
+        },
+        {
+          "fraction": 0.004027,
+          "id": "Bihar:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "848216": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848236": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.667609,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.332391,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:23"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999996,
+          "id": "Bihar:23"
+        },
+        {
+          "fraction": 4e-06,
+          "id": "Bihar:14"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "848501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.915997,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.074494,
+          "id": "Bihar:28"
+        },
+        {
+          "fraction": 0.009509,
+          "id": "Bihar:24"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848502": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848503": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.853944,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.129093,
+          "id": "Bihar:24"
+        },
+        {
+          "fraction": 0.016963,
+          "id": "Bihar:28"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848504": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986168,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.013832,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848505": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981949,
+          "id": "Bihar:22"
+        },
+        {
+          "fraction": 0.018051,
+          "id": "Bihar:21"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "848506": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Bihar:22"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Bihar:1": {
+      "boundary_id": "in-pc-2024-reference:Bihar:1",
+      "name": "Valmiki Nagar",
+      "number": 1,
+      "state": "Bihar"
+    },
+    "Bihar:13": {
+      "boundary_id": "in-pc-2024-reference:Bihar:13",
+      "name": "Madhepura",
+      "number": 13,
+      "state": "Bihar"
+    },
+    "Bihar:14": {
+      "boundary_id": "in-pc-2024-reference:Bihar:14",
+      "name": "Darbhanga",
+      "number": 14,
+      "state": "Bihar"
+    },
+    "Bihar:15": {
+      "boundary_id": "in-pc-2024-reference:Bihar:15",
+      "name": "Muzaffarpur",
+      "number": 15,
+      "state": "Bihar"
+    },
+    "Bihar:16": {
+      "boundary_id": "in-pc-2024-reference:Bihar:16",
+      "name": "Vaishali",
+      "number": 16,
+      "state": "Bihar"
+    },
+    "Bihar:17": {
+      "boundary_id": "in-pc-2024-reference:Bihar:17",
+      "name": "Gopalganj",
+      "number": 17,
+      "state": "Bihar"
+    },
+    "Bihar:18": {
+      "boundary_id": "in-pc-2024-reference:Bihar:18",
+      "name": "Siwan",
+      "number": 18,
+      "state": "Bihar"
+    },
+    "Bihar:19": {
+      "boundary_id": "in-pc-2024-reference:Bihar:19",
+      "name": "Maharajganj",
+      "number": 19,
+      "state": "Bihar"
+    },
+    "Bihar:2": {
+      "boundary_id": "in-pc-2024-reference:Bihar:2",
+      "name": "Paschim Champaran",
+      "number": 2,
+      "state": "Bihar"
+    },
+    "Bihar:20": {
+      "boundary_id": "in-pc-2024-reference:Bihar:20",
+      "name": "Saran",
+      "number": 20,
+      "state": "Bihar"
+    },
+    "Bihar:21": {
+      "boundary_id": "in-pc-2024-reference:Bihar:21",
+      "name": "Hajipur",
+      "number": 21,
+      "state": "Bihar"
+    },
+    "Bihar:22": {
+      "boundary_id": "in-pc-2024-reference:Bihar:22",
+      "name": "Ujiarpur",
+      "number": 22,
+      "state": "Bihar"
+    },
+    "Bihar:23": {
+      "boundary_id": "in-pc-2024-reference:Bihar:23",
+      "name": "Samastipur",
+      "number": 23,
+      "state": "Bihar"
+    },
+    "Bihar:24": {
+      "boundary_id": "in-pc-2024-reference:Bihar:24",
+      "name": "Begusarai",
+      "number": 24,
+      "state": "Bihar"
+    },
+    "Bihar:25": {
+      "boundary_id": "in-pc-2024-reference:Bihar:25",
+      "name": "Khagaria",
+      "number": 25,
+      "state": "Bihar"
+    },
+    "Bihar:28": {
+      "boundary_id": "in-pc-2024-reference:Bihar:28",
+      "name": "Munger",
+      "number": 28,
+      "state": "Bihar"
+    },
+    "Bihar:3": {
+      "boundary_id": "in-pc-2024-reference:Bihar:3",
+      "name": "Purvi Champaran",
+      "number": 3,
+      "state": "Bihar"
+    },
+    "Bihar:30": {
+      "boundary_id": "in-pc-2024-reference:Bihar:30",
+      "name": "Patna Sahib",
+      "number": 30,
+      "state": "Bihar"
+    },
+    "Bihar:31": {
+      "boundary_id": "in-pc-2024-reference:Bihar:31",
+      "name": "Pataliputra",
+      "number": 31,
+      "state": "Bihar"
+    },
+    "Bihar:4": {
+      "boundary_id": "in-pc-2024-reference:Bihar:4",
+      "name": "Sheohar",
+      "number": 4,
+      "state": "Bihar"
+    },
+    "Bihar:5": {
+      "boundary_id": "in-pc-2024-reference:Bihar:5",
+      "name": "Sitamarhi",
+      "number": 5,
+      "state": "Bihar"
+    },
+    "Bihar:6": {
+      "boundary_id": "in-pc-2024-reference:Bihar:6",
+      "name": "Madhubani",
+      "number": 6,
+      "state": "Bihar"
+    },
+    "Bihar:7": {
+      "boundary_id": "in-pc-2024-reference:Bihar:7",
+      "name": "Jhanjharpur",
+      "number": 7,
+      "state": "Bihar"
+    },
+    "Bihar:8": {
+      "boundary_id": "in-pc-2024-reference:Bihar:8",
+      "name": "Supaul",
+      "number": 8,
+      "state": "Bihar"
+    },
+    "Uttar Pradesh:63": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:63",
+      "name": "Maharajganj",
+      "number": 63,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:65": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:65",
+      "name": "Kushi Nagar",
+      "number": 65,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:66": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:66",
+      "name": "Deoria",
+      "number": 66,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:71": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:71",
+      "name": "Salempur",
+      "number": 71,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:72": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:72",
+      "name": "Ballia",
+      "number": 72,
+      "state": "Uttar Pradesh"
+    }
+  }
+}

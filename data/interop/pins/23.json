@@ -1,0 +1,2028 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "230001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230121": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.772491,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.120907,
+          "id": "Uttar Pradesh:38"
+        },
+        {
+          "fraction": 0.106602,
+          "id": "Uttar Pradesh:73"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230124": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987984,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.012016,
+          "id": "Uttar Pradesh:73"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230125": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.9458,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.0542,
+          "id": "Uttar Pradesh:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230126": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.534712,
+          "id": "Uttar Pradesh:50"
+        },
+        {
+          "fraction": 0.465288,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230127": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230128": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97278,
+          "id": "Uttar Pradesh:50"
+        },
+        {
+          "fraction": 0.02722,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.62785,
+          "id": "Uttar Pradesh:50"
+        },
+        {
+          "fraction": 0.317745,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.054405,
+          "id": "Uttar Pradesh:51"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230130": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230131": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230132": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.614633,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.385367,
+          "id": "Uttar Pradesh:50"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230133": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.959628,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.040372,
+          "id": "Uttar Pradesh:73"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230134": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997806,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.002194,
+          "id": "Uttar Pradesh:73"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "230135": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995814,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.004186,
+          "id": "Uttar Pradesh:73"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "230136": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230137": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230138": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998697,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.001303,
+          "id": "Uttar Pradesh:38"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "230139": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.975943,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.024057,
+          "id": "Uttar Pradesh:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230141": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.851667,
+          "id": "Uttar Pradesh:50"
+        },
+        {
+          "fraction": 0.139626,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.008707,
+          "id": "Uttar Pradesh:36"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230142": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230143": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.966547,
+          "id": "Uttar Pradesh:50"
+        },
+        {
+          "fraction": 0.033453,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230144": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967806,
+          "id": "Uttar Pradesh:50"
+        },
+        {
+          "fraction": 0.032194,
+          "id": "Uttar Pradesh:51"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230202": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:50"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230204": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:50"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996667,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.002857,
+          "id": "Uttar Pradesh:73"
+        },
+        {
+          "fraction": 0.000476,
+          "id": "Uttar Pradesh:51"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "230302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990109,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.009891,
+          "id": "Uttar Pradesh:73"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230304": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230306": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.878411,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.108442,
+          "id": "Uttar Pradesh:73"
+        },
+        {
+          "fraction": 0.013147,
+          "id": "Uttar Pradesh:78"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999268,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.000732,
+          "id": "Uttar Pradesh:37"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "230402": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.862019,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.084161,
+          "id": "Uttar Pradesh:50"
+        },
+        {
+          "fraction": 0.053819,
+          "id": "Uttar Pradesh:51"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230403": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230404": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.96387,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.03613,
+          "id": "Uttar Pradesh:51"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230405": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.960032,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.039968,
+          "id": "Uttar Pradesh:38"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.908106,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.091894,
+          "id": "Uttar Pradesh:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230502": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:39"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "230503": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.832015,
+          "id": "Uttar Pradesh:39"
+        },
+        {
+          "fraction": 0.167985,
+          "id": "Uttar Pradesh:37"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:79"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99722,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.00278,
+          "id": "Madhya Pradesh:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231206": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231207": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231208": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999011,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.000989,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231209": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.601886,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.39708,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.001034,
+          "id": "Madhya Pradesh:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231211": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.993221,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.003455,
+          "id": "Madhya Pradesh:10"
+        },
+        {
+          "fraction": 0.002017,
+          "id": "Uttar Pradesh:52"
+        },
+        {
+          "fraction": 0.001159,
+          "id": "Madhya Pradesh:11"
+        },
+        {
+          "fraction": 0.000149,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231212": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99822,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.00178,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231213": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998547,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.001453,
+          "id": "Bihar:34"
+        },
+        {
+          "fraction": 0.0,
+          "id": "Jharkhand:13"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231215": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231216": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.806971,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.193029,
+          "id": "Uttar Pradesh:79"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231217": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231218": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231219": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99984,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.00016,
+          "id": "Madhya Pradesh:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231220": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231221": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231222": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986283,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.013717,
+          "id": "Madhya Pradesh:11"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231223": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.993641,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.005046,
+          "id": "Chhattisgarh:1"
+        },
+        {
+          "fraction": 0.001312,
+          "id": "Madhya Pradesh:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231224": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231225": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998647,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.001353,
+          "id": "Madhya Pradesh:11"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231226": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997608,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.002352,
+          "id": "Jharkhand:13"
+        },
+        {
+          "fraction": 4e-05,
+          "id": "Chhattisgarh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993279,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.006721,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980881,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.016571,
+          "id": "Uttar Pradesh:76"
+        },
+        {
+          "fraction": 0.002548,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.938632,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.060053,
+          "id": "Uttar Pradesh:52"
+        },
+        {
+          "fraction": 0.001315,
+          "id": "Uttar Pradesh:78"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231304": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994272,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.005728,
+          "id": "Uttar Pradesh:77"
+        },
+        {
+          "fraction": 0.0,
+          "id": "Uttar Pradesh:78"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231305": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996024,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.003964,
+          "id": "Uttar Pradesh:76"
+        },
+        {
+          "fraction": 1.2e-05,
+          "id": "Uttar Pradesh:77"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231306": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.971459,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.028541,
+          "id": "Uttar Pradesh:77"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231307": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:79"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231309": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.978816,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.021184,
+          "id": "Uttar Pradesh:80"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231311": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:79"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231312": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999375,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.000625,
+          "id": "Uttar Pradesh:78"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "231313": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.83977,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.16023,
+          "id": "Uttar Pradesh:78"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231314": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.839629,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.160371,
+          "id": "Uttar Pradesh:77"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "231501": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.948791,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.032484,
+          "id": "Uttar Pradesh:77"
+        },
+        {
+          "fraction": 0.018725,
+          "id": "Uttar Pradesh:78"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997793,
+          "id": "Uttar Pradesh:76"
+        },
+        {
+          "fraction": 0.002182,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 2.5e-05,
+          "id": "Uttar Pradesh:77"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "232102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.482971,
+          "id": "Uttar Pradesh:76"
+        },
+        {
+          "fraction": 0.31487,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.202159,
+          "id": "Uttar Pradesh:79"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232103": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.994797,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.002984,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.002218,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "232104": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.524704,
+          "id": "Uttar Pradesh:76"
+        },
+        {
+          "fraction": 0.474756,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.000541,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "232105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988355,
+          "id": "Uttar Pradesh:76"
+        },
+        {
+          "fraction": 0.011645,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232106": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998163,
+          "id": "Uttar Pradesh:76"
+        },
+        {
+          "fraction": 0.001837,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "232107": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99801,
+          "id": "Uttar Pradesh:76"
+        },
+        {
+          "fraction": 0.00199,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "232108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:76"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232109": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:76"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232110": {
+      "ambiguous": true,
+      "coverage": 1.00004,
+      "matches": [
+        {
+          "fraction": 0.985156,
+          "id": "Uttar Pradesh:76"
+        },
+        {
+          "fraction": 0.009535,
+          "id": "Bihar:33"
+        },
+        {
+          "fraction": 0.003737,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.000841,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.000771,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "232111": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995859,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.003548,
+          "id": "Uttar Pradesh:79"
+        },
+        {
+          "fraction": 0.000593,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "232114": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:76"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232118": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992851,
+          "id": "Uttar Pradesh:80"
+        },
+        {
+          "fraction": 0.007149,
+          "id": "Bihar:34"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232120": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:76"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232325": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.954851,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.034236,
+          "id": "Uttar Pradesh:72"
+        },
+        {
+          "fraction": 0.010913,
+          "id": "Bihar:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232326": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991318,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.008682,
+          "id": "Bihar:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232327": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980052,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.019948,
+          "id": "Bihar:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232328": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.5109,
+          "id": "Uttar Pradesh:72"
+        },
+        {
+          "fraction": 0.4891,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232329": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232330": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994847,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.005153,
+          "id": "Bihar:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232331": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990957,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.005636,
+          "id": "Bihar:33"
+        },
+        {
+          "fraction": 0.003407,
+          "id": "Uttar Pradesh:76"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "232332": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.884638,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.115362,
+          "id": "Uttar Pradesh:72"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232333": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.990981,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.009019,
+          "id": "Bihar:33"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232336": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232339": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998284,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.001716,
+          "id": "Uttar Pradesh:72"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "232340": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "232341": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.944675,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.055325,
+          "id": "Uttar Pradesh:72"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233221": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.949351,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.035252,
+          "id": "Uttar Pradesh:74"
+        },
+        {
+          "fraction": 0.007427,
+          "id": "Uttar Pradesh:69"
+        },
+        {
+          "fraction": 0.006529,
+          "id": "Uttar Pradesh:68"
+        },
+        {
+          "fraction": 0.001441,
+          "id": "Uttar Pradesh:76"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "233222": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996536,
+          "id": "Uttar Pradesh:72"
+        },
+        {
+          "fraction": 0.002212,
+          "id": "Uttar Pradesh:70"
+        },
+        {
+          "fraction": 0.001252,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "233223": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.830577,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.121547,
+          "id": "Uttar Pradesh:74"
+        },
+        {
+          "fraction": 0.047876,
+          "id": "Uttar Pradesh:76"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233224": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997924,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.002076,
+          "id": "Uttar Pradesh:76"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "233225": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992083,
+          "id": "Uttar Pradesh:72"
+        },
+        {
+          "fraction": 0.007917,
+          "id": "Uttar Pradesh:70"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233226": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.76202,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.225126,
+          "id": "Uttar Pradesh:72"
+        },
+        {
+          "fraction": 0.012854,
+          "id": "Uttar Pradesh:70"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233227": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.860955,
+          "id": "Uttar Pradesh:72"
+        },
+        {
+          "fraction": 0.139045,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233228": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.985016,
+          "id": "Uttar Pradesh:72"
+        },
+        {
+          "fraction": 0.014984,
+          "id": "Uttar Pradesh:70"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233229": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999954,
+          "id": "Uttar Pradesh:72"
+        },
+        {
+          "fraction": 4.6e-05,
+          "id": "Uttar Pradesh:70"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "233230": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.952863,
+          "id": "Uttar Pradesh:72"
+        },
+        {
+          "fraction": 0.046921,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.000216,
+          "id": "Uttar Pradesh:70"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "233231": {
+      "ambiguous": true,
+      "coverage": 0.999999,
+      "matches": [
+        {
+          "fraction": 0.987676,
+          "id": "Uttar Pradesh:72"
+        },
+        {
+          "fraction": 0.009028,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.003295,
+          "id": "Bihar:33"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "233232": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986214,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.013786,
+          "id": "Uttar Pradesh:76"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233233": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:72"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233234": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.788132,
+          "id": "Uttar Pradesh:72"
+        },
+        {
+          "fraction": 0.211868,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233300": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:72"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999955,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 4.5e-05,
+          "id": "Uttar Pradesh:76"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "233303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.507067,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.492933,
+          "id": "Uttar Pradesh:72"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233304": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998681,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.001319,
+          "id": "Uttar Pradesh:76"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "233305": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233306": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996236,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.003764,
+          "id": "Uttar Pradesh:76"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "233307": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.956338,
+          "id": "Uttar Pradesh:75"
+        },
+        {
+          "fraction": 0.043662,
+          "id": "Uttar Pradesh:69"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233310": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "233311": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Uttar Pradesh:75"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Bihar:33": {
+      "boundary_id": "in-pc-2024-reference:Bihar:33",
+      "name": "Buxar",
+      "number": 33,
+      "state": "Bihar"
+    },
+    "Bihar:34": {
+      "boundary_id": "in-pc-2024-reference:Bihar:34",
+      "name": "Sasaram",
+      "number": 34,
+      "state": "Bihar"
+    },
+    "Chhattisgarh:1": {
+      "boundary_id": "in-pc-2024-reference:Chhattisgarh:1",
+      "name": "Surguja",
+      "number": 1,
+      "state": "Chhattisgarh"
+    },
+    "Jharkhand:13": {
+      "boundary_id": "in-pc-2024-reference:Jharkhand:13",
+      "name": "Palamu",
+      "number": 13,
+      "state": "Jharkhand"
+    },
+    "Madhya Pradesh:10": {
+      "boundary_id": "in-pc-2024-reference:Madhya Pradesh:10",
+      "name": "Rewa",
+      "number": 10,
+      "state": "Madhya Pradesh"
+    },
+    "Madhya Pradesh:11": {
+      "boundary_id": "in-pc-2024-reference:Madhya Pradesh:11",
+      "name": "Sidhi",
+      "number": 11,
+      "state": "Madhya Pradesh"
+    },
+    "Uttar Pradesh:36": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:36",
+      "name": "Rae Bareli",
+      "number": 36,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:37": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:37",
+      "name": "Amethi",
+      "number": 37,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:38": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:38",
+      "name": "Sultanpur",
+      "number": 38,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:39": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:39",
+      "name": "Pratapgarh",
+      "number": 39,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:50": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:50",
+      "name": "Kaushambi",
+      "number": 50,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:51": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:51",
+      "name": "Phulpur",
+      "number": 51,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:52": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:52",
+      "name": "Allahabad",
+      "number": 52,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:68": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:68",
+      "name": "Lalganj",
+      "number": 68,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:69": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:69",
+      "name": "Azamgarh",
+      "number": 69,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:70": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:70",
+      "name": "Ghosi",
+      "number": 70,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:72": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:72",
+      "name": "Ballia",
+      "number": 72,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:73": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:73",
+      "name": "Jaunpur",
+      "number": 73,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:74": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:74",
+      "name": "Machhlishahr",
+      "number": 74,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:75": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:75",
+      "name": "Ghazipur",
+      "number": 75,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:76": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:76",
+      "name": "Chandauli",
+      "number": 76,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:77": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:77",
+      "name": "Varanasi",
+      "number": 77,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:78": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:78",
+      "name": "Bhadohi",
+      "number": 78,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:79": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:79",
+      "name": "Mirzapur",
+      "number": 79,
+      "state": "Uttar Pradesh"
+    },
+    "Uttar Pradesh:80": {
+      "boundary_id": "in-pc-2024-reference:Uttar Pradesh:80",
+      "name": "Robertsganj",
+      "number": 80,
+      "state": "Uttar Pradesh"
+    }
+  }
+}

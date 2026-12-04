@@ -1,0 +1,5632 @@
+{
+  "boundary_edition_id": "in-pc-2024-reference",
+  "independently_verified": false,
+  "pins": {
+    "171001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171003": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171009": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171010": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171011": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171013": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171014": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171015": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171018": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.957918,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.042082,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171019": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.925325,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.074675,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.967881,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.027843,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.004276,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "171103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171201": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171202": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171203": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171204": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171205": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171206": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98952,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.01048,
+          "id": "Uttarakhand:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171207": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994712,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.00393,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.001358,
+          "id": "Uttarakhand:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "171208": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996456,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.002116,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.001428,
+          "id": "Uttarakhand:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "171209": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991101,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.008899,
+          "id": "Uttarakhand:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171211": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171212": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171213": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.851146,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.148854,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171214": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999815,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.000185,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "171215": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171216": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99761,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.00239,
+          "id": "Uttarakhand:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "171217": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171218": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171219": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171220": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171221": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994436,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.005564,
+          "id": "Uttarakhand:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171222": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171223": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171224": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.788022,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.211978,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171225": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992278,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.007722,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171226": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "171301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981737,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.018263,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.926183,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.073817,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172021": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.792357,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.207643,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172022": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.877688,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.122312,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172024": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99933,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.00067,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "172025": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998764,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.001236,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "172026": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172027": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.944568,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.055432,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172028": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999999,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 1e-06,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "172029": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172030": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.588957,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.411043,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172031": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.872052,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.127948,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172032": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172033": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172034": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172105": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996763,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.003237,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "172106": {
+      "ambiguous": true,
+      "coverage": 0.999649,
+      "matches": [
+        {
+          "fraction": 0.995476,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.003629,
+          "id": "Uttarakhand:1"
+        },
+        {
+          "fraction": 0.000544,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "172107": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172109": {
+      "ambiguous": false,
+      "coverage": 0.989378,
+      "matches": [
+        {
+          "fraction": 0.989378,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172110": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172111": {
+      "ambiguous": true,
+      "coverage": 0.474224,
+      "matches": [
+        {
+          "fraction": 0.474224,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172113": {
+      "ambiguous": true,
+      "coverage": 0.920964,
+      "matches": [
+        {
+          "fraction": 0.920964,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172114": {
+      "ambiguous": true,
+      "coverage": 0.997092,
+      "matches": [
+        {
+          "fraction": 0.96527,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.031822,
+          "id": "Ladakh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172115": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.970025,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.029975,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172116": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172117": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172118": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "172201": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996567,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.003433,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "173021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173022": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173024": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995722,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.004278,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "173025": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986278,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.008957,
+          "id": "Uttarakhand:1"
+        },
+        {
+          "fraction": 0.004765,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "173026": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991017,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.008983,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173027": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.973031,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.026969,
+          "id": "Uttarakhand:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173029": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997627,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.002373,
+          "id": "Uttarakhand:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "173030": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986067,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.013933,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173031": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999946,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 5.4e-05,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "173032": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173033": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173201": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173202": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173204": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173205": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.989094,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.007502,
+          "id": "Punjab:6"
+        },
+        {
+          "fraction": 0.003404,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "173206": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173207": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173208": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173209": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173210": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173211": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173212": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173213": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173214": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173215": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173217": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173218": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173220": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.939979,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.060021,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173221": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173222": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173223": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173225": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173229": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173230": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173233": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981303,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.018697,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173234": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173235": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991673,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.008327,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173236": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "173237": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.988213,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.00788,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.003908,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "174001": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997348,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.002652,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "174002": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983092,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.016908,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.958525,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.041475,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174004": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174011": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.801766,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.198234,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174013": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.948657,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.051343,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174015": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.927233,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.072767,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174017": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174024": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174026": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.961135,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.038865,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174027": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174028": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99316,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.00684,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174029": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174030": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174031": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174032": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.920847,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.079153,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174033": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174034": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174035": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174036": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.979444,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.020556,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174037": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174101": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.993987,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.006013,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174102": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987933,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.012067,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.97004,
+          "id": "Himachal Pradesh:4"
+        },
+        {
+          "fraction": 0.02996,
+          "id": "Haryana:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991291,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.008709,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.964078,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.035922,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174302": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174303": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174304": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174305": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174306": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174307": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174308": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174309": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174310": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994791,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.004731,
+          "id": "Punjab:6"
+        },
+        {
+          "fraction": 0.000478,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "174311": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174312": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174314": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174315": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988689,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.011311,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174316": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174317": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996808,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.003192,
+          "id": "Punjab:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "174319": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.98869,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.01131,
+          "id": "Punjab:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174320": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174321": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174405": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174503": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.988773,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.006433,
+          "id": "Punjab:5"
+        },
+        {
+          "fraction": 0.004795,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "174505": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "174507": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.994958,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.005042,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175003": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.922639,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.077361,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175004": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996689,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.003311,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "175005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175008": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175009": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987932,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.012068,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175010": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995443,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.004557,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "175011": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995458,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.004542,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "175012": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175013": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.587398,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.412602,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175014": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992885,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.007115,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175015": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998198,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.001802,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "175016": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.975517,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.024445,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 3.8e-05,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "175017": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983077,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.013177,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.003746,
+          "id": "Himachal Pradesh:4"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "175018": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175019": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175020": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175024": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.733158,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.266842,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175025": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999769,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.000231,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "175026": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175027": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175028": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175029": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175030": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.975948,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.024052,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175031": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175032": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.941466,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.058534,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175033": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981365,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.018635,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175034": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.939005,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.060995,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175035": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175036": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175037": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996272,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.003728,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "175038": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175039": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175040": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.927958,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.072042,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175042": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980209,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.019791,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175045": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175046": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175047": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175048": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175049": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.980203,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.019797,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175050": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175051": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.970882,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.029118,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175052": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175075": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175103": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99831,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.00169,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "175104": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175105": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175121": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175123": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175124": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175125": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175126": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175128": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175129": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996956,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.003044,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "175130": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175131": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175132": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.969839,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.030126,
+          "id": "Ladakh:1"
+        },
+        {
+          "fraction": 3.5e-05,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "175133": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.958437,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.041563,
+          "id": "Ladakh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175134": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175136": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175138": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175139": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175140": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998919,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.001081,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "175141": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "175142": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.914056,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.081781,
+          "id": "Ladakh:1"
+        },
+        {
+          "fraction": 0.002214,
+          "id": "Jammu and Kashmir:4"
+        },
+        {
+          "fraction": 0.00195,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "175143": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176002": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176021": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996275,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.003725,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176022": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176023": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.757949,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.242051,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176025": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.560389,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.436124,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.003487,
+          "id": "Punjab:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176026": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.511773,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.488227,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176027": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.752494,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.247506,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176028": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176029": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.757131,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.242869,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176030": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176031": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988753,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.011247,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176032": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997383,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.002617,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176033": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999522,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.000478,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176036": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.956504,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.043496,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176037": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176038": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176039": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176040": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176041": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176042": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176043": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176044": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176045": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176047": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176048": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.962642,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.037358,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176049": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176051": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176052": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995922,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.004078,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176053": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.914315,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.085685,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176054": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176055": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176056": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176058": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995215,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.004785,
+          "id": "Punjab:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176059": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176060": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176061": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998916,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.001084,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176062": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176063": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176064": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176065": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176066": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.931941,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.068059,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176067": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176071": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176073": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176075": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176076": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176077": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992347,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.007653,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176081": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176082": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982163,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.017837,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176083": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176084": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176085": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176086": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176087": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176088": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995797,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.004203,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176089": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995769,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.002549,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.001682,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176090": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.94306,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.037788,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.019153,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176091": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.992123,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.007877,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176092": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176093": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176094": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176095": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176096": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176097": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176098": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.978154,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.021846,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176102": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176107": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176108": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987585,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.012415,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176109": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.907413,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.092587,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176110": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.969614,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.030386,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176111": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176115": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176125": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99443,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.00557,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176128": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.920609,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.079391,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176200": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.995633,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.004367,
+          "id": "Punjab:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176202": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176203": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176204": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176205": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176206": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998494,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.001506,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176207": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972092,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.027908,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176208": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176209": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176210": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999851,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.000149,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176211": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.983606,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.016394,
+          "id": "Punjab:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176214": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176215": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176216": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996531,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.003469,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176217": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176218": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999966,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 3.4e-05,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176225": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176301": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.860415,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.134085,
+          "id": "Jammu and Kashmir:4"
+        },
+        {
+          "fraction": 0.0055,
+          "id": "Punjab:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176302": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.977594,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.021476,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.00093,
+          "id": "Punjab:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176303": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.703075,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.296925,
+          "id": "Jammu and Kashmir:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176304": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176305": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176306": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176307": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.895821,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.104179,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176308": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.921917,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.078083,
+          "id": "Jammu and Kashmir:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176309": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99589,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.00411,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176310": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176311": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.781779,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.218221,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176312": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176313": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176314": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176315": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998016,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.001984,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176316": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.842866,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.156663,
+          "id": "Jammu and Kashmir:4"
+        },
+        {
+          "fraction": 0.000471,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176317": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176318": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974541,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.025459,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176319": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176320": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.779413,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.220587,
+          "id": "Jammu and Kashmir:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176321": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.991934,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.008066,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176323": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.878149,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.116761,
+          "id": "Jammu and Kashmir:4"
+        },
+        {
+          "fraction": 0.00509,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176324": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.970545,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.029455,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176325": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.767271,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.232729,
+          "id": "Jammu and Kashmir:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176326": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.987607,
+          "id": "Himachal Pradesh:2"
+        },
+        {
+          "fraction": 0.012393,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176330": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.972286,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.027714,
+          "id": "Jammu and Kashmir:4"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176401": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999303,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.000697,
+          "id": "Punjab:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176402": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997804,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.002196,
+          "id": "Punjab:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "176403": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.970054,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.01915,
+          "id": "Punjab:1"
+        },
+        {
+          "fraction": 0.010796,
+          "id": "Punjab:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176501": {
+      "ambiguous": true,
+      "coverage": 1.000001,
+      "matches": [
+        {
+          "fraction": 0.96705,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.018722,
+          "id": "Himachal Pradesh:1"
+        },
+        {
+          "fraction": 0.014229,
+          "id": "Punjab:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176502": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "176601": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.982073,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.017927,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177001": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177005": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177006": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177007": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177020": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177021": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177022": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177023": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177024": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.974258,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.025742,
+          "id": "Himachal Pradesh:2"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177025": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177026": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177027": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177028": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177029": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177031": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.996905,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.003095,
+          "id": "Punjab:6"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "177033": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.935065,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.064935,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177034": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177038": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177039": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177040": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177041": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177042": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177043": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986437,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.013563,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177044": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.986873,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.013127,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177045": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177048": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177101": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177103": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177104": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997748,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.002252,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "177105": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177106": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177107": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177108": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177109": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177110": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177111": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.999863,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.000137,
+          "id": "Punjab:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "177112": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177113": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177114": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.988852,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.011148,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177117": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.937664,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.062336,
+          "id": "Himachal Pradesh:1"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177118": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177119": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177201": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997451,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.002549,
+          "id": "Punjab:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "177202": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177203": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177204": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998305,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.001695,
+          "id": "Punjab:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "177205": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177206": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.997818,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.002182,
+          "id": "Punjab:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "177207": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99024,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.00976,
+          "id": "Punjab:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177208": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.998736,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.001264,
+          "id": "Punjab:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "177209": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.99754,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.00246,
+          "id": "Punjab:5"
+        }
+      ],
+      "possible_sliver": true
+    },
+    "177210": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177211": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177212": {
+      "ambiguous": true,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 0.981051,
+          "id": "Himachal Pradesh:3"
+        },
+        {
+          "fraction": 0.018949,
+          "id": "Punjab:5"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177213": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177219": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177220": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177301": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177401": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177501": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    },
+    "177601": {
+      "ambiguous": false,
+      "coverage": 1.0,
+      "matches": [
+        {
+          "fraction": 1.0,
+          "id": "Himachal Pradesh:3"
+        }
+      ],
+      "possible_sliver": false
+    }
+  },
+  "seats": {
+    "Haryana:1": {
+      "boundary_id": "in-pc-2024-reference:Haryana:1",
+      "name": "Ambala",
+      "number": 1,
+      "state": "Haryana"
+    },
+    "Himachal Pradesh:1": {
+      "boundary_id": "in-pc-2024-reference:Himachal Pradesh:1",
+      "name": "Kangra",
+      "number": 1,
+      "state": "Himachal Pradesh"
+    },
+    "Himachal Pradesh:2": {
+      "boundary_id": "in-pc-2024-reference:Himachal Pradesh:2",
+      "name": "Mandi",
+      "number": 2,
+      "state": "Himachal Pradesh"
+    },
+    "Himachal Pradesh:3": {
+      "boundary_id": "in-pc-2024-reference:Himachal Pradesh:3",
+      "name": "Hamirpur",
+      "number": 3,
+      "state": "Himachal Pradesh"
+    },
+    "Himachal Pradesh:4": {
+      "boundary_id": "in-pc-2024-reference:Himachal Pradesh:4",
+      "name": "Shimla",
+      "number": 4,
+      "state": "Himachal Pradesh"
+    },
+    "Jammu and Kashmir:4": {
+      "boundary_id": "in-pc-2024-reference:Jammu and Kashmir:4",
+      "name": "Udhampur",
+      "number": 4,
+      "state": "Jammu and Kashmir"
+    },
+    "Ladakh:1": {
+      "boundary_id": "in-pc-2024-reference:Ladakh:1",
+      "name": "Ladakh",
+      "number": 1,
+      "state": "Ladakh"
+    },
+    "Punjab:1": {
+      "boundary_id": "in-pc-2024-reference:Punjab:1",
+      "name": "Gurdaspur",
+      "number": 1,
+      "state": "Punjab"
+    },
+    "Punjab:5": {
+      "boundary_id": "in-pc-2024-reference:Punjab:5",
+      "name": "Hoshiarpur",
+      "number": 5,
+      "state": "Punjab"
+    },
+    "Punjab:6": {
+      "boundary_id": "in-pc-2024-reference:Punjab:6",
+      "name": "Anandpur Sahib",
+      "number": 6,
+      "state": "Punjab"
+    },
+    "Uttarakhand:1": {
+      "boundary_id": "in-pc-2024-reference:Uttarakhand:1",
+      "name": "Tehri Garhwal",
+      "number": 1,
+      "state": "Uttarakhand"
+    }
+  }
+}
