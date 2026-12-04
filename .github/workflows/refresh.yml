@@ -7,11 +7,14 @@ on:
         type: boolean
         default: false
   push:
-    branches: [main, v0.5-reliability]
+    branches: [main, v0.5-reliability, v0.5.1]
     paths:
       - 'collectors/**'
       - 'tests/**'
       - 'schemas/**'
+      - 'site/**'
+      - 'examples/**'
+      - 'requirements.txt'
       - '.github/workflows/refresh.yml'
   schedule:
     - cron: '23 3 * * 1'
@@ -32,7 +35,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install jsonschema==4.25.1
+      - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests
       - run: python collectors/official_roster.py
         if: github.event_name != 'push' && github.ref == 'refs/heads/main'
@@ -49,6 +52,9 @@ jobs:
       - run: python collectors/export_standards.py
       - run: python collectors/build_catalog.py
       - run: python collectors/export_standards.py
+      - run: python collectors/build_portal.py
+      - run: python examples/01_members.py
+      - run: node --check site/app.js
       - name: Save validation outputs
         if: always()
         uses: actions/upload-artifact@v4
@@ -65,7 +71,7 @@ jobs:
           set -euo pipefail
           git config user.name "sansad-data-bot"
           git config user.email "sansad-data-bot@users.noreply.github.com"
-          git add data/
+          git add data/ DATASETS.md site/
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Refresh public directory"
           # Never overwrite concurrent work or publish stale generated data.

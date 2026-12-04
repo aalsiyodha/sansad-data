@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: '43 4 * * 1'
   push:
-    branches: [main, v0.5-reliability]
+    branches: [main, v0.5-reliability, v0.5.1]
     paths:
       - '.github/workflows/external-questions.yml'
       - 'collectors/import_external_questions.py'
