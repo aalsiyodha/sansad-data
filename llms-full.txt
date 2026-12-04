@@ -1,0 +1,168 @@
+# Sansad Data — compact integration documentation
+
+Generated from repository documentation; no live data claims. Read the catalogue and quality files at your chosen revision.
+
+## File: llms.txt
+
+# Sansad Data
+
+> Independent open parliamentary data infrastructure for India. Static files, documented formats, weekly planned refreshes. Source-reported roster and pinned historical question metadata; not verified live membership or a live question feed.
+
+## Start
+- [README](https://github.com/aalsiyodha/sansad-data/blob/main/README.md): human overview and downloads.
+- [Agent instructions](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/AGENTS.md): safe integration and contributor rules.
+- [Integration guide](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/integration.md): task recipes, versioning, limitations.
+- [Full compact documentation](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/llms-full.txt): documentation only, no large datasets.
+
+## Data
+- [Catalogue](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/catalog.json): discover datasets, paths, sizes, checksums and availability.
+- [Member CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/members.csv): simple representative directory.
+- [Question manifest](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/external/knowmoreindia/questions/manifest.json): historical LS13–18 coverage and pins.
+- [Releases](https://github.com/aalsiyodha/sansad-data/releases): bulk formats; inspect assets and manifest.
+- [Quality](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/quality.json): verification caveats.
+- [Status](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/status.json): publication timestamps.
+- [Dictionary](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/data-dictionary.md): field meanings.
+- [Data model](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/data-model.md): relationships and IDs.
+
+## Optional
+- [Examples](https://github.com/aalsiyodha/sansad-data/tree/main/examples)
+- [Schemas](https://github.com/aalsiyodha/sansad-data/tree/main/schemas)
+- [Citation](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/CITATION.md)
+- [Licence](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/LICENSE-DATA.md)
+
+Main URLs are discovery references. Pin a common publication commit for reproducibility. No supported PIN lookup or verified question-to-person join; do not invent one.
+
+## File: AGENTS.md
+
+# Sansad Data — agent instructions
+
+## Start here
+Read README.md, llms.txt and docs/integration.md. For consuming data, read data/catalog.json and docs/data-dictionary.md before inspecting collectors. Use llms-full.txt if navigation is unavailable. Repository: https://github.com/aalsiyodha/sansad-data.
+
+## Consumer rules
+- Discover on main, resolve its commit SHA once, then fetch all related files at that revision. Prefer raw file downloads or published release assets; do not clone the large historical question corpus just to read the directory.
+- Select files marked published_snapshot in the catalogue; verify existence, format, checksums and schema. A registered source or planned feature is not a published dataset.
+- For directory apps use data/members.csv or the members array in data/members.json. For stable person relationships use people.json, membership-observations.json, parties.json and constituencies.json at the same revision. Use identifiers.csv only if available; inspect namespace and review_status.
+- Questions: use per-term CSVs or verify a release manifest before using Parquet or DuckDB. Source participant names are not canonical person IDs. Never join by name alone or claim verified MP-level attribution.
+- Read status.json and quality.json. Distinguish retrieval, source coverage, publication and verification; import date does not establish current membership. Missing records are not zero or proof of vacancies.
+- Preserve source labels, nulls, licence and attribution. No inferred personal information, rankings or unsupported PIN-to-MP mapping.
+
+## Contributor rules
+Keep existing IDs and paths compatible. Separate raw source collection, reconciliation, canonical promotion and validation. Never overwrite last good published data on failure. No force push, automatic fuzzy identity merge, or new paid infrastructure. Routine updates weekly. Do not copy personal contact fields into published snapshots.
+Run python -m pip install -r requirements.txt; python -m unittest discover -s tests; python collectors/build_all.py in a disposable checkout. Update docs/update-register.md with changes and evidence; distinguish committed, tested and live. Do not run live collectors merely to answer a consumer question.
+
+## Repository map
+data/ published snapshots, catalog and provenance; schemas/ validation contracts; examples/ runnable consumers; docs/ semantics and policies; collectors/ ingestion and exports; tests/ regression fixtures; .github/workflows/ automation. site/ is optional preview tooling, not an integration dependency.
+
+## File: docs/integration.md
+
+# Integrate Sansad Data
+
+No key, server, framework or repository clone is required. Read the catalogue first. Main is mutable discovery, not an immutable release. Obtain main's commit SHA (GitHub API commits/main or GitHub UI), then use https://raw.githubusercontent.com/aalsiyodha/sansad-data/<commit>/ followed by the catalogue path. Use the same SHA for all related files. For development branch review substitute the actual branch/commit; never assume unmerged files are on main.
+
+| Task | Read | Important limits |
+|---|---|---|
+| Find a representative, constituency or party | data/members.csv | Source-reported, not verified current; RS constituency blank |
+| Build person profiles | data/people.json | Provisional IDs; names not unique |
+| Join person, party and seat | data/membership-observations.json, people.json, parties.json, constituencies.json | Join person_id, party_id, constituency_id to id; same commit; constituency_id nullable |
+| External identifier lookup | data/identifiers.csv when catalogued | namespace + external_id, inspect review_status; historical identifiers may not be in current roster |
+| Question keyword search | per-term CSV or release questions.parquet | Subject metadata, not full text; use official document links |
+| Ministry trends | question CSV/Parquet/DuckDB | Duplicate source observations retained; report counting policy |
+| MP-level question attribution | Not supported reliably | names in members field are not verified IDs |
+| PIN-to-MP, voting, attendance, MPLADS | Not published unless catalogue explicitly establishes availability | Never guess or promise planned functionality |
+
+## Minimal pinned consumer
+```python
+import csv, io, json, urllib.request
+repo = "aalsiyodha/sansad-data"
+with urllib.request.urlopen("https://api.github.com/repos/"+repo+"/commits/main", timeout=20) as r:
+    sha = json.load(r)["sha"]
+base = "https://raw.githubusercontent.com/"+repo+"/"+sha+"/"
+with urllib.request.urlopen(base+"data/members.csv", timeout=20) as r:
+    rows = list(csv.DictReader(io.StringIO(r.read().decode("utf-8-sig"))))
+print(sha, len(rows))
+```
+For production handle rate limits, timeouts, cache the last good snapshot and check hashes. See examples/fetch_dataset.py for a fail-closed implementation.
+
+## Bulk
+Select the release actually published; verify manifest assets and SHA-256 before use. A release tag is not a source commit. Do not infer the tag from a hash or assume latest contains a particular file. Question source dates and import dates differ. Query Parquet locally with DuckDB; avoid transferring full archives to mobile clients. For full text follow supplied official PDF/DOC links where available.
+
+## Data semantics and licensing
+Read data-dictionary.md, data-model.md, status.md, ../CITATION.md and ../LICENSE-DATA.md. Code MIT; original data CC BY 4.0; upstream terms apply separately. Cite source and revision. No claim of certified standards compliance. Prefer local fixtures in tests. Do not interpret missing seats as vacancies or unsupported fields as facts.
+
+## File: docs/data-dictionary.md
+
+# Data dictionary
+
+## Member directory (members.csv / members.json members array)
+
+| Field | Type | Meaning |
+|---|---|---|
+| name | text | Source display name, may include honorifics |
+| house | text | LS = Lok Sabha; RS = Rajya Sabha |
+| state | text | Source state/UT or nomination label |
+| constituency | text | LS constituency; blank for RS (not applicable) |
+| party | text | Source party label/code, not necessarily full name |
+| source | URL | Official directory reference, not proof of verification |
+| official_namespace / official_id | optional text | Source-reported identifier when available |
+| member_category | optional text | Source-reported category |
+
+JSON wrapper: updated = import date; complete:false means completeness is not asserted. Party abbreviations are preserved as reported; BJP = Bharatiya Janata Party, INC = Indian National Congress. Other codes require evidence before expansion; parties.json lists source labels.
+
+## Lok Sabha questions (LS13–18 CSV, Parquet, DuckDB)
+
+| Column | Type | Meaning |
+|---|---|---|
+| lok_sabha | text | Lok Sabha term number |
+| session | text | Source session number within term |
+| type | text | STARRED (oral answer scheduled) or UNSTARRED (written answer) |
+| question_no | text | Source question number, not globally unique |
+| date | text | Source question date; parse explicitly |
+| ministry | text | Ministry named in source |
+| subject | text | Question subject, not full text |
+| members | text | Semicolon-separated source participant names |
+| pdf_url | URL/text | English official PDF link, when supplied |
+| pdf_url_hindi | URL/text | Hindi official PDF link, when supplied |
+| doc_url | URL/text | English document link, when supplied |
+| doc_url_hindi | URL/text | Hindi document link, when supplied |
+
+Composite source key: lok_sabha, session, type, question_no. Duplicates are retained. Blank links mean unavailable in source, not that a document does not exist. Link availability is not independently guaranteed. No verified person join.
+
+## Canonical files
+
+people: id, name, identity_status, identifiers, provenance. parties: id, label, status. constituencies: id, name, state, status. membership-observations: id, person_id, party_id, constituency_id (nullable), house, state, observed_on, term_start/end (nullable), status, provenance. Observed date is not term start. identifiers: person_id, namespace, external_id, review_status, evidence_url. See the JSON Schema and data-model.md. Null means unknown; blank CSV may mean unavailable or not applicable as described above.
+
+## File: docs/data-model.md
+
+# Data model
+
+Use members.csv for simple directory lookup; members.json is its source snapshot with metadata. people.json describes provisional people; membership-observations.json links people, parties and seats at an observed date. Parties and constituency IDs are source-label identifiers, not official codes. identifiers.csv records the namespace and review status of crosswalks. Source-specific snapshots are collected separately before canonical promotion. Standards projections under data/standards are alternative formats, not independent evidence.
+
+Question files retain upstream observations and duplicate keys. The question participant view splits source names; person IDs remain null until evidence supports reconciliation. Do not join by name alone.
+
+Popolo models people and memberships; DCAT describes datasets; PROV-O describes provenance; Frictionless packages tabular data. These exports are partial profiles, not certified conformance. Preserve existing paths and IDs. See developer-contract.md for full engineering policy.
+
+## File: docs/status.md
+
+# Data coverage and quality
+
+- [Roster source snapshot](../data/members.json) — the updated field is a source import date, not proof of current membership.
+- [Roster pipeline status](../data/status.json) — last attempted/successful/changed timestamps concern the published pipeline.
+- [Quality flags](../data/quality.json) — independent membership and official identity verification remain incomplete.
+- [Question manifest](../data/external/knowmoreindia/questions/manifest.json) — 393,513 pinned observations, LS13–18. Latest source date must be measured from the records, not inferred from import time.
+- [Actions](https://github.com/aalsiyodha/sansad-data/actions) — historical failures include rejected outdated Git pushes; latest successful validation does not prove live collection.
+- [Update register](update-register.md) — acceptance evidence and remaining work.
+
+Do not equate missing seats with vacancies, missing data with zero, or an import timestamp with source freshness. Official directories: https://sansad.in/ls/members and https://sansad.in/rs/members. Upstream question browsing: https://knowmoreindia.com/.
+
+## File: CITATION.md
+
+# Cite Sansad Data
+
+Cite Sansad Data, the specific Git commit or dataset release, the file name, access date and upstream source. Example: Sansad Data, Lok Sabha question metadata (LS13–18), release [tag], accessed [date]. Source: Know More India / Lok Sabha Secretariat (Digital Sansad), CC BY 4.0.
+
+For the roster, credit the source listed in the snapshot and distinguish import date from verification. See LICENSE-DATA.md. A DOI has not been assigned by this project.
+
+## File: LICENSE-DATA.md
+
+Original data contributions by Sansad Data contributors are licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Upstream materials retain their respective licences. Attribution: Sansad Data contributors, https://github.com/aalsiyodha/sansad-data. No endorsement implied.
