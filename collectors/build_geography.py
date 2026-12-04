@@ -37,6 +37,7 @@ def main():
         # Publish as approximate research geometry only, not a certified mapping.
         result["status"]="experimental_approximate"
         result["independently_verified"]=False
+        result["quality"]["single_candidate_complete"]=sum(not x["ambiguous"] for x in result["pins"].values())
         write_json(ROOT/"data/pincode-index.json",result)
         print(result["quality"])
 if __name__=="__main__":main()

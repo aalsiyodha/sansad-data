@@ -1,0 +1,37 @@
+name: Publish historical and independent activity datasets
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['collectors/build_history.py','collectors/import_activity.py','.github/workflows/additional-data.yml']
+  schedule:
+    - cron: '23 9 * * 1'
+permissions:
+  contents: write
+concurrency:
+  group: sansad-data-additional
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install jsonschema==4.25.1
+      - run: python -m collectors.build_history
+      - run: python -m collectors.import_activity
+        continue-on-error: true
+      - run: python collectors/build_catalog.py
+      - run: python collectors/validate_catalog.py
+      - run: python collectors/build_portal.py
+      - run: |
+          set -euo pipefail
+          git config user.name sansad-data-bot
+          git config user.email sansad-data-bot@users.noreply.github.com
+          git add data/historical-memberships.json data/external/odbl/ data/catalog.json DATASETS.md
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish historical terms and independent activity datasets"
+          git push origin HEAD:main

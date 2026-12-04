@@ -15,6 +15,7 @@ def build(root=ROOT):
     specs += [('standards-'+n,'standards/'+n+'.json','json','Sansad Data projection','See source terms') for n in ('popolo','membership-provenance','datapackage')]
     specs += [('standards-provenance','standards/provenance.jsonld','jsonld','Sansad Data projection','See source terms')]
     specs += [('member-profiles','member-profiles.json','json','Know More India; Digital Sansad portrait references','CC-BY-4.0 metadata; image rights separate'),('member-profiles-csv','member-profiles.csv','csv','Know More India; Digital Sansad portrait references','CC-BY-4.0 metadata; image rights separate'),('public-contacts','contacts.json','json','Digital Sansad public correspondence directory','See source terms')]
+    specs += [('historical-memberships','historical-memberships.json','json','Know More India reported Lok Sabha terms','CC-BY-4.0'),('activity-ls','external/odbl/activity-ls.csv','csv','Vonter; PRS India','ODbL-1.0'),('debates-ls18','external/odbl/debates-ls18.csv','csv','Vonter; PRS India','ODbL-1.0'),('mplads','external/odbl/mplads.csv','csv','Vonter; MPLADS portal','ODbL-1.0'),('committee-reports','committee-reports.json','json','Digital Sansad; Rajya Sabha Secretariat','See source terms')]
     entries=[]
     for id,rel,fmt,source,license in specs:
         p=data/rel

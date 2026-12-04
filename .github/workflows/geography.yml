@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: sansad-data-publication
+  group: sansad-data-geography
   cancel-in-progress: false
 jobs:
   build:

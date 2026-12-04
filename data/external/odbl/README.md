@@ -1,0 +1,3 @@
+# Independent ODbL datasets
+
+Source: Vonter / PRS India and MPLADS portal. Open Database License 1.0: https://opendatacommons.org/licenses/odbl/1-0/. Keep these tables separate from the CC BY canonical directory; the ODbL applies to these databases and their adaptations. See manifest for exact revisions. PRS does not report minister activity: source zero values for ministers are not observed activity. No canonical person joins or performance rankings are asserted. Credit https://prsindia.org/ and https://github.com/Vonter/india-representatives-activity and https://github.com/Vonter/india-mplads-works.
