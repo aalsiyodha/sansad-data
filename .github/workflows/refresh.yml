@@ -7,10 +7,11 @@ on:
         type: boolean
         default: false
   push:
-    branches: [main]
+    branches: [main, v0.5-reliability]
     paths:
       - 'collectors/**'
       - 'tests/**'
+      - 'schemas/**'
       - '.github/workflows/refresh.yml'
   schedule:
     - cron: '23 3 * * 1'
@@ -21,7 +22,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   refresh:
-    if: github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -37,12 +38,27 @@ jobs:
         if: github.event_name != 'push' && github.ref == 'refs/heads/main'
       - run: python collectors/reconcile_official.py
         if: github.event_name != 'push'
+      - run: python collectors/promote_roster.py
+        if: github.event_name != 'push'
       - run: python collectors/normalize.py
       - run: python collectors/validate_release.py
         env:
+          RECORD_REFRESH: ${{ github.event_name != 'push' }}
           REVIEWED_TRANSITION: ${{ inputs.reviewed_transition }}
       - run: python collectors/build_catalog.py
       - run: python collectors/export_standards.py
+      - run: python collectors/build_catalog.py
+      - run: python collectors/export_standards.py
+      - name: Save validation outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: roster-validation
+          path: |
+            data/quality.json
+            data/status.json
+            data/catalog.json
+          if-no-files-found: ignore
       - name: Publish validated snapshot
         if: github.event_name != 'push'
         run: |
