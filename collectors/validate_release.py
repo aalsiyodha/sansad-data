@@ -21,7 +21,7 @@ def main():
     obs=validate()
     # A source label is only an observation key, not a verified external person identifier.
     registry=read('identity-registry.json')
-    rows=[dict(person_id=v,namespace='rti-wiki-observation-key',external_id=k,review_status='provisional',evidence_url='https://righttoinformation.wiki/') for k,v in sorted(registry.items())]
+    rows=[dict(person_id=v,namespace=k.split('|',1)[0] if k.startswith('digital-sansad-') else 'rti-wiki-observation-key',external_id=k.split('|',1)[1] if k.startswith('digital-sansad-') else k,review_status='source_reported' if k.startswith('digital-sansad-') else 'provisional',evidence_url='https://sansad.in/' if k.startswith('digital-sansad-') else 'https://righttoinformation.wiki/') for k,v in sorted(registry.items())]
     with (ROOT/'data/identifiers.csv').open('w',encoding='utf-8',newline='') as f:
         w=csv.DictWriter(f,fieldnames=['person_id','namespace','external_id','review_status','evidence_url']);w.writeheader();w.writerows(rows)
     now=datetime.datetime.now(datetime.timezone.utc).isoformat()
