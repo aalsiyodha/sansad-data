@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sansad Data catalogue",
+  "type": "object",
+  "required": [
+    "catalog_version",
+    "datasets"
+  ],
+  "properties": {
+    "catalog_version": {
+      "type": "string"
+    },
+    "datasets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "path",
+          "format",
+          "status",
+          "records",
+          "source",
+          "license",
+          "schema_version"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^data/[A-Za-z0-9_./-]+$"
+          },
+          "format": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "published_snapshot",
+              "not_published"
+            ]
+          },
+          "records": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "source": {
+            "type": "string"
+          },
+          "license": {
+            "type": "string"
+          },
+          "schema_version": {
+            "type": "string"
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "const": "published_snapshot"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "bytes",
+                "sha256"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}
