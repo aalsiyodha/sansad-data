@@ -23,3 +23,6 @@ Open an issue with the affected record ID, official source and proposed correcti
 
 ## Developer access
 Start with [the developer contract](docs/developer-contract.md) and generated `data/catalog.json` (available after successful catalog build). Use a pinned commit for reproducibility. See `data/external/sources.json` for candidate sources; registration does not imply import. Data licences apply per collection.
+
+## v0.2 standards-first preview
+Weekly routine updates. Run `python collectors/build_catalog.py` and `python collectors/export_standards.py` after normalization. Outputs under `data/standards/` are provisional observations, not verified terms or certified standard conformance. See the developer contract for coverage and planned profiles.
