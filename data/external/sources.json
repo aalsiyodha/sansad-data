@@ -1,0 +1,56 @@
+{
+  "reviewed": "2026-12-04",
+  "sources": [
+    {
+      "repo": "knowmoreindia/parliament-questions-data",
+      "license": "CC-BY-4.0",
+      "status": "approved-pinned-metadata",
+      "attribution": "Know More India, Lok Sabha Secretariat (Digital Sansad)",
+      "question_blob_sha": {
+        "13": "75022305414397379fecff4f020f69d780d94cce",
+        "14": "b0638d3e905534519dc4ce1390f604ce48201b62",
+        "15": "6b9242c41622decc74ba939e6b0a2c1581e239f1",
+        "16": "8e1fde4f703cf335c6d7c45686e5a4929d3fb4de",
+        "17": "232d473f4c1457043dd067db3ce7285231fcfc8d",
+        "18": "8e80970c4f3bfe539ba6783f3d6f1c1c2d394432"
+      }
+    },
+    {
+      "repo": "Vonter/india-representatives-activity",
+      "license": "ODbL-1.0",
+      "status": "upstream-rights-review",
+      "attribution": "Vonter; PRS India",
+      "notes": "Keep independent ODbL collection; minister zero values are not observed activity."
+    },
+    {
+      "repo": "Vonter/india-mplads-works",
+      "license": "ODbL-1.0",
+      "status": "upstream-rights-review",
+      "attribution": "Vonter; MPLADS portal"
+    },
+    {
+      "repo": "indiavotes/proceedings-data",
+      "status": "permission-or-data-rights-review"
+    },
+    {
+      "repo": "indiavotes/parliamentwatch-data",
+      "status": "permission-or-data-rights-review"
+    },
+    {
+      "repo": "pranaykotas/parliamentwatch",
+      "status": "permission-or-data-rights-review"
+    },
+    {
+      "repo": "ForPublicOrg/rankyourpolitician",
+      "status": "permission-or-data-rights-review"
+    },
+    {
+      "repo": "in-rolls/mplads",
+      "status": "permission-or-data-rights-review"
+    },
+    {
+      "repo": "neta-gym/mp-transparency-tracker",
+      "status": "permission-or-data-rights-review"
+    }
+  ]
+}
