@@ -29,7 +29,7 @@ def main():
         seats=seats[seats.is_constituency==True].copy()
         if len(seats)!=543:raise ValueError("Expected 543 territorial seats")
         seats.to_parquet(p/"filtered.parquet")
-        result=build(p/"postal.parquet",p/"filtered.parquet",pick(post,["Pincode","pincode","PIN_CODE"]),pick(seats,["state","state_name","ST_NAME","ST_NAME_1","State_Name","state_ut"]),pick(seats,["pc_name","PC_NAME","PC_NAME_1","name","PC_Name"]),pick(seats,["pc_no","PC_NO","PC_No","number","pc_number"]),"2024-community-reference")
+        result=build(p/"postal.parquet",p/"filtered.parquet",pick(post,["Pincode","pincode","PIN_CODE"]),"state_ut_name","ls_seat_name","ls_seat_code","2024-community-reference")
         result["sources"]=sources;result["status"]="review_candidate";result["license"]="Derived geometry lookup: source-specific terms apply; electoral base CC BY-SA 2.5 India"
         result["quality"]={"pins":len(result["pins"]),"seats":len(result["seats"]),"unmatched":sum(not x["matches"] for x in result["pins"].values()),"ambiguous":sum(x["ambiguous"] for x in result["pins"].values())}
         write_json(ROOT/"review/pincode-index.json",result)

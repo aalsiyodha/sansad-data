@@ -19,8 +19,8 @@ def build(post,seats,pin,state,name,number,vintage="unspecified"):
     p["pin"]=p.pin.astype(str).str.strip()
     p=p[p.pin.str.fullmatch(r"[1-9][0-9]{5}")].dissolve(by="pin").reset_index()
     s=load(seats,[state,name,number]).rename(columns={state:"state",name:"name",number:"number"})
-    s=s[s.number.astype(str).str.fullmatch(r"[0-9]+")].copy()
-    s=s[s.number.astype(int).between(1,543)]
+    s=s[s.number.astype(str).str.fullmatch(r"[0-9]+(?:\\.0+)?")].copy()
+    s=s[s.number.astype(float).astype(int).between(1,543)]
     s["state"]=s.state.astype(str).map(normalize_state)
     s["id"]=s.state.astype(str)+":"+s.number.astype(int).astype(str)
     s["boundary_id"]=vintage+":"+s["id"]
