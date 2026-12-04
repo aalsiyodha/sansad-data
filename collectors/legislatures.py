@@ -18,3 +18,10 @@ def check_coverage(rows,cfg=None):
     return dict(counts)
 def boundary(edition_id):
     return next(x for x in config()["boundary_editions"] if x["id"]==edition_id)
+
+def active_term(house,cfg=None):
+    cfg=cfg or config()
+    ids={i["id"] for i in cfg["institutions"] if i["house"]==house}
+    terms=[t for t in cfg["terms"] if t["id"] in cfg["active_roster"] and t["institution_id"] in ids]
+    if len(terms)!=1:raise ValueError("Expected one active term")
+    return terms[0]

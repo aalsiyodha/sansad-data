@@ -4,8 +4,8 @@ try:
     from .common import fetch, state, canonical as canon, write_json, factual_rows, coverage
 except ImportError:
     from common import fetch, state, canonical as canon, write_json, factual_rows, coverage
-try: from .legislatures import roster_limits
-except ImportError: from legislatures import roster_limits
+try: from .legislatures import roster_limits, active_term
+except ImportError: from legislatures import roster_limits, active_term
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 ENDPOINTS={'LS':('https://sansad.in/api_ls/member',{'loksabha':18,'sitting':1}),'RS':('https://sansad.in/api_rs/member/sitting-members',{'mpFlag':1})}
 def val(row,*keys):
@@ -23,7 +23,9 @@ def shape(obj):
             except ValueError: pass
     raise ValueError('Unknown roster response envelope')
 def retrieve(house, loader=fetch):
-    base,params=ENDPOINTS[house]; result=[]; seen=set(); size=100
+    base,params=ENDPOINTS[house]; params=dict(params)
+    if house=='LS': params['loksabha']=active_term(house)['number']
+    result=[]; seen=set(); size=100
     first=None; expected=None; repeated_first=False
     for page in range(max(16, (roster_limits()[house][1]+size-1)//size+3)):
         url=base+'?'+urllib.parse.urlencode(dict(params,page=page,size=size))

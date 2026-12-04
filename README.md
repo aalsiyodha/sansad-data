@@ -16,6 +16,8 @@ Open CSV files in Excel or LibreOffice. For additional formats and datasets, see
 
 [Profile source (LS18)](data/external/knowmoreindia/members_ls18.csv) includes source-reported parliamentary terms, status and portrait URLs. Portrait rights are separate from metadata. Public correspondence and historical member enrichment are separate datasets under development; PIN geography is being built from postal and electoral boundaries. Check the catalogue for actual availability.
 
+See [portrait archive policy](docs/portraits.md) and [legislative versions](docs/legislative-versions.md). Licensed image archives, when published, are in [Releases](https://github.com/aalsiyodha/sansad-data/releases).
+
 ## What you should know
 
 The member directory is a source-reported snapshot, not a verified list of current MPs. The 540 Lok Sabha records do not establish that the remaining three seats are vacant. Rajya Sabha members represent states or union territories or are nominated; Lok Sabha-style constituency fields are not applicable. Question participants are source names, not verified links to our person IDs.

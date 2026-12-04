@@ -1,0 +1,34 @@
+name: Archive independently licensed portraits
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['collectors/archive_portraits.py','.github/workflows/portraits.yml']
+permissions:
+  contents: write
+concurrency:
+  group: portrait-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m collectors.archive_portraits
+      - uses: actions/upload-artifact@v4
+        with:
+          name: licensed-portraits
+          path: portrait-release/
+      - name: Publish content-addressed archive
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="portraits-$(sha256sum portrait-release/manifest.json | cut -c1-16)"
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          gh release create "$tag" --target "$GITHUB_SHA" --title "Licensed MP portraits $tag" --notes "Partial archive of independently licensed portraits. Per-file license, attribution and identity evidence in manifest.json. Not a complete MP portrait collection." --latest=false portrait-release/portraits.zip portrait-release/manifest.json
