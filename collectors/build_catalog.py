@@ -5,6 +5,15 @@ def build(root=ROOT):
     data=root/'data'
     specs=[('members','members.json','json','RTI Wiki; official directory links','See source terms'),('people','people.json','json','Sansad Data normalization','CC-BY-4.0 for original contributions'),('parties','parties.json','json','Sansad Data normalization','CC-BY-4.0 for original contributions'),('constituencies','constituencies.json','json','Sansad Data normalization','CC-BY-4.0 for original contributions'),('membership-observations','membership-observations.json','json','Sansad Data normalization','See source terms'),('kmi-members-ls18','external/knowmoreindia/members_ls18.csv','csv','Know More India; Digital Sansad','CC-BY-4.0')]
     specs += [(f'kmi-questions-ls{n}',f'external/knowmoreindia/questions/ls{n}.csv','csv','Know More India; Digital Sansad','CC-BY-4.0') for n in range(13,19)]
+    if (data/'members.json').exists():
+        roster_source=json.loads((data/'members.json').read_text())['source']
+    else: roster_source='Not collected'
+    specs=[(i,p,f,roster_source if i=='members' else s,l) for i,p,f,s,l in specs]
+    specs += [('members-csv','members.csv','csv',roster_source,'See source terms'),('identifiers','identifiers.csv','csv','Sansad Data crosswalk','See source terms'),('quality','quality.json','json','Sansad Data validation','See source terms'),('pincode-index','pincode-index.json','json','Boundary intersection; see embedded sources','See source terms')]
+    specs += [(n+'-jsonl',n+'.jsonl','jsonl','Sansad Data normalization','See source terms') for n in ('people','parties','constituencies','membership-observations')]
+    specs += [('standards-'+n,'standards/'+n+'.csv','csv','Sansad Data projection','See source terms') for n in ('persons','organizations','areas','posts','memberships','identifiers')]
+    specs += [('standards-'+n,'standards/'+n+'.json','json','Sansad Data projection','See source terms') for n in ('popolo','membership-provenance','datapackage')]
+    specs += [('standards-provenance','standards/provenance.jsonld','jsonld','Sansad Data projection','See source terms')]
     entries=[]
     for id,rel,fmt,source,license in specs:
         p=data/rel
@@ -15,12 +24,14 @@ def build(root=ROOT):
                 for chunk in iter(lambda:f.read(1024*1024),b''): h.update(chunk)
             if fmt=='csv':
                 with p.open(encoding='utf-8-sig',newline='') as f: count=sum(1 for _ in csv.DictReader(f))
+            elif fmt=='jsonl':
+                with p.open(encoding='utf-8') as f: count=sum(bool(line.strip()) for line in f)
             else:
                 obj=json.loads(p.read_text(encoding='utf-8'))
-                count=len(obj['members']) if id=='members' else len(obj)
+                count=len(obj['members']) if id=='members' else len(obj) if isinstance(obj,list) else len(obj['pins']) if id=='pincode-index' else None
             entry.update(status='published_snapshot',records=count,bytes=p.stat().st_size,sha256=h.hexdigest())
         entries.append(entry)
-    return dict(catalog_version='0.1',identity_status='provisional',datasets=entries)
+    return dict(catalog_version='0.2',identity_status='provisional',datasets=entries,roster_status=json.loads((data/'status.json').read_text()) if (data/'status.json').exists() else None,download_policy='Resolve relative paths against the same Git commit as this catalog; main is discovery only.')
 def main():
     p=ROOT/'data/catalog.json'
     tmp=p.with_suffix('.tmp')

@@ -2,7 +2,7 @@
 
 Open, independent and non-partisan parliamentary and electoral data for India. Built for developers, researchers, journalists and civic-tech projects.
 
-**Version:** v0.4 (development)
+**Version:** v0.5 (development)
 
 ## Available data
 
@@ -28,7 +28,9 @@ Pin a commit or release for reproducible analysis. Generated exports are availab
 
 ## How it works
 
-Official and supplementary sources → weekly collection → normalisation → identity reconciliation → validation → publication.
+Official and supplementary sources → isolated source snapshots → identity reconciliation → canonical promotion → normalisation → validation → publication.
+
+v0.5 adds guarded pagination, bounded retries, deterministic provisional IDs, evidence-aware membership validation and expanded catalogue/identifier exports. Existing published IDs are retained.
 
 Small datasets use JSON, CSV and JSONL. Bulk question exports are designed for compressed CSV, Parquet and DuckDB through GitHub Releases. Representative exports follow a Popolo-oriented model; catalogue and provenance use DCAT and PROV-O vocabularies. Full standards conformance remains under validation.
 
@@ -47,9 +49,11 @@ python collectors/normalize.py
 python collectors/validate_release.py
 python collectors/build_catalog.py
 python collectors/export_standards.py
+python collectors/build_catalog.py
+python collectors/export_standards.py
 ```
 
-For live roster collection, run `python collectors/official_roster.py` and `python collectors/reconcile_official.py` before normalisation. For bulk questions, run `python collectors/import_external_questions.py` separately.
+For live roster collection, run `python collectors/official_roster.py`, `python collectors/reconcile_official.py`, and `python collectors/promote_roster.py` before normalisation. The supplementary RTI Wiki collector only writes its own source snapshot. For bulk questions, run `python collectors/import_external_questions.py` separately.
 
 ## Sources and licence
 

@@ -62,7 +62,11 @@
         "format": "date"
       },
       "status": {
-        "const": "reported_current_unverified"
+        "enum": [
+          "reported_current_unverified",
+          "verified_current",
+          "historical"
+        ]
       },
       "provenance": {
         "type": "object",
@@ -70,9 +74,77 @@
           "source",
           "imported_on",
           "official_directory"
-        ]
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "imported_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "official_directory": {
+            "type": "string"
+          },
+          "retrieved_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "verification_url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reported_notification_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reported_expiration_date": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "member_category": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "verification_evidence": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
       }
     },
-    "additionalProperties": false
+    "additionalProperties": false,
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "status": {
+              "const": "verified_current"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "provenance": {
+              "required": [
+                "verification_evidence"
+              ]
+            }
+          }
+        }
+      }
+    ]
   }
 }

@@ -1,6 +1,10 @@
 """Publication gates for roster observations, retaining previous committed snapshot on failure."""
 import json, pathlib, os, datetime, hashlib, csv, subprocess
 from jsonschema import Draft202012Validator, FormatChecker
+try:
+    from .common import write_json,write_csv
+except ImportError:
+    from common import write_json,write_csv
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 def read(name): return json.loads((ROOT/'data'/name).read_text())
 def validate():
@@ -22,13 +26,13 @@ def main():
     # A source label is only an observation key, not a verified external person identifier.
     registry=read('identity-registry.json')
     rows=[dict(person_id=v,namespace=k.split('|',1)[0] if k.startswith('digital-sansad-') else 'rti-wiki-observation-key',external_id=k.split('|',1)[1] if k.startswith('digital-sansad-') else k,review_status='source_reported' if k.startswith('digital-sansad-') else 'provisional',evidence_url='https://sansad.in/' if k.startswith('digital-sansad-') else 'https://righttoinformation.wiki/') for k,v in sorted(registry.items())]
-    with (ROOT/'data/identifiers.csv').open('w',encoding='utf-8',newline='') as f:
-        w=csv.DictWriter(f,fieldnames=['person_id','namespace','external_id','review_status','evidence_url']);w.writeheader();w.writerows(rows)
+    write_csv(ROOT/'data/identifiers.csv',rows,['person_id','namespace','external_id','review_status','evidence_url'])
+    if os.getenv('RECORD_REFRESH')!='true': return
     now=datetime.datetime.now(datetime.timezone.utc).isoformat()
     payload=sorted((r['person_id'],r['party_id'],r['constituency_id'] or '',r['house'],r['state']) for r in obs)
-    digest=hashlib.sha256(json.dumps(payload).encode()).hexdigest()
+    digest=hashlib.sha256(json.dumps(read('members.json')['members'],sort_keys=True).encode()).hexdigest()
     path=ROOT/'data/status.json'
     old=json.loads(path.read_text()) if path.exists() else {}
     status=dict(last_attempted=now,last_success=now,last_change=old.get('last_change',now) if old.get('digest')==digest else now,digest=digest,records=len(obs),previous_good_commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),scope='roster; success recorded only on published validated commit')
-    path.write_text(json.dumps(status,indent=2)+'\n')
+    write_json(path,status)
 if __name__=='__main__': main()

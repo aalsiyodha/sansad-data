@@ -19,7 +19,7 @@ def normalize(snapshot,registry):
     people={}; parties={}; observations=[]; seats={}
     for row,key in zip(rows,keys):
         if any(not isinstance(row[k],str) or not row[k].strip() for k in ("name","state","party","house")): raise ValueError("Missing required field")
-        if key not in registry: registry[key]=uid("person",key) if row.get("official_id") else "person:"+str(uuid.uuid4())
+        if key not in registry: registry[key]=uid("person",key) if row.get("official_id") else uid("person", "provisional|"+key)
         person=registry[key]
         if person in people: raise ValueError("Conflicting simultaneous identity assignments")
         party=uid("party-label",canonical(row["party"]))
@@ -32,13 +32,15 @@ def normalize(snapshot,registry):
         provenance={"source":snapshot["source"],"imported_on":stamp,"official_directory":row["source"],"retrieved_url":row.get("retrieved_url"),"verification_url":row["source"],"reported_notification_date":row.get("reported_notification_date"),"reported_expiration_date":row.get("reported_expiration_date"),"member_category":row.get("member_category")}
         people[person]={"id":person,"name":row["name"],"identity_status":"provisional","identifiers":[{"scheme":row["official_namespace"],"identifier":row["official_id"]}] if row.get("official_id") else [],"provenance":provenance}
         observations.append({"id":uid("observation",person+"|"+stamp),"person_id":person,"party_id":party,"constituency_id":seat,"house":row["house"],"state":row["state"],"observed_on":stamp,"term_start":None,"term_end":None,"status":"reported_current_unverified","provenance":provenance})
-    quality={"imported_on":stamp,"records":len(rows),"by_house":dict(counts),"provisional_person_ids":len(people),"official_person_ids_verified":0,"missing_ls_constituency":sum(r["house"]=="LS" and not r.get("constituency") for r in rows),"membership_independently_verified":False,"identity_crosswalk_complete":False,"geography_complete":False,"notes":["Observation date is not term start.","Names are not globally unique; no automated cross-house merges.","Party and seat label IDs are not official identifiers."]}
+    quality={"imported_on":stamp,"records":len(rows),"by_house":dict(counts),"provisional_person_ids":len(people),"official_person_ids_verified":0,"official_ids_source_reported":sum(bool(r.get("official_id")) for r in rows),"source":snapshot["source"],"missing_ls_constituency":sum(r["house"]=="LS" and not r.get("constituency") for r in rows),"membership_independently_verified":False,"identity_crosswalk_complete":False,"geography_complete":False,"notes":["Observation date is not term start.","Names are not globally unique; no automated cross-house merges.","Party and seat label IDs are not official identifiers."]}
     return {"people":list(people.values()),"parties":list(parties.values()),"constituencies":list(seats.values()),"membership-observations":observations,"quality":quality,"identity-registry":registry}
 def write(path,obj):
     tmp=path.with_suffix(path.suffix+".tmp")
     tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2,sort_keys=True)+"\n",encoding="utf-8");tmp.replace(path)
 def main():
-    data=ROOT/"data"; snapshot=json.loads((data/"members.json").read_text(encoding="utf-8"))
+    import argparse
+    parser=argparse.ArgumentParser(); parser.add_argument("--data",type=pathlib.Path,default=ROOT/"data"); args=parser.parse_args()
+    data=args.data; snapshot=json.loads((data/"members.json").read_text(encoding="utf-8"))
     reg=data/"identity-registry.json"
     registry=json.loads(reg.read_text()) if reg.exists() else {}
     tables=normalize(snapshot,registry)
