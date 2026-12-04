@@ -1,0 +1,24 @@
+name: Build PIN geography review
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['collectors/build_geography.py','collectors/geo_sources.json','collectors/spatial_mapping.py','.github/workflows/geography.yml']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install geopandas==1.1.1 pyarrow==21.0.0
+      - run: python -m collectors.build_geography
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pincode-review
+          path: review/
+          if-no-files-found: error
