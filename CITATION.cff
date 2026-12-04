@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the specific dataset revision and upstream source as described in CITATION.md."
+title: Sansad Data
+authors:
+  - name: Sansad Data contributors
+repository-code: "https://github.com/aalsiyodha/sansad-data"
+type: software
+license: MIT
