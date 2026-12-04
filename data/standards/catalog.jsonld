@@ -11,7 +11,7 @@
       "@type": "dcat:Dataset",
       "dcat:distribution": {
         "@type": "dcat:Distribution",
-        "dcat:byteSize": 175339,
+        "dcat:byteSize": 250797,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/members.json"
         }
@@ -24,7 +24,7 @@
       "@type": "dcat:Dataset",
       "dcat:distribution": {
         "@type": "dcat:Distribution",
-        "dcat:byteSize": 317761,
+        "dcat:byteSize": 438517,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/people.json"
         }
@@ -63,7 +63,7 @@
       "@type": "dcat:Dataset",
       "dcat:distribution": {
         "@type": "dcat:Distribution",
-        "dcat:byteSize": 527260,
+        "dcat:byteSize": 648016,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/membership-observations.json"
         }

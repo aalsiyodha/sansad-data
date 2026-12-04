@@ -11,8 +11,8 @@
       "schema_version": "0.1",
       "status": "published_snapshot",
       "records": 781,
-      "bytes": 175339,
-      "sha256": "33b3f99432e804053892d6b8bdb1dc5be597bc942ad1f12d614a8587fcb4b071"
+      "bytes": 250797,
+      "sha256": "c7daf80d39c314b8133f880e9f6c129fefc8747612ebcf3224caa23062d95f20"
     },
     {
       "id": "people",
@@ -23,8 +23,8 @@
       "schema_version": "0.1",
       "status": "published_snapshot",
       "records": 781,
-      "bytes": 317761,
-      "sha256": "9d425fb8e4cf1ac50b5165dff0ac8eefc540036ab89c365198ababec05d32aad"
+      "bytes": 438517,
+      "sha256": "5c4b8c59eb5897f1b9eed3d3586d090defb27858a7e1684746d98a798bd7f985"
     },
     {
       "id": "parties",
@@ -59,8 +59,8 @@
       "schema_version": "0.1",
       "status": "published_snapshot",
       "records": 781,
-      "bytes": 527260,
-      "sha256": "11fa9ca042510c4292d0bc5fe38f0642ef4b736b9d7f6403f94f4304a63f7383"
+      "bytes": 648016,
+      "sha256": "9124d302446207a85e51083bb0ebf57b7cba7781638b545c98d0298b65eec551"
     },
     {
       "id": "kmi-members-ls18",
