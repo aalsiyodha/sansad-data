@@ -17,7 +17,7 @@ def normalize(snapshot,registry):
     people={}; parties={}; observations=[]; seats={}
     for row,key in zip(rows,keys):
         if any(not isinstance(row[k],str) or not row[k].strip() for k in ("name","state","party","house")): raise ValueError("Missing required field")
-        registry.setdefault(key,uid("person",key))
+        if key not in registry: registry[key]="person:"+str(uuid.uuid4())
         person=registry[key]
         if person in people: raise ValueError("Conflicting simultaneous identity assignments")
         party=uid("party-label",canonical(row["party"]))
@@ -27,7 +27,7 @@ def normalize(snapshot,registry):
             seat=uid("seat-label",canonical(row["state"])+"|"+canonical(row["constituency"]))
             if seat in seats: raise ValueError("Multiple observed representatives for one seat")
             seats[seat]={"id":seat,"name":row["constituency"],"state":row["state"],"status":"provisional_not_eci_id"}
-        provenance={"source":snapshot["source"],"imported_on":stamp,"official_directory":row["source"]}
+        provenance={"source":snapshot["source"],"imported_on":stamp,"official_directory":row["source"],"retrieved_url":row.get("retrieved_url"),"verification_url":row["source"]}
         people[person]={"id":person,"name":row["name"],"identity_status":"provisional","identifiers":[],"provenance":provenance}
         observations.append({"id":uid("observation",person+"|"+stamp),"person_id":person,"party_id":party,"constituency_id":seat,"house":row["house"],"state":row["state"],"observed_on":stamp,"term_start":None,"term_end":None,"status":"reported_current_unverified","provenance":provenance})
     quality={"imported_on":stamp,"records":len(rows),"by_house":dict(counts),"provisional_person_ids":len(people),"official_person_ids_verified":0,"missing_ls_constituency":sum(r["house"]=="LS" and not r.get("constituency") for r in rows),"membership_independently_verified":False,"identity_crosswalk_complete":False,"geography_complete":False,"notes":["Observation date is not term start.","Names are not globally unique; no automated cross-house merges.","Party and seat label IDs are not official identifiers."]}
