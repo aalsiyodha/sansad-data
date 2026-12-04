@@ -6,7 +6,7 @@
       "id": "members",
       "path": "data/members.json",
       "format": "json",
-      "source": "RTI Wiki — righttoinformation.wiki (CC BY 4.0); import date, not independent membership verification",
+      "source": "RTI Wiki \u2014 righttoinformation.wiki (CC BY 4.0); import date, not independent membership verification",
       "license": "See source terms",
       "schema_version": "0.1",
       "status": "published_snapshot",
@@ -150,7 +150,7 @@
       "id": "members-csv",
       "path": "data/members.csv",
       "format": "csv",
-      "source": "RTI Wiki — righttoinformation.wiki (CC BY 4.0); import date, not independent membership verification",
+      "source": "RTI Wiki \u2014 righttoinformation.wiki (CC BY 4.0); import date, not independent membership verification",
       "license": "See source terms",
       "schema_version": "0.1",
       "status": "published_snapshot",
@@ -497,6 +497,56 @@
       "records": 14,
       "bytes": 2170,
       "sha256": "a22238a4c457540ceaff071ea3ae41237e724e29068c353889c4939aa6704596"
+    },
+    {
+      "id": "interop-directory",
+      "path": "data/interop/directory.json",
+      "format": "json",
+      "source": "Sansad Data provisional source crosswalk",
+      "license": "See source terms",
+      "schema_version": "0.1",
+      "status": "not_published",
+      "records": null
+    },
+    {
+      "id": "person-crosswalk",
+      "path": "data/interop/person-crosswalk.json",
+      "format": "json",
+      "source": "Sansad Data provisional source crosswalk",
+      "license": "See source terms",
+      "schema_version": "0.1",
+      "status": "not_published",
+      "records": null
+    },
+    {
+      "id": "seat-crosswalk",
+      "path": "data/interop/seat-crosswalk.json",
+      "format": "json",
+      "source": "Sansad Data provisional source crosswalk",
+      "license": "See source terms",
+      "schema_version": "0.1",
+      "status": "not_published",
+      "records": null
+    },
+    {
+      "id": "unresolved-profiles",
+      "path": "data/interop/unresolved-profiles.json",
+      "format": "json",
+      "source": "Sansad Data provisional source crosswalk",
+      "license": "See source terms",
+      "schema_version": "0.1",
+      "status": "not_published",
+      "records": null
+    },
+    {
+      "id": "interop-quality",
+      "path": "data/interop/quality.json",
+      "format": "json",
+      "source": "Sansad Data provisional source crosswalk",
+      "license": "See source terms",
+      "schema_version": "0.1",
+      "status": "not_published",
+      "records": null
     }
   ],
   "roster_status": {
