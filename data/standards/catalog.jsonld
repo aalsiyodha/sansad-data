@@ -14,9 +14,11 @@
         "dcat:byteSize": 250797,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/members.json"
-        }
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: c7daf80d39c314b8133f880e9f6c129fefc8747612ebcf3224caa23062d95f20"
       },
-      "dct:source": "RTI Wiki; official directory links",
+      "dct:source": "RTI Wiki — righttoinformation.wiki (CC BY 4.0); import date, not independent membership verification",
       "dct:title": "members"
     },
     {
@@ -27,7 +29,9 @@
         "dcat:byteSize": 438517,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/people.json"
-        }
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 5c4b8c59eb5897f1b9eed3d3586d090defb27858a7e1684746d98a798bd7f985"
       },
       "dct:source": "Sansad Data normalization",
       "dct:title": "people"
@@ -40,7 +44,9 @@
         "dcat:byteSize": 7692,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/parties.json"
-        }
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: c7df37c188eff91dee21ddf96cf8d23d6d3c4a4ba1e18be6e72fbf129a6e4710"
       },
       "dct:source": "Sansad Data normalization",
       "dct:title": "parties"
@@ -53,7 +59,9 @@
         "dcat:byteSize": 86774,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/constituencies.json"
-        }
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: afd7874290508cdc080940f87ca13fc3809c9f2e89e51c801c9efbe74b24e359"
       },
       "dct:source": "Sansad Data normalization",
       "dct:title": "constituencies"
@@ -66,7 +74,9 @@
         "dcat:byteSize": 648016,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/membership-observations.json"
-        }
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 9124d302446207a85e51083bb0ebf57b7cba7781638b545c98d0298b65eec551"
       },
       "dct:source": "Sansad Data normalization",
       "dct:title": "membership-observations"
@@ -79,7 +89,9 @@
         "dcat:byteSize": 157152,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/external/knowmoreindia/members_ls18.csv"
-        }
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: b8a23376d7dbcd9c8a7bc8ecdd1cf2662f77d78bc364be688de0da2739fb2f2c"
       },
       "dct:source": "Know More India; Digital Sansad",
       "dct:title": "kmi-members-ls18"
@@ -92,7 +104,9 @@
         "dcat:byteSize": 8364014,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/external/knowmoreindia/questions/ls13.csv"
-        }
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: e710277642377be6687c27b460afb5838c8aff3c4da5079068db7e4c62a178e6"
       },
       "dct:source": "Know More India; Digital Sansad",
       "dct:title": "kmi-questions-ls13"
@@ -105,7 +119,9 @@
         "dcat:byteSize": 8118670,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/external/knowmoreindia/questions/ls14.csv"
-        }
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: c0d3fad81f9d9eca740fb3f8829a5f6b4c8eb053d318a2e75a838e59a304276a"
       },
       "dct:source": "Know More India; Digital Sansad",
       "dct:title": "kmi-questions-ls14"
@@ -118,7 +134,9 @@
         "dcat:byteSize": 10750722,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/external/knowmoreindia/questions/ls15.csv"
-        }
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: d09a992d0338d82884668bdafcd092d145c24c69b44097afb62dc00d9ea45159"
       },
       "dct:source": "Know More India; Digital Sansad",
       "dct:title": "kmi-questions-ls15"
@@ -131,7 +149,9 @@
         "dcat:byteSize": 25163857,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/external/knowmoreindia/questions/ls16.csv"
-        }
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 6d988686feba82166bc2886eda2de501478e623626607b3e6957887f9de412cd"
       },
       "dct:source": "Know More India; Digital Sansad",
       "dct:title": "kmi-questions-ls16"
@@ -144,7 +164,9 @@
         "dcat:byteSize": 22932744,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/external/knowmoreindia/questions/ls17.csv"
-        }
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 9c9f6869bedc0d069bac6bc52ce1f2f3b64537b59d879f7f85fb1345ffbed9fe"
       },
       "dct:source": "Know More India; Digital Sansad",
       "dct:title": "kmi-questions-ls17"
@@ -157,10 +179,1497 @@
         "dcat:byteSize": 17133742,
         "dcat:downloadURL": {
           "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/external/knowmoreindia/questions/ls18.csv"
-        }
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: c9b92d0bb76794fa7369740b25b42856110d7e3521a815fce15382cf59ea6ab0"
       },
       "dct:source": "Know More India; Digital Sansad",
       "dct:title": "kmi-questions-ls18"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#members-csv",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 61169,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/members.csv"
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: c1670c1294fa78f047c7241ec599f14c4207af2c25966e80841bc9087e2ebc8f"
+      },
+      "dct:source": "RTI Wiki — righttoinformation.wiki (CC BY 4.0); import date, not independent membership verification",
+      "dct:title": "members-csv"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#identifiers",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 118656,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/identifiers.csv"
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: e06c0da74b094bf439f34d0bde2f576801d91ba7c19205f4d557aeb9ca62137c"
+      },
+      "dct:source": "Sansad Data crosswalk",
+      "dct:title": "identifiers"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#quality",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 514,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/quality.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 6db24ee42cc69a4bff5a77b3483653422a15d19ebb113466ef0fa322a00db70b"
+      },
+      "dct:source": "Sansad Data validation",
+      "dct:title": "quality"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-index",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 5282632,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/pincode-index.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: acee35280a32a865dd26f5b266cec7009512c73b4ec456e066326478e16ccbbb"
+      },
+      "dct:source": "Boundary intersection; see embedded sources",
+      "dct:title": "pincode-index"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#people-jsonl",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 389311,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/people.jsonl"
+        },
+        "dcat:mediaType": "application/x-ndjson",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: f0cc645c2146f86ce2cc7481fed9e047fb38b6a412d62cc06d3c4a5abe6d085c"
+      },
+      "dct:source": "Sansad Data normalization",
+      "dct:title": "people-jsonl"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#parties-jsonl",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 6587,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/parties.jsonl"
+        },
+        "dcat:mediaType": "application/x-ndjson",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: abf0533101f86367b879cddefed7f97efded78eac5635ad868bcd58544924275"
+      },
+      "dct:source": "Sansad Data normalization",
+      "dct:title": "parties-jsonl"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#constituencies-jsonl",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 74351,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/constituencies.jsonl"
+        },
+        "dcat:mediaType": "application/x-ndjson",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 7f04675ae425e3af19e21aeae11bb60ebdb92080075d62deb65ce30ce143b92a"
+      },
+      "dct:source": "Sansad Data normalization",
+      "dct:title": "constituencies-jsonl"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#membership-observations-jsonl",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 580066,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/membership-observations.jsonl"
+        },
+        "dcat:mediaType": "application/x-ndjson",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 344a067793c8469dc7062784b4659332d5cd99d797d5d7e0f58d55bab23865e4"
+      },
+      "dct:source": "Sansad Data normalization",
+      "dct:title": "membership-observations-jsonl"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#standards-persons",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 53008,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/persons.csv"
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 19c18f11b8c7a22d4ff8f9a4d82d6975fa4fa02bddadb23cf62cf67995a924b1"
+      },
+      "dct:source": "Sansad Data projection",
+      "dct:title": "standards-persons"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#standards-organizations",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 3661,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/organizations.csv"
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 74e41fd91b9080dd5b0930977a67e63709d16abc593c916437f386b86aa583d0"
+      },
+      "dct:source": "Sansad Data projection",
+      "dct:title": "standards-organizations"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#standards-areas",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 46320,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/areas.csv"
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 93cf3e304718bf09dcad0090045fa452847e02ef06aee4b5684006eac6fb4bc1"
+      },
+      "dct:source": "Sansad Data projection",
+      "dct:title": "standards-areas"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#standards-posts",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 76575,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/posts.csv"
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 1dfb19d3b7879711c4ebaffc409d5b827031cb96b60943098675b81d5a3a1a41"
+      },
+      "dct:source": "Sansad Data projection",
+      "dct:title": "standards-posts"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#standards-memberships",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 125748,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/memberships.csv"
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: ec82a0de52daca0df8e713ffee671c8f3a2f20d25a479ef3c2e18a05d9192d22"
+      },
+      "dct:source": "Sansad Data projection",
+      "dct:title": "standards-memberships"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#standards-popolo",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 542437,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/popolo.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 6869da8a885bc2d76dc6fc519771b23b3b8199e06672161d6479178511e6db9f"
+      },
+      "dct:source": "Sansad Data projection",
+      "dct:title": "standards-popolo"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#standards-membership-provenance",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 484705,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/membership-provenance.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 062bb0f637cf8cff1da5b7c5ac263e96c25715c53e9aa19ae709aa47aaaafaca"
+      },
+      "dct:source": "Sansad Data projection",
+      "dct:title": "standards-membership-provenance"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#standards-datapackage",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 2532,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/datapackage.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 7c6afcb65fb1a89736bd51555f8a4ab29ee845505505ffad567aa0ecd2038559"
+      },
+      "dct:source": "Sansad Data projection",
+      "dct:title": "standards-datapackage"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#standards-provenance",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 310961,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/provenance.jsonld"
+        },
+        "dcat:mediaType": "application/ld+json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: badc65f3095eb3d29a188aa880c67398f9451d3fc6ae4047a1204b97db850623"
+      },
+      "dct:source": "Sansad Data projection",
+      "dct:title": "standards-provenance"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#member-profiles",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 437768,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/member-profiles.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: f57eb10d8c90df5461c8f156d693290a1dc0e8d998d9d09ac449185b0a41f3b2"
+      },
+      "dct:source": "Know More India; Digital Sansad portrait references",
+      "dct:title": "member-profiles"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#member-profiles-csv",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 210811,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/member-profiles.csv"
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: e9e5c0da19b88d8e1654648d15eac8fa20ceb1bd9d211bc88c0b8bf0dedd0569"
+      },
+      "dct:source": "Know More India; Digital Sansad portrait references",
+      "dct:title": "member-profiles-csv"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#historical-memberships",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 442440,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/historical-memberships.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 9b300354505841d8b65b0e994b48223cc251a9a73ea921a258dbd644083ad2ab"
+      },
+      "dct:source": "Know More India reported Lok Sabha terms",
+      "dct:title": "historical-memberships"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#legislative-model",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 998151,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/legislative-model.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: aa1e0f733cb8e9a21732ba276dfc6d9e573d072728bb66120523dae615322029"
+      },
+      "dct:source": "Sansad Data versioned legislative projection",
+      "dct:title": "legislative-model"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-in-pc-2024-reference",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 5282632,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/geography/in-pc-2024-reference/pincode-index.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: acee35280a32a865dd26f5b266cec7009512c73b4ec456e066326478e16ccbbb"
+      },
+      "dct:source": "Versioned approximate boundary intersection",
+      "dct:title": "pincode-in-pc-2024-reference"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#party-directory",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 6122,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/party-directory.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 8d08011101ec48f74d500d56441b292f81881d46555e302771825d28a39c3656"
+      },
+      "dct:source": "Election Commission and public party office pages",
+      "dct:title": "party-directory"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#party-contacts",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 2170,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/party-contacts.csv"
+        },
+        "dcat:mediaType": "text/csv",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: a22238a4c457540ceaff071ea3ae41237e724e29068c353889c4939aa6704596"
+      },
+      "dct:source": "Public party office pages",
+      "dct:title": "party-contacts"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#interop-directory",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 519373,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/directory.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 946fef7df6ec1d1f36673e8648b2ad881ac3827c7d5985293c745748fc94213f"
+      },
+      "dct:source": "Sansad Data provisional source crosswalk",
+      "dct:title": "interop-directory"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#person-crosswalk",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 179539,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/person-crosswalk.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: ee9bc63e9b1eed9ec4de002972425ff05e6492d4cfceac2c7559bf6a5d281ecd"
+      },
+      "dct:source": "Sansad Data provisional source crosswalk",
+      "dct:title": "person-crosswalk"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#seat-crosswalk",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 183418,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/seat-crosswalk.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 52c2354303d198fc9b812a50ce28386ebc5a164665bb09ac6478302d5616e67c"
+      },
+      "dct:source": "Sansad Data provisional source crosswalk",
+      "dct:title": "seat-crosswalk"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#unresolved-profiles",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 3947,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/unresolved-profiles.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 1afaea896317076e0849ab0d129b0fc8b96eb1ff3c0f8d165bd8fef4d3add4df"
+      },
+      "dct:source": "Sansad Data provisional source crosswalk",
+      "dct:title": "unresolved-profiles"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#interop-quality",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 167,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/quality.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 0f791d2c5ab481b3c2fe5a3eb6d21f5d24dc20834153312f148e618e487dfe80"
+      },
+      "dct:source": "Sansad Data provisional source crosswalk",
+      "dct:title": "interop-quality"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-11",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 30088,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/11.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: bde8b40ba979ab1dacbdc4f573cfe0696a719074bbee6724995067c716bde633"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-11"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-12",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 57040,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/12.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 4a9c151db3362369fa21362a2cf6c59ed9f398f1658bdb76191826781fc206d2"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-12"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-13",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 38064,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/13.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 2d6e3bb7045d3d9efabc4dbc44f213a9977a60f7cbacdb1fe278eb57357948a5"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-13"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-14",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 117581,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/14.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: a0a5e9760861c24ab61a1a4637b2f7b72702820ccd88104302fbb5224f46b1b9"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-14"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-15",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 21437,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/15.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 14a2ef5635cb6d5135ec63b95b91e794aee126799e8f223c04902e6abf27f80e"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-15"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-16",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 8159,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/16.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: a1c4ee0adafaba1a13b73a2bc5ff081f26ac6fe97190332304ff33b2e7521ca6"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-16"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-17",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 112821,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/17.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 9e455ddbd119493bcbb709a49cf350283f7b720c762c596ce03f0f62fd62da3d"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-17"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-18",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 29845,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/18.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 3ce6244be4992ec0c4dd40249a9408fbd3d1968db619f4be1dc69349d87f3495"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-18"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-19",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 26318,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/19.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 316e6282764490ec5be56cd44d88424d61730dda09b9335b0c5fa369fc1d85dd"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-19"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-20",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 92509,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/20.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: c80eae08c175e373d270ee85a9cc69bee9aeaf9a3ac7c9cb6e1451f1cd66f1b4"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-20"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-21",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 38314,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/21.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 7b220ca41d75a88e0e865becc9dcb643fcc27f61ff6f82825522b26ed6249495"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-21"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-22",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 109992,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/22.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: e8ee644d43e3ddb4a2235eaa08459077e259258d00badb77b2e86a97a1f244b1"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-22"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-23",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 42009,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/23.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 8efb9f63a65e88224848059d834030b7e5f55b55173efc8b368e906bb4f53c36"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-23"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-24",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 115618,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/24.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 7ae2871053c7605ee1594a648de4498adb69c643fabb616cf3b57ea94fa05609"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-24"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-25",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 18843,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/25.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 9ef52745dcafba9b8f6987c2090f4147995910e8145234a1a0e7e60428a8dbfc"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-25"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-26",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 50715,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/26.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 83d8bc7c3f34596bff080fe344120a58a034b8b4383dcd37179305417ea1013e"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-26"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-27",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 99705,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/27.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: e3d4cfda43131141e63cc9c844e8ac0eedbb6eb7e88ae7ddfd5bf9f4e89de9fb"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-27"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-28",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 42564,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/28.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: e01c8b8b930ba70344256ab96a41504123e4805aba504b575f1395c081feb501"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-28"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-30",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 83188,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/30.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 8d1223bd42c2c8107be0ec9c185268f67d2ba7e4d91ad0c5764a281c2922aa3c"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-30"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-31",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 45026,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/31.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 1ab0a9f20af580d8fe66ac2af7d358aa89f3dd640c4972926e208be0df2a5a97"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-31"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-32",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 58693,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/32.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 326bc19c9da53ac618e9bb9b0b9d2e0ac7218772a8392041abff6ab51bc0daa7"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-32"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-33",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 56398,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/33.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 8ef0b7d27b21a8b112073fb2d9a1ad55c8abc2067a231b6475b2211dce676c80"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-33"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-34",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 43805,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/34.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: b152922070d05cda6c49bc93f2e64b9a94da472668d56eaa1c8cc25c671996e7"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-34"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-36",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 67171,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/36.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: abd4248231ea16a46815acf8a274d7d3946d96985729512c89d16cf2f02c11fb"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-36"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-37",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 13141,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/37.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 72080c41e09111e74ca75ac26de3b6f91b649c9d7dba8cd0b9fd7632c002bb6f"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-37"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-38",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 111734,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/38.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 2edf690e7914a6eac2031aad99660a5bf0481098294c5ccbe32328b63871d6df"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-38"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-39",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 78108,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/39.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: f43335bd449d6683be4c460bb9c1c851fc7ba51f22db578fcbd1202a331655b1"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-39"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-40",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 72622,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/40.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: ec0e218a97b3aa1ef7cde7969ee25ebdcdb49afdede99aeb04b18c5abd59593f"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-40"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-41",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 196949,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/41.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: f7bfd74eededb0ad8c8f0c8c29b7c82dca82d83a57c254cdcedd3865095d902e"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-41"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-42",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 70264,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/42.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: a3443d7c8fd59befaf9b6987eb78e8531efbe1b95daf3f7d825adde8933e1105"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-42"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-43",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 47088,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/43.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 26de9c4298b784762b68c672e5f4018d8474f4373951a3f21cc75607b00b98e7"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-43"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-44",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 90795,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/44.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: b2e27f07a3891969fe44c35e37c6ed218a674cea8a7216302ec867fa15f5142b"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-44"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-45",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 57701,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/45.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 280740cf6adaa41c449f1ce5a368ab01451f16bfb30cdce4d22115476d1b913b"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-45"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-46",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 47701,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/46.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 3633f9b3acfdeb4206b2ce95e593a0701ee2543525d474f0880849c0832dd8c7"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-46"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-47",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 56966,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/47.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 45f8ccd55a7c7498565895574c8571903503dfe2813806fb12d1a0828269c021"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-47"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-48",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 76087,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/48.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 2522fdf4a2f407816e4beb1e501c8f958bf6766fca5f13e003cef47c130c9d72"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-48"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-49",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 84463,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/49.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 9b11ab8263ea0af8fcff964ba48124cc7a51db482852eb602abe4998034ff503"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-49"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-50",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 188771,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/50.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 7a56ba9ed782ece4682c1fb673f294d7171c000a876d9c5d1c4a57c61425c048"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-50"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-51",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 104564,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/51.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 665a4bc57c530cdc8272ba0051dec96fdda051cd20d84504237c390fe3bb54dc"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-51"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-52",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 111675,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/52.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 6d299a0841b0a4f115d2cfa1180a274357b722daca8a6ab2b67479f77fc3dab8"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-52"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-53",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 123730,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/53.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 70bce02707d1e27cf735edd48f186eca000a9149de2745e648f4d2408f1579dc"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-53"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-56",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 59875,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/56.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 0dd505c7c9588c5bcf1a9507343fd77072566b8a9c022ee31e2e464ec9f59edf"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-56"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-57",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 156276,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/57.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 3af2accaca32f1f683fd0ce17c5797323ce2f60465cd6befd9944de578704c05"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-57"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-58",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 125146,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/58.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: bf7d88b079467b241e2e81e35f8126d5dfee2eed79cbb5cd290be5ddc31e3e51"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-58"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-59",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 33905,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/59.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 370a37ad5199f06e7f4b2f59368543fba6e5e2d5b257abd5397f31976bd14174"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-59"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-60",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 127692,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/60.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 26746c06efd998fe3c3cf824a8c3aff4766667a3ec1e8bbd332f26c2176a65ad"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-60"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-61",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 48816,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/61.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 96870fb070ff5f7df5876e6fc7d472783a260f3d4c0471bec2402c679c307a9c"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-61"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-62",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 179080,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/62.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 997d5a492984c8b060b24e6de789e74a71c2b233b9689db7cd496f8f10cb18a5"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-62"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-63",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 145344,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/63.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: b67c22d9df3ab0ce2add707e07087870df368294588d2b20b3a1a49177ba4e6d"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-63"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-64",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 49443,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/64.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 8da83623b8694850495a908b6e90a7c4939ad403b1c10bf7e2d2bf1d7bb9b869"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-64"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-67",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 121639,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/67.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 9adb31a5ba2e25a96d61f1657b67dcb18e94e621d6a0d22f4d0600c287733d64"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-67"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-68",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 160851,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/68.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 6ae3b5c1f05a8443a5a5325e11aff7920dd3446f8853f67575b10389f9073314"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-68"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-69",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 73264,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/69.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 3fb3a2c7b79f6750f7b70bed1da594759094027061475bff0507147a1963fac3"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-69"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-70",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 46204,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/70.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 33a1a32a7dd973a0acf06f1ead4a452f9789c961478203c0d401998aba820547"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-70"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-71",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 78669,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/71.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 09e6fd43c1006719fe11567959e4b4465714f6134839fbe8dedf5e8fae027416"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-71"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-72",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 67397,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/72.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 491939194dbbbc690d7928a3f45fb7f6cebfea18be98cf0c8dac676cf87f53a0"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-72"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-73",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 70164,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/73.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 8a541e44834df614ee02845cf1cafd18014962740fe9226cc784b95908256b78"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-73"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-74",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 78890,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/74.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 3bc4e642571a24d536bede9d4b30fd9030b3711ebc6c610dbd664e2cc8bc937c"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-74"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-75",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 139082,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/75.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 1827436b51f56c2e361f7d4afd176e6dda5e88779d80adcfae7eb48350e9f539"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-75"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-76",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 101118,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/76.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: f6692b72919e6dd3354dbef87808be63b0d15ef2dc54b1dd762191b3828c5066"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-76"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-77",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 12806,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/77.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: a5961f3fa59c8c0b5c26edcfe61ac7f0da67723da3a315e6fd03e988d471cacc"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-77"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-78",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 152489,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/78.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 469965183ae2b55f48dab99bbecab4f00fd7395943522a16ceb428511642198a"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-78"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-79",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 85855,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/79.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: cb39a5d0d124d218853f8ad3a9fbab03318ffbb814e122ba49e541577ca606d6"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-79"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-80",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 60897,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/80.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 7c36968a7d8027a4e2374bc6b367365ac4ebd103c4a0df4f122ef7b71ff3604d"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-80"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-81",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 42682,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/81.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: bbd1822584e47f31dabc0decd9b3b653cd36a0f71031c343498bf2a13a7f9b12"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-81"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-82",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 79264,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/82.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: ba75b47a070de9828a75ebb9c78615be36228e982ea1aa40975dff606625ae1f"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-82"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-83",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 35264,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/83.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: cc3390834705944ec0fe89e93da3ac1289bc1245159a0798c62f42e57f828a5f"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-83"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-84",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 108803,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/84.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 7ace2af04e8e0f8b6df65f07f883957a77427c1a6222894f46948ad7cbf19397"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-84"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#pincode-prefix-85",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 42604,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/85.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 903104229097305892f349b16f47a47d799789240037301235cc8dfea90b8997"
+      },
+      "dct:source": "Approximate postal boundary intersection",
+      "dct:title": "pincode-prefix-85"
+    },
+    {
+      "@id": "https://github.com/aalsiyodha/sansad-data#portrait-references",
+      "@type": "dcat:Dataset",
+      "dcat:distribution": {
+        "@type": "dcat:Distribution",
+        "dcat:byteSize": 3,
+        "dcat:downloadURL": {
+          "@id": "https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/portraits.json"
+        },
+        "dcat:mediaType": "application/json",
+        "dct:description": "Mutable discovery URL; pin the publication commit for reproducibility. SHA256: 37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      },
+      "dct:source": "Know More India; Digital Sansad source references",
+      "dct:title": "portrait-references"
     }
   ],
   "dct:title": "Sansad Data"

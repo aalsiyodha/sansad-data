@@ -120,6 +120,7 @@ Use main for discovery; pin the publication commit for reproducibility.
 | pincode-prefix-83 | 114 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/83.json) |
 | pincode-prefix-84 | 376 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/84.json) |
 | pincode-prefix-85 | 145 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/85.json) |
+| portrait-references | 0 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/portraits.json) |
 
 ## Question coverage
 

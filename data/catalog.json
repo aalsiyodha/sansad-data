@@ -1523,6 +1523,18 @@
       "sha256": "903104229097305892f349b16f47a47d799789240037301235cc8dfea90b8997",
       "quality_status": "experimental_approximate",
       "independently_verified": false
+    },
+    {
+      "id": "portrait-references",
+      "path": "data/portraits.json",
+      "format": "json",
+      "source": "Know More India; Digital Sansad source references",
+      "license": "Metadata only; image reuse permission required",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 0,
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
     }
   ],
   "roster_status": {
