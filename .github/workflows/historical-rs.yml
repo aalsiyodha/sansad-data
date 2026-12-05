@@ -1,0 +1,24 @@
+name: Historical RS import diagnostics
+on:
+  workflow_dispatch:
+  push:
+    branches: [v1-foundation-hardening]
+    paths:
+      - 'collectors/import_tcpd_rs.py'
+      - '.github/workflows/historical-rs.yml'
+permissions:
+  contents: read
+jobs:
+  diagnostics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download and validate pinned source locally
+        run: |
+          curl --fail --location --retry 3 --max-time 120 --max-filesize 30000000 -o /tmp/rs.csv 'https://raw.githubusercontent.com/tcpd/rs-data-release/main/TCPD_RSD_1.30_1952_20-07-2022_release.csv'
+          python -m collectors.import_tcpd_rs /tmp/rs.csv /tmp/rs-normalized.json
+          python -c 'import json; d=json.load(open("/tmp/rs-normalized.json")); d.pop("records"); print(json.dumps(d,indent=2))'
+      # No source or derived personal rows uploaded until reuse terms are reviewed.
