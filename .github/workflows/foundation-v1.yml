@@ -1,7 +1,7 @@
 name: Foundation v1 checks
 on:
   push:
-    branches: [v1-foundation-hardening]
+    branches: [main, v1-foundation-hardening]
   pull_request:
   workflow_dispatch:
 permissions:

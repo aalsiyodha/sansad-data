@@ -115,8 +115,8 @@
       "url": "https://github.com/datameet/india-election-data",
       "terms_url": null,
       "rights_status": "review",
-      "acquisition_status": "prospective",
-      "notes": "Election records and affidavit backfill discovery."
+      "acquisition_status": "diagnostic",
+      "notes": "Pinned parliamentary election source; aggregate diagnostics only; upstream redistribution review."
     },
     {
       "id": "vonter-affidavits",
@@ -125,7 +125,7 @@
       "terms_url": null,
       "rights_status": "review",
       "acquisition_status": "prospective",
-      "notes": "Parsed affidavits; check dataset and upstream source rights."
+      "notes": "Publisher archived dataset explicitly due to MyNeta redistribution terms; do not revive historical dumps for publication."
     },
     {
       "id": "vonter-activity",
@@ -216,6 +216,24 @@
       "rights_status": "existing-pinned",
       "acquisition_status": "published",
       "notes": "Individual file licenses only; see portrait release manifest."
+    },
+    {
+      "id": "tcpd-election-archive",
+      "publisher": "TCPD, Ashoka University",
+      "url": "https://github.com/tcpd/tcpd-ld-data-archive",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "diagnostic",
+      "notes": "Pinned parliamentary election source; aggregate diagnostic only; upstream redistribution review."
+    },
+    {
+      "id": "in-rolls-eci-results",
+      "publisher": "in-rolls; Election Commission of India",
+      "url": "https://github.com/in-rolls/eci_results",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "diagnostic",
+      "notes": "Pinned parliamentary election source; aggregate diagnostic only; upstream redistribution review."
     }
   ]
 }

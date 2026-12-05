@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "datameet-elections",
+      "repo": "datameet/india-election-data",
+      "commit": "c14a6847f9c329b7e0049b4b389bfd3b4fbde547",
+      "path": "parliament-elections/parliament.csv",
+      "blob": "420a5423c2f701df0e3ca4c6b45b34001f971107",
+      "publisher": "DataMeet India",
+      "gzip": false,
+      "year": "YEAR",
+      "name": "NAME",
+      "url": "https://raw.githubusercontent.com/datameet/india-election-data/c14a6847f9c329b7e0049b4b389bfd3b4fbde547/parliament-elections/parliament.csv"
+    },
+    {
+      "id": "tcpd-election-archive",
+      "repo": "tcpd/tcpd-ld-data-archive",
+      "commit": "a194c0681699582e31f2760796ccf89278979660",
+      "path": "downloads/All_States/All_States_GE.csv.gz",
+      "blob": "95b0643df51e36da50c899b5cdeb202cb01930fa",
+      "publisher": "TCPD, Ashoka University",
+      "gzip": true,
+      "year": "Year",
+      "name": "Candidate",
+      "url": "https://raw.githubusercontent.com/tcpd/tcpd-ld-data-archive/a194c0681699582e31f2760796ccf89278979660/downloads/All_States/All_States_GE.csv.gz"
+    },
+    {
+      "id": "in-rolls-eci-results",
+      "repo": "in-rolls/eci_results",
+      "commit": "c4d63a03323898c9471bac982ab773448caadd59",
+      "path": "data/release/GE_2024.csv.gz",
+      "blob": "7a635338a312fd5dc0e3f05e2e7903d310d9edfd",
+      "publisher": "in-rolls; Election Commission of India",
+      "gzip": true,
+      "year": "Year",
+      "name": "Candidate",
+      "url": "https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/release/GE_2024.csv.gz"
+    }
+  ]
+}

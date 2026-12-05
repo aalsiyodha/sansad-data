@@ -22,4 +22,7 @@ We thank the following projects, organisations and websites whose work we have r
 - [OpenJustice](https://github.com/openjustice-in/ecourts)
 - [Wikimedia Commons](https://commons.wikimedia.org/)
 
+- [in-rolls ECI Results](https://github.com/in-rolls/eci_results)
+- [TCPD LokDhaba archive](https://github.com/tcpd/tcpd-ld-data-archive)
+
 Dataset-specific terms: [LICENSE-DATA.md](LICENSE-DATA.md).

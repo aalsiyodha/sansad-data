@@ -96,6 +96,14 @@
     {
       "name": "Wikimedia Commons file authors",
       "url": "https://commons.wikimedia.org/"
+    },
+    {
+      "name": "in-rolls ECI Results",
+      "url": "https://github.com/in-rolls/eci_results"
+    },
+    {
+      "name": "TCPD LokDhaba archive",
+      "url": "https://github.com/tcpd/tcpd-ld-data-archive"
     }
   ]
 }
