@@ -36,3 +36,11 @@ class MilestoneTests(unittest.TestCase):
         self.assertEqual(len(cross_house_candidates([a],[b],set(),{})),1)
         self.assertEqual(cross_house_candidates([a],[b],{("ls","1","p")},{}),[])
         self.assertEqual(cross_house_candidates([a],[b],set(),{("ls","1"):"p"}),[])
+
+    def test_wikidata(self):
+        from collectors.wikidata_identifiers import parse
+        b={"p":{"value":"http://www.wikidata.org/entity/Q1"},"en":{"value":"Example"},"prs":{"value":"example"}}
+        rows=parse({"results":{"bindings":[b,b]}},"2026-12-05","sha")
+        self.assertEqual(len(rows),1)
+        self.assertEqual(len(rows[0]["identifiers"]),2)
+        self.assertIsNone(rows[0]["person_id"])

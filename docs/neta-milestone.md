@@ -14,3 +14,6 @@ This increment extends the source-specific experimental acquisition and offline 
 - Cross-house hints require exact multi-token name, shared reported state and party. They are advisory, may reflect conflicting simultaneous memberships, and cannot merge people.
 - Fact view also covers current membership and historical term observations; no source date or hash is invented. Reviewed historical events are included in canonical person timelines only after an explicit accepted crosswalk.
 - Existing production refresh remains unchanged. No source-wide publication claim, no final identity benchmark and no bulk affidavit import.
+
+## Wikidata interoperability
+Source-scoped CC0 QIDs, English/Hindi labels, and P4978 (PRS MP ID) claims via SPARQL, targeted to Wikidata's 18th Lok Sabha position Q125498038. P4978 is retained as an external claim, not assumed to match a current PRS profile or a Digital Sansad ID. This is a secondary source, not a complete or independently verified roster. Public CI artifact permitted under https://www.wikidata.org/wiki/Wikidata:Copyright; no automatic canonical ID merges.

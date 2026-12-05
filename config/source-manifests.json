@@ -53,6 +53,15 @@
       "redistribution": "review",
       "adapter": null,
       "diagnostic_adapter": "collectors.prs_activity_probe"
+    },
+    {
+      "id": "wikidata-positions",
+      "publisher": "Wikidata contributors",
+      "url": "https://query.wikidata.org/sparql",
+      "cadence": "weekly",
+      "redistribution": "allowed",
+      "license_url": "https://www.wikidata.org/wiki/Wikidata:Copyright",
+      "adapter": "collectors.wikidata_identifiers"
     }
   ]
 }

@@ -1,0 +1,22 @@
+name: Wikidata identifier acquisition
+on:
+  push:
+    branches: [v1-foundation-hardening]
+    paths: ['collectors/wikidata_identifiers.py', '.github/workflows/wikidata-identifiers.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m collectors.wikidata_identifiers /tmp/wikidata-identifiers.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wikidata-identifiers-cc0
+          path: /tmp/wikidata-identifiers.json
