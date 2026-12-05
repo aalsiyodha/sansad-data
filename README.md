@@ -77,4 +77,4 @@ Read the catalogue at a pinned commit, select only required datasets and verify 
 
 Routine collection is scheduled weekly; source access and publication may lag. [Contribute or report a correction](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Citation](CITATION.md) · [Workflow results](https://github.com/aalsiyodha/sansad-data/actions).
 
-Code MIT. Original data contributions CC BY 4.0; third-party datasets and portraits retain their own terms. [Licensing](LICENSE-DATA.md). Independent, non-partisan, not affiliated with Parliament.
+Code MIT. Original data contributions CC BY 4.0; third-party datasets and portraits retain their own terms. [Attribution and acknowledgements](NOTICE.md) · [Source and reuse register](docs/source-attribution.md). [Licensing](LICENSE-DATA.md). Independent, non-partisan, not affiliated with Parliament.

@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-05",
+  "engineering_references": [
+    {
+      "project": "Neta Resume",
+      "url": "https://github.com/citizen-apps-india/neta-resume",
+      "commit": "75e1245e152f6f78100d1eaee4ea38eec2052c70",
+      "role": "engineering inspiration and source discovery, no imported database"
+    }
+  ],
+  "sources": [
+    {
+      "id": "digital-sansad-ls",
+      "publisher": "Lok Sabha Secretariat / Digital Sansad",
+      "url": "https://sansad.in/ls/members",
+      "terms_url": "https://sansad.in/ls/privacyPolicy",
+      "rights_status": "review",
+      "acquisition_status": "diagnostic",
+      "notes": "Official LS roster, history, Hindi names, institutional contact fields and photo references; rights review per dataset."
+    },
+    {
+      "id": "digital-sansad-rs",
+      "publisher": "Rajya Sabha Secretariat / Digital Sansad",
+      "url": "https://sansad.in/rs/members",
+      "terms_url": "https://sansad.in/ls/privacyPolicy",
+      "rights_status": "review",
+      "acquisition_status": "diagnostic",
+      "notes": "Official RS roster and Hindi names; separate portrait and contact scope."
+    },
+    {
+      "id": "knowmoreindia",
+      "publisher": "Know More India; Digital Sansad",
+      "url": "https://github.com/knowmoreindia/parliament-questions-data",
+      "terms_url": "https://github.com/knowmoreindia/parliament-questions-data/blob/main/LICENSE",
+      "rights_status": "existing-pinned",
+      "acquisition_status": "published",
+      "notes": "Existing pinned question metadata and profile snapshots; preserve specific upstream notices, no inference about image rights."
+    },
+    {
+      "id": "rti-wiki",
+      "publisher": "Right to Information Wiki",
+      "url": "https://righttoinformation.wiki/",
+      "terms_url": "https://creativecommons.org/licenses/by/4.0/",
+      "rights_status": "existing-pinned",
+      "acquisition_status": "published",
+      "notes": "Existing attributed roster snapshot; verify exact publisher grant before expanding use."
+    },
+    {
+      "id": "wikidata-positions",
+      "publisher": "Wikidata contributors",
+      "url": "https://www.wikidata.org/",
+      "terms_url": "https://www.wikidata.org/wiki/Wikidata:Copyright",
+      "rights_status": "cc0",
+      "acquisition_status": "diagnostic",
+      "notes": "Structured data only; third-party photos have separate terms."
+    },
+    {
+      "id": "tcpd-rsd",
+      "publisher": "TCPD, Ashoka University",
+      "url": "https://github.com/tcpd/rs-data-release",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "diagnostic",
+      "notes": "Historical RS acquisition; no bulk redistribution approval."
+    },
+    {
+      "id": "tcpd-iid",
+      "publisher": "TCPD, Ashoka University",
+      "url": "https://lokdhaba.ashoka.edu.in/",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "prospective",
+      "notes": "SURF, PCT, historical elections; distinguish software from datasets."
+    },
+    {
+      "id": "prs-mptrack",
+      "publisher": "PRS Legislative Research",
+      "url": "https://prsindia.org/mptrack",
+      "terms_url": "https://prsindia.org/aboutus/disclaimer",
+      "rights_status": "noncommercial",
+      "acquisition_status": "diagnostic",
+      "notes": "Non-commercial redistribution with acknowledgement per PRS disclaimer; keep outside unrestricted core."
+    },
+    {
+      "id": "myneta",
+      "publisher": "ADR / National Election Watch",
+      "url": "https://www.myneta.info/",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "prospective",
+      "notes": "Affidavit transcription; non-commercial/no bulk restrictions reported by Neta Resume; verify directly."
+    },
+    {
+      "id": "eci-affidavits",
+      "publisher": "Election Commission of India",
+      "url": "https://affidavit.eci.gov.in/",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "prospective",
+      "notes": "Primary filings; rights, personal data and legal accuracy review required."
+    },
+    {
+      "id": "datameet-maps",
+      "publisher": "DataMeet India",
+      "url": "https://github.com/datameet/maps",
+      "terms_url": null,
+      "rights_status": "existing-pinned",
+      "acquisition_status": "published",
+      "notes": "Existing geography inputs; exact per-file licence and version remain in geography provenance."
+    },
+    {
+      "id": "datameet-elections",
+      "publisher": "DataMeet India",
+      "url": "https://github.com/datameet/india-election-data",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "prospective",
+      "notes": "Election records and affidavit backfill discovery."
+    },
+    {
+      "id": "vonter-affidavits",
+      "publisher": "Vonter",
+      "url": "https://github.com/Vonter/india-election-affidavits",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "prospective",
+      "notes": "Parsed affidavits; check dataset and upstream source rights."
+    },
+    {
+      "id": "vonter-activity",
+      "publisher": "Vonter; PRS Legislative Research",
+      "url": "https://github.com/Vonter/india-representatives-activity",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "prospective",
+      "notes": "ODbL declaration does not settle upstream PRS rights."
+    },
+    {
+      "id": "vonter-mplads",
+      "publisher": "Vonter; MPLADS portal",
+      "url": "https://github.com/Vonter/india-mplads-works",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "prospective",
+      "notes": "Separate dataset; upstream terms review."
+    },
+    {
+      "id": "opensanctions",
+      "publisher": "OpenSanctions",
+      "url": "https://www.opensanctions.org/datasets/in_sansad/",
+      "terms_url": "https://www.opensanctions.org/docs/bulk/",
+      "rights_status": "noncommercial",
+      "acquisition_status": "prospective",
+      "notes": "Identity cross-validation; commercial license required unless separately established."
+    },
+    {
+      "id": "indian-politician-bios",
+      "publisher": "in-rolls contributors",
+      "url": "https://github.com/in-rolls/indian-politician-bios",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "prospective",
+      "notes": "Biography and name variant mining."
+    },
+    {
+      "id": "ogd-india",
+      "publisher": "Government of India",
+      "url": "https://www.data.gov.in/",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "prospective",
+      "notes": "Check individual resource GODL terms, exceptions and attribution."
+    },
+    {
+      "id": "bharat-courts",
+      "publisher": "Bharat Courts contributors",
+      "url": "https://github.com/iamshouvikmitra/bharat-courts",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "prospective",
+      "notes": "Software and court documents have separate rights."
+    },
+    {
+      "id": "openjustice-ecourts",
+      "publisher": "OpenJustice contributors",
+      "url": "https://github.com/openjustice-in/ecourts",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "prospective",
+      "notes": "Authorised court status access only."
+    },
+    {
+      "id": "myneta-api",
+      "publisher": "MyNeta API contributors",
+      "url": "https://github.com/nini1294/myneta_api",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "prospective",
+      "notes": "Engineering reference only."
+    },
+    {
+      "id": "datagovindia",
+      "publisher": "DataGovIndia contributors",
+      "url": "https://github.com/addypy/datagovindia",
+      "terms_url": null,
+      "rights_status": "review",
+      "acquisition_status": "prospective",
+      "notes": "Government catalogue discovery tool."
+    },
+    {
+      "id": "commons-portraits",
+      "publisher": "Wikimedia Commons file authors",
+      "url": "https://commons.wikimedia.org/",
+      "terms_url": null,
+      "rights_status": "existing-pinned",
+      "acquisition_status": "published",
+      "notes": "Individual file licenses only; see portrait release manifest."
+    }
+  ]
+}

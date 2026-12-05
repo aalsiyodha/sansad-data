@@ -9,10 +9,11 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: sansad-data-additional
+  group: sansad-data-publication
   cancel-in-progress: false
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -22,8 +23,7 @@ jobs:
           python-version: '3.12'
       - run: pip install jsonschema==4.25.1
       - run: python -m collectors.build_history
-      - run: python -m collectors.import_activity
-        continue-on-error: true
+      - run: echo 'New activity imports paused pending upstream rights review'
       - run: python collectors/build_catalog.py
       - run: python collectors/validate_catalog.py
       - run: python collectors/build_portal.py
@@ -31,7 +31,7 @@ jobs:
           set -euo pipefail
           git config user.name sansad-data-bot
           git config user.email sansad-data-bot@users.noreply.github.com
-          git add data/historical-memberships.json data/external/odbl/ data/catalog.json DATASETS.md
+          git add data/historical-memberships.json data/catalog.json DATASETS.md
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Publish historical terms and independent activity datasets"
           git push origin HEAD:main
