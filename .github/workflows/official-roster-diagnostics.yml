@@ -2,7 +2,7 @@ name: Official roster diagnostics
 on:
   push:
     branches: [v1-foundation-hardening]
-    paths: ['collectors/official_roster_probe.py', '.github/workflows/official-roster-diagnostics.yml']
+    paths: ['collectors/official_roster_probe.py', 'collectors/official_evidence_report.py', 'collectors/identity_evidence.py', '.github/workflows/official-roster-diagnostics.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,3 +22,5 @@ jobs:
         run: python -m collectors.official_roster_probe /tmp/official-current.json
       - name: Historical LS endpoint probe (not completeness evidence)
         run: python -m collectors.official_roster_probe /tmp/official-ls1.json --historical-term 1
+      - name: Compare source identities and historical endpoint overlap
+        run: python -m collectors.official_evidence_report /tmp/official-current.json /tmp/official-ls1.json

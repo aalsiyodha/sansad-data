@@ -38,3 +38,6 @@ Updated 2026-12-05. Development branch: v1-foundation-hardening. Production main
 6. Review historical RS source terms and warnings, then publish eligible records and crosswalks.
 
 See historical-source-register.md for sources. Update this register with commit hashes, run URLs, measured coverage and remaining limitations after each implementation increment.
+
+## Neta Resume-inspired increment (2026-12-05)
+See ../neta-resume-integration.md for source code findings, changes and compatibility correction. Official diagnostic run 47521825313 observed 783 current records and 571 institutional email fields. The LS1 probe returned 542 records but is not verified as historical. No new public data snapshot or reviewed identity links are claimed. Prior baseline run 47519937614 passed 59 tests and isolated relational build. Latest follow-up checks must pass before promotion. Historical data acquisition and redistribution reviews remain incomplete.

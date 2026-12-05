@@ -5,7 +5,10 @@ import json
 from pathlib import Path
 from collections import Counter
 
-def build(people, crosswalk):
+def build(people, crosswalk, reviewed=()):
+    rejected={(r['namespace'],r['external_id'],r['person_id']) for r in reviewed if r.get('review_status')=='rejected'}
+    verified={(r['namespace'],r['external_id']) for r in reviewed if r.get('review_status')=='verified'}
+    crosswalk=[r for r in crosswalk if (r['namespace'],r['external_id'],r['person_id']) not in rejected and (r['namespace'],r['external_id']) not in verified]
     ids={p["id"] for p in people}
     if len(ids)!=len(people): raise ValueError("duplicate person IDs")
     keys=Counter((r["namespace"],r["external_id"]) for r in crosswalk)
@@ -27,7 +30,7 @@ def build(people, crosswalk):
 
 def main():
     root=Path("data")
-    rows=build(json.loads((root/"people.json").read_text()),json.loads((root/"interop/person-crosswalk.json").read_text()))
+    rows=build(json.loads((root/"people.json").read_text()),json.loads((root/"interop/person-crosswalk.json").read_text()),json.loads((root/"reviewed-identity-registry.json").read_text()))
     out=root/"experimental/identity-review-queue.json"
     out.parent.mkdir(parents=True,exist_ok=True)
     tmp=out.with_suffix(".tmp")
