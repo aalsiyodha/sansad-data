@@ -57,21 +57,21 @@ def project_profiles(people, links, collections):
     for kind, rows in collections.items():
         for row in rows:
             pid = accepted.get((row.get("namespace"), row.get("source_member_id")))
-            if not pid or (row.get("person_id") and row["person_id"] != pid):
+            if row.get("membership_contract_status") in ("quarantined","review_required") or not pid or (row.get("person_id") and row["person_id"] != pid):
                 unresolved.append({"collection": kind, "record": row})
                 continue
             profiles[pid]["records"][kind].append(row)
     return list(profiles.values()), unresolved
 
 def validate_appointment(row):
-    """Dates are inclusive start, exclusive end; unknown dates stay null."""
+    """Dates are source-reported calendar dates; same-day events allowed; unknown stays null."""
     source_url(row.get("source_url"))
     for k in ("government_id", "office_id", "source_record_id"):
         if not row.get(k):
             raise ValueError(f"missing {k}")
     start = date.fromisoformat(row["start_date"]) if row.get("start_date") else None
     end = date.fromisoformat(row["end_date"]) if row.get("end_date") else None
-    if start and end and end <= start:
+    if start and end and end < start:
         raise ValueError("invalid appointment interval")
     if row.get("rank") not in ("cabinet", "state_independent_charge", "state", "deputy", None):
         raise ValueError("unknown ministerial rank")
