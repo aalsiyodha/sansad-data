@@ -1,5 +1,5 @@
 import unittest
-from collectors.official_roster import official_email,parse_page
+from collectors.official_roster_probe import official_email,parse_page
 from collectors.identity_evidence import key,compare,candidates
 
 class NetaInspiredTests(unittest.TestCase):
