@@ -5,3 +5,11 @@ First archive: [portraits-43fffd9d387109dd](https://github.com/aalsiyodha/sansad
 
 ## Compact official-source archive
 The maintainer requested collection of all available official source portraits, with a 20,000-byte maximum WebP target, retaining source URL and checksums. The separate official-source archive is not CC-licensed by Sansad Data; permission and reuse terms remain the maintainer's responsibility. The workflow reports missing images and does not substitute a different person. Coverage is limited to source profiles with image URLs; Rajya Sabha coverage requires additional source references. The existing independently licensed archive remains separate.
+
+## Provider-independent portrait references
+
+Discover `data/portraits.json` in the catalogue (available after publication). The v1 JSON Schema describes reference-only records. Stable UUIDv5 portrait IDs are derived from source namespace, member ID and URL; a new URL creates a new reference. These are not canonical person IDs. Use subject.scheme + subject.identifier to match the source record, or person_id only after reviewed mapping. Original URL is a reference, not permission to hotlink, proxy or redistribute. No image bytes or delivery URLs are added by this pipeline.
+
+Popolo consumers continue to use Person.id and identifiers (scheme, identifier). Popolo's optional image field is omitted until a separately approved delivery URL and reviewed identity exist; the v1 reference schema deliberately cannot grant that approval. Neta Resume or other contributors can exchange source references and evidence without sharing databases or hosting. Submit corrections with source URL, namespace and ID; do not replace a portrait based on name alone. See [consumer example](../examples/portraits/README.md).
+
+The live diagnostic collects both houses' imageUrl fields using the existing replayable official roster adapter. Only aggregate counts enter CI logs; original records stay private. The public index is rebuilt only from existing published KMI profiles. Historical LS references may be collected via the same adapter, but historical coverage and RS publication are not yet approved.

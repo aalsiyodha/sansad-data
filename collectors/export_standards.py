@@ -36,6 +36,8 @@ def validate(t):
 def main():
     data=ROOT/'data'; out=data/'standards'
     tables,observations=project({k:json.loads((data/(k+'.json')).read_text()) for k in ['people','parties','constituencies','membership-observations']})
+    # Popolo image is reserved for a reviewed identity and approved delivery URL.
+    # Reference-only portrait metadata never supplies this field.
     dump(out/'popolo.json',tables)
     dump(out/'membership-provenance.json',observations)
     resources=[]

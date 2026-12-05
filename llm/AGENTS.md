@@ -16,7 +16,7 @@ Keep existing IDs and paths compatible. Separate raw source collection, reconcil
 Run python -m pip install -r requirements.txt; python -m unittest discover -s tests; python collectors/build_all.py in a disposable checkout. Update docs/update-register.md with changes and evidence; distinguish committed, tested and live. Do not run live collectors merely to answer a consumer question.
 
 ## Enrichment
-Use member-profiles.json and historical-memberships.json for source-scoped observations; person_id may be null. Licensed portrait releases are partial, and original portrait URLs do not grant reuse rights. Use legislative-model.json for versioned institutions/terms; future MLA collection is not enabled. Read docs/README.md for navigation.
+Use member-profiles.json and historical-memberships.json for source-scoped observations; person_id may be null. Use portraits.json if listed as published in the catalogue. Join subject.scheme + subject.identifier exactly or reviewed person_id; use a placeholder unless separately approved delivery exists. Licensed portrait releases are partial, and original portrait URLs do not grant reuse rights. Use legislative-model.json for versioned institutions/terms; future MLA collection is not enabled. Read docs/README.md for navigation.
 
 ## Repository map
 data/ published snapshots, catalog and provenance; schemas/ validation contracts; examples/ runnable consumers; docs/ semantics and policies; collectors/ ingestion and exports; tests/ regression fixtures; .github/workflows/ automation. site/ is optional preview tooling, not an integration dependency.

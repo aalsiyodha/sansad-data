@@ -29,6 +29,7 @@ def parse_page(data, house, term, url, retrieved_on, sha):
         raise ValueError("unexpected official roster response")
     pages=data[meta_key].get("totalPages")
     if type(pages) is not int or not 1<=pages<=100: raise ValueError("invalid pagination")
+    from collectors.portrait_index import official_url
     rows=[]
     for r in data[records_key]:
         native=r.get("mpsno")
@@ -41,6 +42,7 @@ def parse_page(data, house, term, url, retrieved_on, sha):
             "state":state,"constituency":r.get("constName") if house=="LS" else None,
             "party":(r.get("partySname") or r.get("partyFname")) if house=="LS" else (r.get("partyCode") or r.get("party")),
             "scheduled_term_raw":r.get("term") if house=="RS" else None,
+            "portrait_url":official_url(r.get("imageUrl")),
             "official_email":official_email(r.get("email" if house=="LS" else "emailID")),
             "source_url":url,"profile_url":f"https://sansad.in/{house.lower()}/members?mpsno={native}",
             "retrieved_on":retrieved_on,"source_sha256":sha,"person_id":None,

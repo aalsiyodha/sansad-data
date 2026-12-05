@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sansad Data portrait references v1",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "portrait_id",
+      "person_id",
+      "subject",
+      "original_url",
+      "source_url",
+      "source_sha256",
+      "source_blob_sha",
+      "retrieved_on",
+      "identity_status",
+      "reuse_status",
+      "license_url",
+      "delivery_url",
+      "asset_sha256"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "portrait_id": {
+        "type": "string",
+        "format": "uuid"
+      },
+      "person_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "subject": {
+        "type": "object",
+        "required": [
+          "scheme",
+          "identifier"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "scheme": {
+            "type": "string"
+          },
+          "identifier": {
+            "type": "string"
+          }
+        }
+      },
+      "original_url": {
+        "type": "string",
+        "pattern": "^https://sansad\\.in/"
+      },
+      "source_url": {
+        "type": "string",
+        "pattern": "^https://"
+      },
+      "source_sha256": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "source_blob_sha": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^[0-9a-f]{40}$"
+      },
+      "retrieved_on": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "format": "date"
+      },
+      "identity_status": {
+        "enum": [
+          "source_reported",
+          "reviewed_link"
+        ]
+      },
+      "reuse_status": {
+        "const": "permission_required"
+      },
+      "license_url": {
+        "type": "null"
+      },
+      "delivery_url": {
+        "type": "null"
+      },
+      "asset_sha256": {
+        "type": "null"
+      }
+    },
+    "allOf": [
+      {
+        "if": {
+          "properties": {
+            "identity_status": {
+              "const": "source_reported"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "person_id": {
+              "type": "null"
+            }
+          }
+        },
+        "else": {
+          "properties": {
+            "person_id": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    ]
+  }
+}

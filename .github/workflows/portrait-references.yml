@@ -1,0 +1,47 @@
+name: Portrait reference diagnostics and publication
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['collectors/portrait_index.py','schemas/portraits.schema.json','.github/workflows/portrait-references.yml']
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install jsonschema==4.25.1
+      - run: python -m collectors.portrait_index --live --output /tmp/portrait-references.json
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: sansad-data-publication
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - run: |
+          set -euo pipefail
+          python -m collectors.portrait_index
+          python collectors/build_catalog.py
+          python collectors/export_standards.py --phase catalog
+          python collectors/validate_catalog.py
+          python collectors/build_agent_docs.py
+          python collectors/build_portal.py
+          git config user.name sansad-data-bot
+          git config user.email sansad-data-bot@users.noreply.github.com
+          git add data/portraits.json data/catalog.json data/standards/catalog.jsonld DATASETS.md llm/llms-full.txt
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish source-scoped portrait reference index"
+          git push origin HEAD:main
