@@ -18,3 +18,6 @@ Five additional private replacements passed: historical RS imports, Wikidata ide
 
 ## Third migration wave
 Retired official-roster-diagnostics, historical-ls-diagnostics after corrected dependency runs passed in the lab. The historical LS run retrieved all 18 partitions. Source collector code and publication remain unchanged. Live portrait diagnostics are staged separately; the public publisher is retained until verified.
+
+## Fourth migration wave
+Private cross-validation run 47562296727 retrieved all 18 LS partitions with zero failed partitions; retire the duplicate workflow. Private live portrait run 47562676274 passed; remove the live job from the public portrait workflow but preserve its publication job and manual trigger. These are execution migrations; no collector code or data paths removed. Public workflow count 12. Retain secondary-source diagnostics pending source acquisition review.
