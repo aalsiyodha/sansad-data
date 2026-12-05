@@ -58,13 +58,17 @@ def build(rows):
                 warnings.append("unparsed_"+field)
         if start and actual and actual<start:
             warnings.append("reversed_actual_interval")
+        if start and scheduled and scheduled<start:
+            warnings.append("reversed_scheduled_interval")
+        if actual and scheduled and actual>scheduled:
+            warnings.append("actual_after_scheduled_end")
         key=(sid,term,start,clean(row["Start_Date"]),clean(row["State"]))
         if key in seen:
             warnings.append("duplicate_source_key")
         seen.add(key)
         records.append({"house":"RS","namespace":"tcpd-rsd-v1.30","source_member_id":sid,
             "person_id":None,"name":name,"source_term_number":term,
-            "start_date":start,"actual_end_date":actual,"scheduled_end_date":scheduled,
+            "start_date":start,"end_date":actual,"lok_sabha_number":None,"actual_end_date":actual,"scheduled_end_date":scheduled,
             "date_raw":{k:clean(row[k]) for k in ("Start_Date","End_Date_Actual","End_Date_Term")},
             "party":clean(row["Party"]),"state":clean(row["State"]),
             "nominated_raw":clean(row["Nominated"]),"source_status_as_of_2022_07_20":clean(row["Type"]),
@@ -72,10 +76,10 @@ def build(rows):
             "source_url":SOURCE,"source_release":"1.30","warnings":warnings,
             "source_record_id":BLOB+":"+str(index)})
         # Retain source anomalies, but do not promote invalid intervals.
-        candidate=dict(records[-1],lok_sabha_number=None,end_date=actual)
+        candidate=records[-1]
         try:
             membership(candidate)
-            records[-1]["membership_contract_status"]="valid"
+            records[-1]["membership_contract_status"]="review_required" if warnings else "valid"
         except ValueError:
             records[-1]["membership_contract_status"]="quarantined"
     if not records:
