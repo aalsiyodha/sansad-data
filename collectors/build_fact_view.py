@@ -23,6 +23,18 @@ def build(data):
                 facts.append({"namespace":p["namespace"],"source_member_id":p["source_member_id"],"field":field,
                     "value":p[field],"source_url":p["source"],"source_blob_sha":p["source_blob_sha"],
                     "verification_status":"source_reported","person_id":None})
+    # Current canonical observation keys are local source observations, not external identities.
+    for m in read("membership-observations.json"):
+        p=people[m["person_id"]]
+        values={"name":p["name"],"house":m["house"],"state":m.get("state"),"constituency":seats.get(m.get("constituency_id")),"party":parties.get(m.get("party_id"))}
+        prov=m["provenance"]
+        for field,value in values.items():
+            if value not in (None,""):
+                facts.append({"namespace":"sansad-data-membership-observation","source_member_id":m["id"],"field":field,"value":value,"source_url":prov.get("retrieved_url") or prov["official_directory"],"source_blob_sha":None,"verification_status":"source_reported","person_id":m["person_id"],"observed_on":m["observed_on"]})
+    for h in read("historical-memberships.json"):
+        for field in ("name","house","term","party","constituency"):
+            if h.get(field) not in (None,""):
+                facts.append({"namespace":h["namespace"],"source_member_id":h["source_member_id"],"field":field,"value":h[field],"term":h.get("term"),"source_url":h["source"],"source_blob_sha":h["source_blob_sha"],"verification_status":"source_reported","person_id":None})
     rejected={(r["namespace"],r["external_id"],r["person_id"]) for r in read("reviewed-identity-registry.json") if r.get("review_status")=="rejected"}
     evidence=[]
     for c in read("interop/person-crosswalk.json"):

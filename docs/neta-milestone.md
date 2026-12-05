@@ -8,3 +8,9 @@ This increment extends the source-specific experimental acquisition and offline 
 - Career view: offline source-scoped historical events and person-scoped current observations; only reviewed identifier links bridge them. Not a complete political career.
 - Source policy validator: validates existing manifests, requires license evidence for allowed redistribution. This is not yet a scheduler or a global publication enforcement gate.
 - All new outputs experimental, no existing public IDs changed. Production weekly workflow remains on main and is not altered in this increment. TCPD-IID and ECI affidavit acquisition remain blocked on source acquisition and rights review, not declared complete.
+
+## Weekly staging increment
+- New weekly read-only workflow creates local official observations, source-scoped facts, public-office contacts and pending review candidates. Only aggregate QA is uploaded; public source records remain withheld until rights approval. Scheduled workflows on GitHub run from default branch, so this is not a live weekly schedule until merged.
+- Cross-house hints require exact multi-token name, shared reported state and party. They are advisory, may reflect conflicting simultaneous memberships, and cannot merge people.
+- Fact view also covers current membership and historical term observations; no source date or hash is invented. Reviewed historical events are included in canonical person timelines only after an explicit accepted crosswalk.
+- Existing production refresh remains unchanged. No source-wide publication claim, no final identity benchmark and no bulk affidavit import.

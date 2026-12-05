@@ -28,3 +28,11 @@ class MilestoneTests(unittest.TestCase):
         r=build([p],[source],[source],[],[])
         self.assertIsNone(r["source_timelines"][0]["person_id"])
         self.assertIsNone(r["source_timelines"][0]["events"][0]["start_date"])
+
+    def test_staging_cross_house(self):
+        from collectors.stage_official_refresh import cross_house_candidates
+        a={"namespace":"ls","source_member_id":"1","name":"Example Kumar","state":"X","house":"LS","party":"P","profile_url":"https://example.org"}
+        b=dict(a,person_id="p",house="RS")
+        self.assertEqual(len(cross_house_candidates([a],[b],set(),{})),1)
+        self.assertEqual(cross_house_candidates([a],[b],{("ls","1","p")},{}),[])
+        self.assertEqual(cross_house_candidates([a],[b],set(),{("ls","1"):"p"}),[])

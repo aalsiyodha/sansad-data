@@ -21,6 +21,8 @@ def apply(people,existing,queue,decisions):
         iso(d["reviewed_on"])
         entry=dict(d,review_status="verified" if d["decision"]=="accept" else "rejected",evidence_url=urls[0])
         if entry in output: continue
+        if any((r["namespace"],r["external_id"],r["person_id"])==k and r.get("review_status")=="rejected" for r in output) and d["decision"]=="accept":
+            raise ValueError("rejected link requires explicit correction procedure")
         if k[:2] in accepted and (d["decision"]=="reject" and accepted[k[:2]]==k[2] or d["decision"]=="accept" and accepted[k[:2]]!=k[2]):
             raise ValueError("existing verified link requires explicit correction procedure")
         output.append(entry)
