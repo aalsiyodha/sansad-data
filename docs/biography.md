@@ -7,3 +7,7 @@ Birth dates are source reported; age_on_2024_06_04 is an explicitly dated electi
 Canonical person IDs are populated only via the reviewed registry. The dataset is not a caste/religion inference or targeted contact directory. Use public institutional correspondence separately. Future enrichment can use verified official RS biographies and state legislature/election histories; keep their source and temporal scope distinct.
 
 biography-quality.json measures actual coverage, not targets. No new runtime service is required.
+
+## Historical expansion
+
+Pinned TCPD RS v1.30 and four archived in-rolls biography snapshots now have private enrichment adapters. Birth years never become invented dates, professional labels are retained, and RS observations preserve their term scope. TCPD historical assembly results and in-rolls recent assembly results have a pinned first-position observation adapter. Shared TCPD PID is a review candidate only, not proof of prior MLA membership. No nationwide current MLA roster, exact current MLA ages or reviewed prior-MLA associations have been published. Results are staged outside the repository; CI logs report aggregates only. See historical-biographies.yml.

@@ -1,0 +1,56 @@
+name: Historical biography and assembly career diagnostics
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['collectors/historical_biographies.py','collectors/assembly_career_probe.py','.github/workflows/historical-biographies.yml']
+permissions:
+  contents: read
+jobs:
+  rajya-sabha:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --max-time 90 --retry 2 --proto '=https' 'https://raw.githubusercontent.com/tcpd/rs-data-release/5a11ff1e535bb2569efdab8fcdb3dd8a5cd3e520/TCPD_RSD_1.30_1952_20-07-2022_release.csv' -o /tmp/rs.csv
+          python -m collectors.historical_biographies /tmp/rs.csv /tmp/rs-bio.json
+  archived:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        file: [loksabha_2014.csv, loksabha_2015.csv, rajyasabha_2014.csv, rajyasabha_2015.csv]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - env:
+          BIO_FILE: ${{ matrix.file }}
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --max-time 90 --retry 2 --proto '=https' "https://raw.githubusercontent.com/in-rolls/indian_politician_bios/9f3cac194f65cd1727f75d13a2f8f7aca1830279/data/$BIO_FILE" -o /tmp/bio.csv
+          python -m collectors.historical_biographies /tmp/bio.csv /tmp/bio.json --archive "$BIO_FILE"
+  assembly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: |
+          set -euo pipefail
+          base='https://raw.githubusercontent.com/tcpd/tcpd-ld-data-archive/a194c0681699582e31f2760796ccf89278979660/downloads/All_States'
+          curl --fail --silent --show-error --max-time 120 --retry 2 --proto '=https' "$base/All_States_AE.csv.gz" -o /tmp/ae.gz
+          curl --fail --silent --show-error --max-time 120 --retry 2 --proto '=https' "$base/All_States_GE.csv.gz" -o /tmp/ge.gz
+          curl --fail --silent --show-error --max-time 120 --retry 2 --proto '=https' 'https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/release/AE_2023_2026.csv.gz' -o /tmp/recent.gz
+          python -m collectors.assembly_career_probe /tmp/ae.gz /tmp/recent.gz /tmp/ge.gz /tmp/assembly.json
