@@ -21,4 +21,7 @@ jobs:
           curl --fail --location --retry 3 --max-time 120 --max-filesize 30000000 -o /tmp/rs.csv 'https://raw.githubusercontent.com/tcpd/rs-data-release/main/TCPD_RSD_1.30_1952_20-07-2022_release.csv'
           python -m collectors.import_tcpd_rs /tmp/rs.csv /tmp/rs-normalized.json
           python -c 'import json; d=json.load(open("/tmp/rs-normalized.json")); d.pop("records"); print(json.dumps(d,indent=2))'
-      # No source or derived personal rows uploaded until reuse terms are reviewed.
+      # Normalized rows stay local to this job pending source redistribution permission.
+      - name: Validate historical membership coverage
+        run: |
+          python -c 'import json; from collections import Counter; d=json.load(open("/tmp/rs-normalized.json")); print(json.dumps(dict(Counter((r["start_date"] or "unknown")[:4] for r in d["records"])),sort_keys=True))'
