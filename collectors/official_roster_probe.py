@@ -50,10 +50,11 @@ def parse_page(data, house, term, url, retrieved_on, sha):
             "source_record_id":f"{house}:{term or 'current'}:{native}"})
     return rows,pages
 
-def acquire(house,term=18,sitting=True):
+def acquire(house,term=18,sitting=True,locale='en'):
+    if locale not in ('en','hi'): raise ValueError('unsupported locale')
     result=[]; seen=set(); expected=None
     for page in range(1,101):
-        params={"page":page,"size":100,"locale":"en"}
+        params={"page":page,"size":100,"locale":locale}
         if house=="LS":
             params.update(loksabha=term,sitting=int(sitting),state="",party="",gender="",ageFrom="",ageTo="",noOfTerms="",searchText="",constituency="",month="")
         else:
@@ -65,6 +66,7 @@ def acquire(house,term=18,sitting=True):
             raw=response.read(8_000_001)
         if len(raw)>8_000_000: raise ValueError("oversized page")
         rows,pages=parse_page(json.loads(raw),house,term,url,date.today().isoformat(),hashlib.sha256(raw).hexdigest())
+        for row in rows: row["requested_locale"]=locale
         if expected is None: expected=pages
         if pages!=expected or not rows: raise ValueError("unstable or empty page")
         for row in rows:

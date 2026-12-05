@@ -51,7 +51,8 @@
       "url": "https://prsindia.org/mptrack",
       "cadence": "weekly",
       "redistribution": "review",
-      "adapter": null
+      "adapter": null,
+      "diagnostic_adapter": "collectors.prs_activity_probe"
     }
   ]
 }

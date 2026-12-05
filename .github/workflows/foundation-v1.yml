@@ -30,3 +30,4 @@ jobs:
             dist/data/experimental/relational/
             dist/data/experimental/ls-coverage.json
             dist/data/experimental/fact-view.json
+            dist/data/experimental/career-view.json
