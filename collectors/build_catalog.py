@@ -23,7 +23,8 @@ def build(root=ROOT):
     specs += [(i,'interop/'+p,'json','Sansad Data provisional source crosswalk','See source terms') for i,p in [('interop-directory','directory.json'),('person-crosswalk','person-crosswalk.json'),('seat-crosswalk','seat-crosswalk.json'),('unresolved-profiles','unresolved-profiles.json'),('interop-quality','quality.json')]]
     for p in sorted((data/'interop/pins').glob('*.json')):
         specs.append(('pincode-prefix-'+p.stem,str(p.relative_to(data)),'json','Approximate postal boundary intersection','See embedded source terms'))
-    specs.append(('portrait-references','portraits.json','json','Know More India; Digital Sansad source references','Metadata only; image reuse permission required'))
+    specs.append(('portrait-references','portraits.json','json','Know More India; Digital Sansad source references','Source URL metadata; maintainer authorization asserted, not independently verified'))
+    specs.append(('source-person-portraits','standards/source-person-portraits.json','json','Source-scoped Popolo Person records','Source terms apply'))
     entries=[]
     for id,rel,fmt,source,license in specs:
         p=data/rel

@@ -36,8 +36,21 @@ def validate(t):
 def main():
     data=ROOT/'data'; out=data/'standards'
     tables,observations=project({k:json.loads((data/(k+'.json')).read_text()) for k in ['people','parties','constituencies','membership-observations']})
-    # Popolo image is reserved for a reviewed identity and approved delivery URL.
-    # Reference-only portrait metadata never supplies this field.
+    if (data/"portraits.json").exists():
+        import sys
+        sys.path.insert(0,str(ROOT))
+        from collectors.portrait_index import preferred_images,validate as validate_portraits
+        rows=validate_portraits(json.loads((data/"portraits.json").read_text()))
+        images=preferred_images(rows,tables["persons"],json.loads((data/"reviewed-identity-registry.json").read_text()))
+        for person in tables["persons"]:
+            if person["id"] in images:person["image"]=images[person["id"]]
+        # Source-scoped Popolo persons are separate; do not pretend they are canonical people.
+        scoped={}
+        for r in rows:
+            subject=r["subject"];k=(subject["scheme"],subject["identifier"])
+            if r["reuse_status"]=="maintainer_authorized":scoped.setdefault(k,set()).add(r["original_url"])
+        profiles=json.loads((data/"member-profiles.json").read_text())
+        dump(out/"source-person-portraits.json",[{"id":p["namespace"]+":"+p["source_member_id"],"name":p["name"],"identifiers":[{"scheme":p["namespace"],"identifier":p["source_member_id"]}],"image":next(iter(scoped[(p["namespace"],p["source_member_id"])]))} for p in profiles if len(scoped.get((p["namespace"],p["source_member_id"]),set()))==1])
     dump(out/'popolo.json',tables)
     dump(out/'membership-provenance.json',observations)
     resources=[]

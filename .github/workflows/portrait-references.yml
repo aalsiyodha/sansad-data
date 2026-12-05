@@ -34,6 +34,7 @@ jobs:
       - run: |
           set -euo pipefail
           python -m collectors.portrait_index
+          python collectors/export_standards.py --phase tables
           python collectors/build_catalog.py
           python collectors/export_standards.py --phase catalog
           python collectors/validate_catalog.py
@@ -41,7 +42,7 @@ jobs:
           python collectors/build_portal.py
           git config user.name sansad-data-bot
           git config user.email sansad-data-bot@users.noreply.github.com
-          git add data/portraits.json data/catalog.json data/standards/catalog.jsonld DATASETS.md llm/llms-full.txt
+          git add data/portraits.json data/catalog.json data/standards/ DATASETS.md llm/llms-full.txt
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Publish source-scoped portrait reference index"
           git push origin HEAD:main

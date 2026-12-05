@@ -83,7 +83,10 @@
         ]
       },
       "reuse_status": {
-        "const": "permission_required"
+        "enum": [
+          "permission_required",
+          "maintainer_authorized"
+        ]
       },
       "license_url": {
         "type": "null"

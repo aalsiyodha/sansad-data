@@ -13,7 +13,8 @@ class PortraitTests(unittest.TestCase):
         people=[{"id":"p"}];links=[{"namespace":p["namespace"],"external_id":"1","person_id":"p","review_status":"verified","evidence_url":"https://sansad.in/","reviewed_by":"reviewer","reviewed_on":"2026-12-05"}]
         r=validate(references([p],people,links))
         self.assertEqual(r[0]["person_id"],"p")
-        self.assertEqual(preferred_images(r,people,links),{})
+        self.assertEqual(preferred_images(r,people,links),{"p":p["portrait_url"]})
     def test_url(self):
+        self.assertEqual(official_url("https://sansad.in/getFile/dms/fetch/example?source=dsp2"),"https://sansad.in/getFile/dms/fetch/example?source=dsp2")
         for u in ("https://sansad.in.evil.test/x","http://sansad.in/x","https://sansad.in:8080/x","https://user@sansad.in/x","https://sansad.in/x?token=x"):
             self.assertIsNone(official_url(u))

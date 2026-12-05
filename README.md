@@ -29,7 +29,7 @@ Sansad Data brings fragmented Indian parliamentary records into documented, reus
 | Parliamentary questions | 393,513 metadata observations, LS13–18 | [Term files](data/external/knowmoreindia/questions/) · [Bulk releases](https://github.com/aalsiyodha/sansad-data/releases) |
 | National party directory | 6 parties; partial institutional contacts | [JSON](data/party-directory.json) · [CSV](data/party-contacts.csv) |
 | Legislative relationships | Institutions, terms and boundary editions | [JSON](data/legislative-model.json) · [Model](docs/legislative-versions.md) |
-| Portraits | 545 source URLs; 2 independently licensed archived images | [Portrait release](https://github.com/aalsiyodha/sansad-data/releases/tag/portraits-43fffd9d387109dd) · [Reference index and integration](docs/portraits.md) |
+| Portraits | 545 source URLs; 2 independently licensed archived images | [Portrait release](https://github.com/aalsiyodha/sansad-data/releases/tag/portraits-43fffd9d387109dd) · [Portrait integration](docs/portraits.md) · [Source-scoped Popolo portraits](data/standards/source-person-portraits.json) |
 
 **[All datasets and current availability →](DATASETS.md)** · [Machine-readable catalogue](data/catalog.json)
 

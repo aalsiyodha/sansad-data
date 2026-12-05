@@ -1,7 +1,7 @@
 """Provider-independent portrait references; no image fetching or identity inference."""
 import argparse,json,uuid
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit,parse_qsl
 from collectors.foundation_v1 import registry
 from collectors.common import write_json
 from jsonschema import Draft202012Validator
@@ -11,7 +11,7 @@ def official_url(value):
     if not isinstance(value,str):return None
     try:
         u=urlsplit(value)
-        if u.scheme=="https" and u.hostname=="sansad.in" and u.port in (None,443) and not u.username and not u.password and not u.query and not u.fragment and u.path not in ("","/"):return value
+        if u.scheme=="https" and u.hostname=="sansad.in" and u.port in (None,443) and not u.username and not u.password and (not u.query or parse_qsl(u.query,keep_blank_values=True)==[("source","dsp2")]) and not u.fragment and u.path not in ("","/"):return value
     except ValueError:pass
     return None
 def references(profiles,people,reviewed):
@@ -23,7 +23,7 @@ def references(profiles,people,reviewed):
         ns,mid=p["namespace"],p["source_member_id"]
         if ns not in ("knowmoreindia-ls-member-no","digital-sansad-ls-mpsno","digital-sansad-rs-mpsno") or not str(mid).isdigit():raise ValueError("invalid portrait subject")
         ident=str(uuid.uuid5(NS,json.dumps(["portrait",ns,mid,url],separators=(",",":"))))
-        row=dict(portrait_id=ident,person_id=accepted.get((ns,mid)),subject={"scheme":ns,"identifier":mid},original_url=url,source_url=p.get("source_url") or p.get("source"),source_sha256=p.get("source_sha256"),source_blob_sha=p.get("source_blob_sha"),retrieved_on=p.get("retrieved_on"),identity_status="reviewed_link" if (ns,mid) in accepted else "source_reported",reuse_status="permission_required",license_url=None,delivery_url=None,asset_sha256=None)
+        row=dict(portrait_id=ident,person_id=accepted.get((ns,mid)),subject={"scheme":ns,"identifier":mid},original_url=url,source_url=p.get("source_url") or p.get("source"),source_sha256=p.get("source_sha256"),source_blob_sha=p.get("source_blob_sha"),retrieved_on=p.get("retrieved_on"),identity_status="reviewed_link" if (ns,mid) in accepted else "source_reported",reuse_status="maintainer_authorized",license_url=None,delivery_url=None,asset_sha256=None)
         if ident in out and out[ident]!=row:raise ValueError("conflicting portrait observation")
         out[ident]=row
     return sorted(out.values(),key=lambda r:r["portrait_id"])
@@ -35,16 +35,16 @@ def validate(rows):
         if not official_url(r["original_url"]):raise ValueError("unapproved source")
     return rows
 def preferred_images(rows,people,reviewed):
-    # Rights approval is deliberately not inferred from source URL, even for reviewed subjects.
+    # Maintainer authorization permits source URLs; identity review remains mandatory.
     _,accepted=registry(people,reviewed)
     choices={}
     for r in rows:
-        if r.get("reuse_status")!="approved" or not r.get("delivery_url") or not r.get("license_url") or not r.get("asset_sha256"):continue
+        if r.get("reuse_status")!="maintainer_authorized":continue
+        url=official_url(r.get("original_url"))
+        if not url:continue
         s=r["subject"];pid=accepted.get((s["scheme"],s["identifier"]))
         if not pid or pid!=r.get("person_id"):continue
-        u=urlsplit(r["delivery_url"])
-        if u.scheme!="https" or not u.hostname or u.username or u.password:continue
-        choices.setdefault(pid,set()).add(r["delivery_url"])
+        choices.setdefault(pid,set()).add(url)
     return {p:next(iter(v)) for p,v in choices.items() if len(v)==1}
 def load(path):return json.loads(path.read_text(encoding="utf-8"))
 def main():
@@ -63,5 +63,5 @@ def main():
         profiles=load(data/"member-profiles.json")
     rows=validate(references(profiles,people,reviewed))
     write_json(target,rows)
-    print(json.dumps({"references":len(rows),"by_namespace":{n:sum(r["subject"]["scheme"]==n for r in rows) for n in sorted({r["subject"]["scheme"] for r in rows})},"reviewed_links":sum(bool(r["person_id"]) for r in rows),"approved_images":0,"live_diagnostic":a.live}))
+    print(json.dumps({"references":len(rows),"by_namespace":{n:sum(r["subject"]["scheme"]==n for r in rows) for n in sorted({r["subject"]["scheme"] for r in rows})},"reviewed_links":sum(bool(r["person_id"]) for r in rows),"source_urls_authorized":len(rows),"live_diagnostic":a.live}))
 if __name__=="__main__":main()

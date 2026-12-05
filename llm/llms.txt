@@ -35,6 +35,7 @@
 - [PIN mapping](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/pincode-index.json): approximate overlap; see [method](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/pincode.md).
 - [Legislative model](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/legislative-model.json): versioned institutional model.
 - [Portrait references](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/portraits.json): check catalogue availability; source-scoped metadata, no permission implied.
+- [Source-scoped Popolo portraits](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/source-person-portraits.json): image URLs keyed by source identifiers; not canonical identity joins.
 - [Portrait policy](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/portraits.md): partial archive and rights.
 
 Main URLs are discovery references. Pin a common publication commit. No verified question-to-person or PIN-to-person join. Check catalogue before relying on any dataset.
