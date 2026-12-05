@@ -20,7 +20,10 @@ jobs:
       - run: cp data/experimental/profile-view.json /tmp/profile-first.json
       - run: python -m collectors.build_profile_view
       - run: cmp /tmp/profile-first.json data/experimental/profile-view.json
+      - run: python -m collectors.build_identity_review_queue
       - uses: actions/upload-artifact@v4
         with:
           name: experimental-profile-view
-          path: data/experimental/profile-view.json
+          path: |
+            data/experimental/profile-view.json
+            data/experimental/identity-review-queue.json
