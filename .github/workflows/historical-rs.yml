@@ -18,7 +18,7 @@ jobs:
           python-version: '3.12'
       - name: Download and validate pinned source locally
         run: |
-          curl --fail --location --retry 3 --max-time 120 --max-filesize 30000000 -o /tmp/rs.csv 'https://raw.githubusercontent.com/tcpd/rs-data-release/main/TCPD_RSD_1.30_1952_20-07-2022_release.csv'
+          curl --fail --location --retry 3 --max-time 120 --max-filesize 30000000 -o /tmp/rs.csv 'https://raw.githubusercontent.com/tcpd/rs-data-release/5a11ff1e535bb2569efdab8fcdb3dd8a5cd3e520/TCPD_RSD_1.30_1952_20-07-2022_release.csv'
           python -m collectors.import_tcpd_rs /tmp/rs.csv /tmp/rs-normalized.json
           python -c 'import json; d=json.load(open("/tmp/rs-normalized.json")); d.pop("records"); print(json.dumps(d,indent=2))'
       # Normalized rows stay local to this job pending source redistribution permission.
