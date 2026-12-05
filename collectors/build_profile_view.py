@@ -6,11 +6,14 @@ import hashlib
 import json
 from pathlib import Path
 from collections import defaultdict
+from collectors.foundation_v1 import registry, project_profiles
 
 def load(root, path):
     return json.loads((root / path).read_text(encoding="utf-8"))
 
-def build(people, memberships, profiles, terms, crosswalk):
+def build(people, memberships, profiles, terms, crosswalk, reviewed=None):
+    reviewed = reviewed or []
+    _, accepted = registry(people, reviewed)
     persons = {}
     for p in people:
         pid = p["id"]
@@ -47,6 +50,8 @@ def build(people, memberships, profiles, terms, crosswalk):
         candidates[key].add(pid)
         reverse[pid].add(key)
     for key, ids in candidates.items():
+        if key in accepted:
+            continue
         source_profiles[key]["candidate_person_ids"] = sorted(ids)
         if len(ids) == 1:
             pid = next(iter(ids))
@@ -54,17 +59,23 @@ def build(people, memberships, profiles, terms, crosswalk):
                 persons[pid]["candidate_source_profiles"].append(
                     {"namespace":key[0],"source_member_id":key[1],
                      "status":"provisional_exact_multi_field"})
+    resolved, unresolved = project_profiles(people, reviewed, {"source_profiles":profiles,"historical_memberships":terms})
+    for p in resolved:
+        target=persons[p["person_id"]]
+        target["identity_status"]=p["identity_status"]
+        target["verified_external_ids"]=p["external_ids"]
+        target["verified_records"]=p["records"]
     return {"profiles":[persons[k] for k in sorted(persons)],
             "source_profiles":[source_profiles[k] for k in sorted(source_profiles)],
             "quality":{"person_records":len(persons),"source_profiles":len(source_profiles),
                        "historical_term_observations":len(terms),
                        "unambiguous_candidate_links":sum(len(p["candidate_source_profiles"]) for p in persons.values()),
-                       "verified_links":0,"complete_historical_roster":False}}
+                       "verified_links":len(accepted),"complete_historical_roster":False}}
 
 def main():
     root = Path(".")
     paths = ["data/people.json","data/membership-observations.json","data/member-profiles.json",
-             "data/historical-memberships.json","data/interop/person-crosswalk.json"]
+             "data/historical-memberships.json","data/interop/person-crosswalk.json","data/reviewed-identity-registry.json"]
     result = build(*(load(root,p) for p in paths))
     result["input_sha256"] = {p:hashlib.sha256((root/p).read_bytes()).hexdigest() for p in paths}
     output = root/"data/experimental/profile-view.json"
