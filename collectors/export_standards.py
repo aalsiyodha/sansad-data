@@ -20,8 +20,8 @@ def project(data):
         m=dict(id=o['id'],person_id=o['person_id'],organization_id='house:'+o['house'],role='Member of Parliament')
         if o['constituency_id']: m['post_id']='post:'+o['constituency_id']
         memberships.append(m)
-        memberships.append(dict(id=m['id']+':party',person_id=o['person_id'],organization_id=o['party_id'],role='Reported party affiliation'))
-        provenance.append(dict(membership_id=m['id'],party_id=o['party_id'],observed_on=o['observed_on'],status=o['status'],source=o['provenance']))
+        if o.get('party_id'): memberships.append(dict(id=m['id']+':party',person_id=o['person_id'],organization_id=o['party_id'],role='Reported party affiliation'))
+        provenance.append(dict(membership_id=m['id'],party_id=o.get('party_id'),observed_on=o['observed_on'],status=o['status'],source=o['provenance']))
     tables=dict(persons=persons,organizations=organizations,areas=areas,posts=posts,memberships=memberships)
     validate(tables)
     return tables,provenance
@@ -39,7 +39,10 @@ def main():
     dump(out/'popolo.json',tables)
     dump(out/'membership-provenance.json',observations)
     resources=[]
-    identifiers=list(csv.DictReader((data/'identifiers.csv').open(encoding='utf-8'))) if (data/'identifiers.csv').exists() else []
+    identifiers=[]
+    if (data/'identifiers.csv').exists():
+        with (data/'identifiers.csv').open(encoding='utf-8',newline='') as f:
+            identifiers=list(csv.DictReader(f))
     fields=['person_id','namespace','external_id','review_status','evidence_url']
     write_csv(out/'identifiers.csv',identifiers,fields)
     resources.append(dict(name='identifiers',path='identifiers.csv',format='csv',schema=dict(fields=[dict(name=k,type='string') for k in fields],primaryKey=['namespace','external_id'])))
@@ -57,5 +60,5 @@ def main():
         uri='https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/'+e['path']
         datasets.append({'@id':BASE+'#'+e['id'],'@type':'dcat:Dataset','dct:title':e['id'],'dct:source':e['source'],'dcat:distribution':{'@type':'dcat:Distribution','dcat:downloadURL':{'@id':uri},'dcat:byteSize':e['bytes'],'dcat:mediaType':{'json':'application/json','csv':'text/csv','jsonl':'application/x-ndjson','jsonld':'application/ld+json'}.get(e['format'],'application/octet-stream'),'dct:description':'Mutable discovery URL; pin the publication commit for reproducibility. SHA256: '+e['sha256']}})
     dump(out/'catalog.jsonld',{'@context':{'dcat':'http://www.w3.org/ns/dcat#','dct':'http://purl.org/dc/terms/'},'@id':BASE+'#catalog','@type':'dcat:Catalog','dct:title':'Sansad Data','dcat:dataset':datasets})
-    dump(out/'provenance.jsonld',{'@context':{'prov':'http://www.w3.org/ns/prov#','dct':'http://purl.org/dc/terms/'},'@graph':[{'@id':BASE+'#'+o['membership_id']+suffix,'@type':'prov:Entity','prov:wasDerivedFrom':{'@id':(o['source'].get('retrieved_url') or o['source']['official_directory'])},'dct:description':o['source']['source'],'dct:date':o['observed_on']} for o in observations for suffix in ('',':party')]})
+    dump(out/'provenance.jsonld',{'@context':{'prov':'http://www.w3.org/ns/prov#','dct':'http://purl.org/dc/terms/'},'@graph':[{'@id':BASE+'#'+o['membership_id']+suffix,'@type':'prov:Entity','prov:wasDerivedFrom':{'@id':(o['source'].get('retrieved_url') or o['source']['official_directory'])},'dct:description':o['source']['source'],'dct:date':o['observed_on']} for o in observations for suffix in (('',':party') if o.get('party_id') else ('',))]})
 if __name__=='__main__': main()
