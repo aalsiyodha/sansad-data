@@ -8,6 +8,7 @@ import hashlib
 import json
 from datetime import datetime
 from pathlib import Path
+from collectors.historical_contracts import membership
 
 SOURCE = "https://github.com/tcpd/rs-data-release"
 BLOB = "151166a55fcc5a70da278a74f015c6b152f57cce"
@@ -27,10 +28,22 @@ def parse_date(v):
             pass
     return None
 
+REQUIRED = {'ID','Member_Name','Term_No','Start_Date','End_Date_Actual','End_Date_Term','State','Party','Nominated','Type','Reason_of_Vacation'}
+
+def verify_blob(raw, expected=BLOB):
+    digest=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\x00'+raw).hexdigest()
+    if digest!=expected:
+        raise ValueError('unexpected upstream blob; review before updating')
+    return digest
+
 def build(rows):
+    if hasattr(rows,'fieldnames') and not REQUIRED.issubset(rows.fieldnames or []):
+        raise ValueError('missing required columns: '+str(sorted(REQUIRED-set(rows.fieldnames or []))))
     records=[]
     seen=set()
-    for row in rows:
+    for index, row in enumerate(rows,1):
+        if not REQUIRED.issubset(row) or any(row[k] is None for k in REQUIRED):
+            raise ValueError('missing required fields in source row '+str(index))
         sid=clean(row["ID"])
         name=clean(row["Member_Name"])
         if not sid or not name:
@@ -56,7 +69,15 @@ def build(rows):
             "party":clean(row["Party"]),"state":clean(row["State"]),
             "nominated_raw":clean(row["Nominated"]),"source_status_as_of_2022_07_20":clean(row["Type"]),
             "reason_for_vacation":clean(row["Reason_of_Vacation"]),
-            "source_url":SOURCE,"source_release":"1.30","warnings":warnings})
+            "source_url":SOURCE,"source_release":"1.30","warnings":warnings,
+            "source_record_id":BLOB+":"+str(index)})
+        # Retain source anomalies, but do not promote invalid intervals.
+        candidate=dict(records[-1],lok_sabha_number=None,end_date=actual)
+        try:
+            membership(candidate)
+            records[-1]["membership_contract_status"]="valid"
+        except ValueError:
+            records[-1]["membership_contract_status"]="quarantined"
     if not records:
         raise ValueError("empty historical import")
     return records
@@ -67,9 +88,7 @@ def main():
     p.add_argument("output",type=Path)
     args=p.parse_args()
     raw=args.input.read_bytes()
-    git_hash=hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()
-    if git_hash!=BLOB:
-        raise ValueError("unexpected upstream blob; review before updating")
+    git_hash=verify_blob(raw)
     with args.input.open(encoding="utf-8-sig",newline="") as f:
         records=build(csv.DictReader(f))
     report={"source":SOURCE,"source_blob_sha":git_hash,"input_sha256":hashlib.sha256(raw).hexdigest(),
