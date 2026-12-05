@@ -300,9 +300,9 @@
       "license": "See source terms",
       "schema_version": "0.1",
       "status": "published_snapshot",
-      "records": 781,
-      "bytes": 125748,
-      "sha256": "ec82a0de52daca0df8e713ffee671c8f3a2f20d25a479ef3c2e18a05d9192d22"
+      "records": 1562,
+      "bytes": 263985,
+      "sha256": "6bec32773cac2d56d5ff3ced9b2b42cfba7d4204c89dcb57214a328f1d790173"
     },
     {
       "id": "standards-identifiers",
@@ -311,8 +311,10 @@
       "source": "Sansad Data projection",
       "license": "See source terms",
       "schema_version": "0.1",
-      "status": "not_published",
-      "records": null
+      "status": "published_snapshot",
+      "records": 781,
+      "bytes": 118656,
+      "sha256": "e06c0da74b094bf439f34d0bde2f576801d91ba7c19205f4d557aeb9ca62137c"
     },
     {
       "id": "standards-popolo",
@@ -323,8 +325,8 @@
       "schema_version": "0.1",
       "status": "published_snapshot",
       "records": null,
-      "bytes": 542437,
-      "sha256": "6869da8a885bc2d76dc6fc519771b23b3b8199e06672161d6479178511e6db9f"
+      "bytes": 752526,
+      "sha256": "5547e7ba1c2c44cdf0a701fbce19236afd998917af2dec2d24eb6c906b2bea4b"
     },
     {
       "id": "standards-membership-provenance",
@@ -347,8 +349,8 @@
       "schema_version": "0.1",
       "status": "published_snapshot",
       "records": null,
-      "bytes": 2532,
-      "sha256": "7c6afcb65fb1a89736bd51555f8a4ab29ee845505505ffad567aa0ecd2038559"
+      "bytes": 3211,
+      "sha256": "29e2bd8e52ba62288883763fa0403c18552bdabf01970d318de77b611eac9865"
     },
     {
       "id": "standards-provenance",
@@ -359,8 +361,8 @@
       "schema_version": "0.1",
       "status": "published_snapshot",
       "records": null,
-      "bytes": 310961,
-      "sha256": "badc65f3095eb3d29a188aa880c67398f9451d3fc6ae4047a1204b97db850623"
+      "bytes": 691491,
+      "sha256": "0e37f872a79690d84dfb62244c2c0f118291a6c9a0f61d2f71995b29bdbd1e6c"
     },
     {
       "id": "member-profiles",
@@ -1529,12 +1531,24 @@
       "path": "data/portraits.json",
       "format": "json",
       "source": "Know More India; Digital Sansad source references",
-      "license": "Metadata only; image reuse permission required",
+      "license": "Source URL metadata; maintainer authorization asserted, not independently verified",
       "schema_version": "0.1",
       "status": "published_snapshot",
-      "records": 0,
-      "bytes": 3,
-      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+      "records": 545,
+      "bytes": 359126,
+      "sha256": "53ff9b18cbc84b747057e32c7f5651dda5abf1e435732ec81cce8e95d7fa7b7d"
+    },
+    {
+      "id": "source-person-portraits",
+      "path": "data/standards/source-person-portraits.json",
+      "format": "json",
+      "source": "Source-scoped Popolo Person records",
+      "license": "Source terms apply",
+      "schema_version": "0.1",
+      "status": "published_snapshot",
+      "records": 545,
+      "bytes": 167992,
+      "sha256": "19608447ef56d274749fc80ff7425dadf415ef3746deb0a993217ba24428fd33"
     }
   ],
   "roster_status": {

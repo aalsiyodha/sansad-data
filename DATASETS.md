@@ -28,8 +28,8 @@ Use main for discovery; pin the publication commit for reproducibility.
 | standards-organizations | 60 | csv | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/organizations.csv) |
 | standards-areas | 540 | csv | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/areas.csv) |
 | standards-posts | 540 | csv | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/posts.csv) |
-| standards-memberships | 781 | csv | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/memberships.csv) |
-| standards-identifiers | — | csv | not_published | — |
+| standards-memberships | 1562 | csv | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/memberships.csv) |
+| standards-identifiers | 781 | csv | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/identifiers.csv) |
 | standards-popolo | — | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/popolo.json) |
 | standards-membership-provenance | 781 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/membership-provenance.json) |
 | standards-datapackage | — | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/datapackage.json) |
@@ -120,7 +120,8 @@ Use main for discovery; pin the publication commit for reproducibility.
 | pincode-prefix-83 | 114 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/83.json) |
 | pincode-prefix-84 | 376 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/84.json) |
 | pincode-prefix-85 | 145 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/interop/pins/85.json) |
-| portrait-references | 0 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/portraits.json) |
+| portrait-references | 545 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/portraits.json) |
+| source-person-portraits | 545 | json | published_snapshot | [Download](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/source-person-portraits.json) |
 
 ## Question coverage
 

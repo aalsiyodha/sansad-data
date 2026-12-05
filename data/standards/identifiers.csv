@@ -1,0 +1,782 @@
+person_id,namespace,external_id,review_status,evidence_url
+person:5ecbfa24-13ab-5497-bcb1-fd978de73a08,rti-wiki-observation-key,ls|andaman and nicobar islands|shri bishnu pada ray,provisional,https://righttoinformation.wiki/
+person:5bd3d8ce-6f8a-5e64-b18e-d72cf7a11d7a,rti-wiki-observation-key,ls|andhra pradesh|dr. byreddy shabari,provisional,https://righttoinformation.wiki/
+person:90113d22-8058-5e4b-83c5-50a16b04c4b1,rti-wiki-observation-key,ls|andhra pradesh|dr. c m ramesh,provisional,https://righttoinformation.wiki/
+person:af921ecc-a202-5474-b904-8d97e1ea31d5,rti-wiki-observation-key,ls|andhra pradesh|dr. chandra sekhar pemmasani,provisional,https://righttoinformation.wiki/
+person:48cfab1a-5cc4-5cb0-a14b-e7e2d5280b18,rti-wiki-observation-key,ls|andhra pradesh|dr. d. purandeswari,provisional,https://righttoinformation.wiki/
+person:9247d7a7-6207-5d25-aa55-16cbe45d9155,rti-wiki-observation-key,ls|andhra pradesh|dr. gumma thanuja rani,provisional,https://righttoinformation.wiki/
+person:44c6ae04-3cd4-5a2e-bca9-3dda3bbec792,rti-wiki-observation-key,ls|andhra pradesh|shri appalanaidu kalisetti,provisional,https://righttoinformation.wiki/
+person:11aa46e5-2fbc-565d-a8ea-84e56f51c1c1,rti-wiki-observation-key,ls|andhra pradesh|shri b k parthasarathi,provisional,https://righttoinformation.wiki/
+person:4510b876-d742-5131-ada7-9025294cf7d6,rti-wiki-observation-key,ls|andhra pradesh|shri balashowry vallabhaneni,provisional,https://righttoinformation.wiki/
+person:2ed6dd69-4ba6-58ed-bcc7-184c4f893222,rti-wiki-observation-key,ls|andhra pradesh|shri bastipati nagaraju,provisional,https://righttoinformation.wiki/
+person:33931993-e6d8-5aa4-b4e9-4abd87e8e0cc,rti-wiki-observation-key,ls|andhra pradesh|shri daggumalla prasada rao,provisional,https://righttoinformation.wiki/
+person:72759f75-b6ad-5cfd-9b8d-6821a554aafb,rti-wiki-observation-key,ls|andhra pradesh|shri g lakshminarayana,provisional,https://righttoinformation.wiki/
+person:e8c894c8-bd42-5ea9-b5f6-9f1f71f452ed,rti-wiki-observation-key,ls|andhra pradesh|shri g m harish balayogi,provisional,https://righttoinformation.wiki/
+person:045b156b-3467-5fd6-9e97-f234aeac93f9,rti-wiki-observation-key,ls|andhra pradesh|shri kesineni sivanath,provisional,https://righttoinformation.wiki/
+person:46cb9edf-fe44-55c0-b9e4-8a8f585515f8,rti-wiki-observation-key,ls|andhra pradesh|shri kinjarapu rammohan naidu,provisional,https://righttoinformation.wiki/
+person:40ef06de-a1c8-5118-8a38-2b8b94fd95b5,rti-wiki-observation-key,ls|andhra pradesh|shri krishna prasad tenneti,provisional,https://righttoinformation.wiki/
+person:99912359-d067-5ea7-97b6-c28b62211545,rti-wiki-observation-key,ls|andhra pradesh|shri lavu sri krishna devarayalu,provisional,https://righttoinformation.wiki/
+person:e4affb10-03de-57d8-8c10-7b83ae486020,rti-wiki-observation-key,ls|andhra pradesh|shri maddila gurumoorthy,provisional,https://righttoinformation.wiki/
+person:ec7fe835-afdc-5b1f-a5a8-96459db07e25,rti-wiki-observation-key,ls|andhra pradesh|shri magunta sreenivasulu reddy,provisional,https://righttoinformation.wiki/
+person:6897ccce-5ab1-58bd-b700-62f81f6dad71,rti-wiki-observation-key,ls|andhra pradesh|shri p v midhun reddy,provisional,https://righttoinformation.wiki/
+person:0e85d693-8572-5d49-81d0-b8f496a822f4,rti-wiki-observation-key,ls|andhra pradesh|shri prabhakar reddy vemireddy,provisional,https://righttoinformation.wiki/
+person:944d5fe7-607d-5c41-81e8-109e92c7fd96,rti-wiki-observation-key,ls|andhra pradesh|shri putta mahesh kumar,provisional,https://righttoinformation.wiki/
+person:c9adaff9-534e-5d0f-ba6d-21e189d56d62,rti-wiki-observation-key,ls|andhra pradesh|shri sribharat mathukumilli,provisional,https://righttoinformation.wiki/
+person:a4d8bdd6-d7f8-5ec3-857a-21efd6841eb7,rti-wiki-observation-key,ls|andhra pradesh|shri srinivasa varma b j p varma bhupathiraju,provisional,https://righttoinformation.wiki/
+person:10f6735a-63d8-5f33-bedd-c6d3a62f4b0b,rti-wiki-observation-key,ls|andhra pradesh|shri tangella uday srinivas,provisional,https://righttoinformation.wiki/
+person:9839817d-e14a-5317-86d9-2afd0ee2a8d5,rti-wiki-observation-key,ls|andhra pradesh|shri y s avinash reddy,provisional,https://righttoinformation.wiki/
+person:ede3085c-7263-53cc-a641-f96033071a1d,rti-wiki-observation-key,ls|arunachal pradesh|shri kiren rijiju,provisional,https://righttoinformation.wiki/
+person:ef9b06f8-80f4-59ef-816c-89c02f923b83,rti-wiki-observation-key,ls|arunachal pradesh|shri tapir gao,provisional,https://righttoinformation.wiki/
+person:00757ca7-63c2-55f3-b1c5-334b01811f67,rti-wiki-observation-key,ls|assam|md. rakibul hussain,provisional,https://righttoinformation.wiki/
+person:e62c53a1-45b4-5cfb-b543-61f5d2f46762,rti-wiki-observation-key,ls|assam|shri amarsing tisso,provisional,https://righttoinformation.wiki/
+person:b88efb4b-8ff8-5419-838b-e741835d618a,rti-wiki-observation-key,ls|assam|shri dilip saikia,provisional,https://righttoinformation.wiki/
+person:18864e73-8a44-58f0-98fb-7d1d87641134,rti-wiki-observation-key,ls|assam|shri gaurav gogoi,provisional,https://righttoinformation.wiki/
+person:dab674f9-ea0d-59c6-93c7-6d2e8ec6cf00,rti-wiki-observation-key,ls|assam|shri joyanta basumatary,provisional,https://righttoinformation.wiki/
+person:f431dea1-d5f6-575d-81b3-a4d874dbd787,rti-wiki-observation-key,ls|assam|shri kamakhya prasad tasa,provisional,https://righttoinformation.wiki/
+person:aa0f6268-ba67-51bd-be83-7b1726970bae,rti-wiki-observation-key,ls|assam|shri kripanath mallah,provisional,https://righttoinformation.wiki/
+person:e9a1faba-12ea-51d8-8bcf-66838bddb6b5,rti-wiki-observation-key,ls|assam|shri parimal suklabaidya,provisional,https://righttoinformation.wiki/
+person:eb1d1e8f-f805-5803-8bb5-3cb8fd73fe90,rti-wiki-observation-key,ls|assam|shri phani bhusan choudhury,provisional,https://righttoinformation.wiki/
+person:b928fb41-4f33-5516-949d-fb7191f20fdd,rti-wiki-observation-key,ls|assam|shri pradan baruah,provisional,https://righttoinformation.wiki/
+person:bb4c032c-ade6-5fe1-8626-b42a0b0ccda1,rti-wiki-observation-key,ls|assam|shri ranjit dutta,provisional,https://righttoinformation.wiki/
+person:8f565860-a278-58bf-a28e-28ca19b149f1,rti-wiki-observation-key,ls|assam|shri sarbananda sonowal,provisional,https://righttoinformation.wiki/
+person:9dc1929a-f553-5c24-8737-fc7664ed8c96,rti-wiki-observation-key,ls|assam|smt. bijuli kalita medhi,provisional,https://righttoinformation.wiki/
+person:7bf8845c-e45a-5875-890c-0fae6edc00c8,rti-wiki-observation-key,ls|bihar|dr. alok kumar suman,provisional,https://righttoinformation.wiki/
+person:566fca02-927d-5d3c-93c2-9e09bf6e4271,rti-wiki-observation-key,ls|bihar|dr. mohammad jawed,provisional,https://righttoinformation.wiki/
+person:fc5693e3-3aff-5347-995f-2bca069e3a87,rti-wiki-observation-key,ls|bihar|dr. raj bhushan choudhary,provisional,https://righttoinformation.wiki/
+person:8f36ce7b-6a89-59b8-9f14-a6031ebad6fc,rti-wiki-observation-key,ls|bihar|dr. sanjay jaiswal,provisional,https://righttoinformation.wiki/
+person:7709485a-4e64-57db-8b34-4927bb0f9d0e,rti-wiki-observation-key,ls|bihar|shri abhay kumar sinha,provisional,https://righttoinformation.wiki/
+person:d8bedef6-5d95-573a-83bf-6be139c97258,rti-wiki-observation-key,ls|bihar|shri ajay kumar mandal,provisional,https://righttoinformation.wiki/
+person:ea8c6db6-44bb-5fa1-92c4-63fa76107942,rti-wiki-observation-key,ls|bihar|shri arun bharti,provisional,https://righttoinformation.wiki/
+person:9bb79bc6-271b-5bfb-8af9-84c4b23037e6,rti-wiki-observation-key,ls|bihar|shri ashok kumar yadav,provisional,https://righttoinformation.wiki/
+person:04fcb768-1033-527e-84b3-e87499196918,rti-wiki-observation-key,ls|bihar|shri chirag paswan,provisional,https://righttoinformation.wiki/
+person:54c2df6a-27e1-5ee8-aeb0-1b6c52100a4d,rti-wiki-observation-key,ls|bihar|shri devesh chandra thakur,provisional,https://righttoinformation.wiki/
+person:725a7077-324c-5589-9a00-a084fd73ab77,rti-wiki-observation-key,ls|bihar|shri dileshwar kamait,provisional,https://righttoinformation.wiki/
+person:f3ef0141-375f-5fef-80d5-ba7161401670,rti-wiki-observation-key,ls|bihar|shri dinesh chandra yadav,provisional,https://righttoinformation.wiki/
+person:b7381dcf-9b38-58b8-9ec6-6c566982afe7,rti-wiki-observation-key,ls|bihar|shri giridhari yadav,provisional,https://righttoinformation.wiki/
+person:e602a9a0-0329-55e5-9306-4ec79cc8f39a,rti-wiki-observation-key,ls|bihar|shri giriraj singh,provisional,https://righttoinformation.wiki/
+person:3bb1cd49-03f3-51b6-9475-e85ab9fa4b68,rti-wiki-observation-key,ls|bihar|shri gopal jee thakur,provisional,https://righttoinformation.wiki/
+person:86aa2e7a-6ece-5086-bbee-794814fdfa3f,rti-wiki-observation-key,ls|bihar|shri janardan singh sigriwal,provisional,https://righttoinformation.wiki/
+person:eadfc3af-2e9f-5498-8ff7-44198defbdc4,rti-wiki-observation-key,ls|bihar|shri jitan ram manjhi,provisional,https://righttoinformation.wiki/
+person:bad11335-5866-5f3e-8e4f-4d65000c8f84,rti-wiki-observation-key,ls|bihar|shri kaushalendra kumar,provisional,https://righttoinformation.wiki/
+person:f0e6014b-e90b-5b2f-8de6-4735aff7ee91,rti-wiki-observation-key,ls|bihar|shri manoj kumar,provisional,https://righttoinformation.wiki/
+person:b0e7e34a-31d5-5864-af46-a7d63e1b4703,rti-wiki-observation-key,ls|bihar|shri nityanand rai,provisional,https://righttoinformation.wiki/
+person:59f678a8-0c09-5ceb-9910-5cebb9bfe9d0,rti-wiki-observation-key,ls|bihar|shri pradeep kumar singh,provisional,https://righttoinformation.wiki/
+person:f1eb068d-8ba3-52b9-aa9d-f8194948572f,rti-wiki-observation-key,ls|bihar|shri radha mohan singh,provisional,https://righttoinformation.wiki/
+person:f765ee82-b090-59ee-94b4-1fc1c02a75b4,rti-wiki-observation-key,ls|bihar|shri raja ram singh,provisional,https://righttoinformation.wiki/
+person:40b0ab36-ef54-559f-8553-4d7ceea5d4d0,rti-wiki-observation-key,ls|bihar|shri rajesh ranjan,provisional,https://righttoinformation.wiki/
+person:fedac07d-19fb-51c6-bfdf-b3af502309e1,rti-wiki-observation-key,ls|bihar|shri rajesh verma,provisional,https://righttoinformation.wiki/
+person:5f84b699-42cb-542a-9720-ae62a494c8cc,rti-wiki-observation-key,ls|bihar|shri rajiv pratap rudy,provisional,https://righttoinformation.wiki/
+person:995cd73d-9e5f-5396-9849-7a892dde4894,rti-wiki-observation-key,ls|bihar|shri rajiv ranjan singh,provisional,https://righttoinformation.wiki/
+person:a93565fc-4627-5c82-8cef-016789be0760,rti-wiki-observation-key,ls|bihar|shri ramprit mandal,provisional,https://righttoinformation.wiki/
+person:497b8a09-4547-5329-b803-90b756bd683a,rti-wiki-observation-key,ls|bihar|shri ravi shankar prasad,provisional,https://righttoinformation.wiki/
+person:6c53b5b9-0895-5552-8e6d-4a3db5b4dcb7,rti-wiki-observation-key,ls|bihar|shri sudama prasad,provisional,https://righttoinformation.wiki/
+person:c11a2b8d-2445-5691-80b6-4ffaba8d76d0,rti-wiki-observation-key,ls|bihar|shri sudhakar singh,provisional,https://righttoinformation.wiki/
+person:fd411c07-bb82-530a-b4d3-fa8012ca4625,rti-wiki-observation-key,ls|bihar|shri sunil kumar,provisional,https://righttoinformation.wiki/
+person:5a680e9b-c40a-5c6f-9616-8901fcba84f5,rti-wiki-observation-key,ls|bihar|shri surendra prasad yadav,provisional,https://righttoinformation.wiki/
+person:a0699d12-2a22-5bdc-a0eb-f87bf70d8a27,rti-wiki-observation-key,ls|bihar|shri tariq anwar,provisional,https://righttoinformation.wiki/
+person:541903ee-5866-581d-bfdc-2dfd2d1f7052,rti-wiki-observation-key,ls|bihar|shri vivek thakur,provisional,https://righttoinformation.wiki/
+person:a6c63c7f-bb49-5c2f-ba92-be536848e68e,rti-wiki-observation-key,ls|bihar|smt. lovely anand,provisional,https://righttoinformation.wiki/
+person:4df05001-ae9b-5479-a416-ef1961732bdf,rti-wiki-observation-key,ls|bihar|smt. misha bharti,provisional,https://righttoinformation.wiki/
+person:18d603ce-9eed-5a3b-965f-78b176791431,rti-wiki-observation-key,ls|bihar|smt. shambhavi,provisional,https://righttoinformation.wiki/
+person:a696aa37-69e8-57b7-b0fc-487f47ae64c7,rti-wiki-observation-key,ls|bihar|smt. veena devi,provisional,https://righttoinformation.wiki/
+person:e180b6a6-e13c-5a95-98af-1cab53256cf4,rti-wiki-observation-key,ls|bihar|smt. vijaylakshmi devi,provisional,https://righttoinformation.wiki/
+person:e9411152-69c6-5a19-a98d-cd7f43dab8e8,rti-wiki-observation-key,ls|chandigarh|shri manish tewari,provisional,https://righttoinformation.wiki/
+person:d79253cb-ba7a-5097-9b83-d38393804b57,rti-wiki-observation-key,ls|chhattisgarh|shri bhojraj nag,provisional,https://righttoinformation.wiki/
+person:c57f5289-2475-510f-94eb-78d17eaa9dd2,rti-wiki-observation-key,ls|chhattisgarh|shri brijmohan agrawal,provisional,https://righttoinformation.wiki/
+person:844d226b-cd80-54b9-a244-1fd2ac417c7f,rti-wiki-observation-key,ls|chhattisgarh|shri chintamani maharaj,provisional,https://righttoinformation.wiki/
+person:347a1ab8-0584-52ec-8e5c-8bb6ae81ba27,rti-wiki-observation-key,ls|chhattisgarh|shri mahesh kashyap,provisional,https://righttoinformation.wiki/
+person:efe61b6b-bb3f-58e8-9930-1ed8db19dd4f,rti-wiki-observation-key,ls|chhattisgarh|shri radheshyam rathiya,provisional,https://righttoinformation.wiki/
+person:97bfd8c4-51e7-5803-a36e-822e962ea92e,rti-wiki-observation-key,ls|chhattisgarh|shri santosh pandey,provisional,https://righttoinformation.wiki/
+person:c1817cc5-23f7-58a6-9024-efee361c5b55,rti-wiki-observation-key,ls|chhattisgarh|shri tokhan sahu,provisional,https://righttoinformation.wiki/
+person:067951e5-0e10-5d61-8b03-fe67a4f51364,rti-wiki-observation-key,ls|chhattisgarh|shri vijay baghel,provisional,https://righttoinformation.wiki/
+person:20d3b1cb-69ff-594d-ad86-a5ab4496034c,rti-wiki-observation-key,ls|chhattisgarh|smt. jyotsna charandas mahant,provisional,https://righttoinformation.wiki/
+person:b9d906f4-a64b-50e4-8ddf-ca63452256ec,rti-wiki-observation-key,ls|chhattisgarh|smt. kamlesh jangde,provisional,https://righttoinformation.wiki/
+person:20d68899-7435-5a26-90a6-d15a98d52fb0,rti-wiki-observation-key,ls|chhattisgarh|smt. roopkumari choudhary,provisional,https://righttoinformation.wiki/
+person:026bf335-e09a-5492-b902-95c3624ca087,rti-wiki-observation-key,ls|dadra and nagar haveli and daman and diu|shri patel umeshbhai babubhai,provisional,https://righttoinformation.wiki/
+person:fbfa147d-1dea-5d68-880a-bc8b76866c68,rti-wiki-observation-key,ls|dadra and nagar haveli and daman and diu|smt. delkar kalaben mohanbhai,provisional,https://righttoinformation.wiki/
+person:f4bae1a2-3f61-5368-899b-4a5f7d6f585c,rti-wiki-observation-key,ls|delhi|ms. bansuri swaraj,provisional,https://righttoinformation.wiki/
+person:ed315607-5ec9-5796-97ec-fe09668c19d8,rti-wiki-observation-key,ls|delhi|shri harsh malhotra,provisional,https://righttoinformation.wiki/
+person:8bc7528d-0758-58ba-a458-d4a9d6bb7bf7,rti-wiki-observation-key,ls|delhi|shri manoj tiwari,provisional,https://righttoinformation.wiki/
+person:e7484e56-631b-56ed-b991-fac6c8fcfcfa,rti-wiki-observation-key,ls|delhi|shri praveen khandelwal,provisional,https://righttoinformation.wiki/
+person:144676fe-35ee-5ea1-9e17-06976b7f2a3d,rti-wiki-observation-key,ls|delhi|shri ramvir singh bidhuri,provisional,https://righttoinformation.wiki/
+person:85785fe9-ee4e-5051-90ec-a30625246f56,rti-wiki-observation-key,ls|delhi|shri yogender chandolia,provisional,https://righttoinformation.wiki/
+person:bc4d4134-e6ad-55bc-8236-511d3047c293,rti-wiki-observation-key,ls|delhi|smt. kamaljeet sehrawat,provisional,https://righttoinformation.wiki/
+person:5fd815a6-abf3-5ac0-b6b3-aec1ac426288,rti-wiki-observation-key,ls|goa|shri captain viriato fernandes,provisional,https://righttoinformation.wiki/
+person:eb7bfde2-1425-5a93-8c25-d2e21f4aab44,rti-wiki-observation-key,ls|goa|shri shripad yesso naik,provisional,https://righttoinformation.wiki/
+person:741f703b-9ea6-5a93-b6ed-c3eb39bd77bc,rti-wiki-observation-key,ls|gujarat|dr. hemang joshi,provisional,https://righttoinformation.wiki/
+person:6e47bc57-9757-5e92-9314-23ce8a634e0c,rti-wiki-observation-key,ls|gujarat|dr. mansukh mandaviya,provisional,https://righttoinformation.wiki/
+person:d3d6cc3f-fe42-5f19-a3c1-38d0cd2adfc0,rti-wiki-observation-key,ls|gujarat|shri amit shah,provisional,https://righttoinformation.wiki/
+person:ea6ae9d0-7bde-50d9-a2d7-7750f383cb67,rti-wiki-observation-key,ls|gujarat|shri bharatbhai manubhai sutariya,provisional,https://righttoinformation.wiki/
+person:919f1e8a-b5ba-520a-b585-c60697cc0869,rti-wiki-observation-key,ls|gujarat|shri bharatsinhji shankarji dabhi,provisional,https://righttoinformation.wiki/
+person:940fd627-e4d8-5ee5-970a-4b8c17657485,rti-wiki-observation-key,ls|gujarat|shri chandrakant raghunath patil,provisional,https://righttoinformation.wiki/
+person:ee87e2ba-01d8-5bcb-97c8-b5bd9374a3bc,rti-wiki-observation-key,ls|gujarat|shri chandubhai chhaganbhai shihora,provisional,https://righttoinformation.wiki/
+person:141a71b8-4ae3-5534-91ed-6276223cca02,rti-wiki-observation-key,ls|gujarat|shri chavda vinod lakhamshi,provisional,https://righttoinformation.wiki/
+person:525a7abd-4c1d-543b-a343-86c45751e7c7,rti-wiki-observation-key,ls|gujarat|shri devusinh chauhan,provisional,https://righttoinformation.wiki/
+person:3d8533a5-87ba-5c7c-bd25-1bd69fd40435,rti-wiki-observation-key,ls|gujarat|shri dhaval laxmanbhai patel,provisional,https://righttoinformation.wiki/
+person:524e2a4d-dfd0-59a4-8bdd-40a217dce830,rti-wiki-observation-key,ls|gujarat|shri dineshbhai makwana,provisional,https://righttoinformation.wiki/
+person:69997148-9a95-5e6c-9d35-ea993ef3e5e7,rti-wiki-observation-key,ls|gujarat|shri haribhai patel,provisional,https://righttoinformation.wiki/
+person:4922177f-ec4b-5bab-b2a1-5935a6f84e6e,rti-wiki-observation-key,ls|gujarat|shri hasmukhbhai somabhai patel,provisional,https://righttoinformation.wiki/
+person:69c0be27-8fcd-5f7a-b7ff-48e22fc17a6a,rti-wiki-observation-key,ls|gujarat|shri jashubhai bhilubhai rathva,provisional,https://righttoinformation.wiki/
+person:af1e6f7b-bdb3-512e-8a61-9fb44911bb79,rti-wiki-observation-key,ls|gujarat|shri jaswantsinh sumanbhai bhabhor,provisional,https://righttoinformation.wiki/
+person:21284288-44b0-503e-ba66-3487a30818b8,rti-wiki-observation-key,ls|gujarat|shri mansukhbhai dhanjibhai vasava,provisional,https://righttoinformation.wiki/
+person:f274dd78-374f-52ff-b869-467c9aa7c875,rti-wiki-observation-key,ls|gujarat|shri miteshbhai rameshbhai patel,provisional,https://righttoinformation.wiki/
+person:d95e02e6-e52f-592b-bba6-a91ecec6aae4,rti-wiki-observation-key,ls|gujarat|shri mukeshkumar chandrakaant dalal,provisional,https://righttoinformation.wiki/
+person:7ced93da-4424-5de7-b743-2f5b501cf7c7,rti-wiki-observation-key,ls|gujarat|shri parbhubhai nagarbhai vasava,provisional,https://righttoinformation.wiki/
+person:582bca5f-8a2b-5eae-9fc6-d6f01853627a,rti-wiki-observation-key,ls|gujarat|shri parshottambhai rupala,provisional,https://righttoinformation.wiki/
+person:e05793c2-11f5-5909-a287-8027563c6aec,rti-wiki-observation-key,ls|gujarat|shri rajesh naranbhai chudasama,provisional,https://righttoinformation.wiki/
+person:6a891200-d57c-51ae-9932-78dae1a4d834,rti-wiki-observation-key,ls|gujarat|shri rajpalsinh mahendrasinh jadav,provisional,https://righttoinformation.wiki/
+person:93899794-13af-512b-b577-8f2f633e3bfb,rti-wiki-observation-key,ls|gujarat|smt. geniben nagaji thakor,provisional,https://righttoinformation.wiki/
+person:3cdfd8f3-770f-5645-8d2f-4133282868ea,rti-wiki-observation-key,ls|gujarat|smt. nimuben jayantibhai bambhaniya,provisional,https://righttoinformation.wiki/
+person:1c35adf1-23da-5c99-b1a1-4e48a2b79317,rti-wiki-observation-key,ls|gujarat|smt. poonamben hematbhai maadam,provisional,https://righttoinformation.wiki/
+person:09fc385c-de81-5d71-8fe2-a03cf01d830d,rti-wiki-observation-key,ls|gujarat|smt. shobhanaben mahendrasinh baraiya,provisional,https://righttoinformation.wiki/
+person:d0cf1082-b044-502c-ae71-e1c984b39744,rti-wiki-observation-key,ls|haryana|kumari selja,provisional,https://righttoinformation.wiki/
+person:988abcfb-c20a-5411-ae24-31dadc664779,rti-wiki-observation-key,ls|haryana|shri deepender singh hooda,provisional,https://righttoinformation.wiki/
+person:ff0c4761-0d74-56de-b7c0-205f8a2a1100,rti-wiki-observation-key,ls|haryana|shri dharambir singh,provisional,https://righttoinformation.wiki/
+person:5379ba65-c060-534f-a2ad-d520bdfc755f,rti-wiki-observation-key,ls|haryana|shri jai parkash,provisional,https://righttoinformation.wiki/
+person:5c56e131-5ea1-5f8f-a30a-8dc156148db2,rti-wiki-observation-key,ls|haryana|shri krishan pal gurjar,provisional,https://righttoinformation.wiki/
+person:068d6588-12a8-5eb8-a085-bd27d4ef2b2b,rti-wiki-observation-key,ls|haryana|shri manohar lal,provisional,https://righttoinformation.wiki/
+person:4bceecda-cb3e-5afc-bb58-840f10c7a6c2,rti-wiki-observation-key,ls|haryana|shri naveen jindal,provisional,https://righttoinformation.wiki/
+person:d427f9d3-ce4f-5d40-85a1-9c5d0085b41a,rti-wiki-observation-key,ls|haryana|shri rao inderjit singh,provisional,https://righttoinformation.wiki/
+person:8cdad15f-ccad-52b8-9105-184a6aa705a8,rti-wiki-observation-key,ls|haryana|shri satpal brahamchari,provisional,https://righttoinformation.wiki/
+person:29860b89-5e8b-5877-ab32-ba6f55e644f5,rti-wiki-observation-key,ls|haryana|shri varun chaudhry,provisional,https://righttoinformation.wiki/
+person:c84205b7-6089-55de-ad8a-c8f5a2d054e8,rti-wiki-observation-key,ls|himachal pradesh|dr. rajeev bharadwaj,provisional,https://righttoinformation.wiki/
+person:60d3cd58-0dad-5fa7-a27d-4cfe269cc630,rti-wiki-observation-key,ls|himachal pradesh|ms kangna ranaut,provisional,https://righttoinformation.wiki/
+person:c4fcd402-d9d2-5c45-9808-236fb2498736,rti-wiki-observation-key,ls|himachal pradesh|shri anurag singh thakur,provisional,https://righttoinformation.wiki/
+person:72f18b71-1823-5994-b973-fa1d0869c1a0,rti-wiki-observation-key,ls|himachal pradesh|shri suresh kumar kashyap,provisional,https://righttoinformation.wiki/
+person:0636ef8b-ad47-5832-9257-5078c3ed6f77,rti-wiki-observation-key,ls|jammu and kashmir|dr. jitendra singh,provisional,https://righttoinformation.wiki/
+person:b45bbe25-94f2-5e51-9f8e-72860e2cbfd3,rti-wiki-observation-key,ls|jammu and kashmir|shri abdul rashid sheikh,provisional,https://righttoinformation.wiki/
+person:a4418c5f-f473-5f6f-bd6b-2a0748387764,rti-wiki-observation-key,ls|jammu and kashmir|shri aga syed ruhullah mehdi,provisional,https://righttoinformation.wiki/
+person:bb205813-76d5-5a61-9469-3679c5bf4a0a,rti-wiki-observation-key,ls|jammu and kashmir|shri jugal kishore,provisional,https://righttoinformation.wiki/
+person:5c56983c-c2fc-5b40-93d7-3c3602d55688,rti-wiki-observation-key,ls|jammu and kashmir|shri mian altaf ahmad,provisional,https://righttoinformation.wiki/
+person:8ce7157b-43b2-5149-b054-b7dcc53d69bc,rti-wiki-observation-key,ls|jharkhand|dr. nishikant dubey,provisional,https://righttoinformation.wiki/
+person:cb6d8a48-0c2f-523b-b1ad-ef359a348446,rti-wiki-observation-key,ls|jharkhand|shri bidyut baran mahato,provisional,https://righttoinformation.wiki/
+person:77e4f61d-4a7e-550f-8e98-4341572e2f79,rti-wiki-observation-key,ls|jharkhand|shri chandra prakash choudhary,provisional,https://righttoinformation.wiki/
+person:c8d9726c-219f-5f12-9b00-0057ed7315f7,rti-wiki-observation-key,ls|jharkhand|shri dulu mahato,provisional,https://righttoinformation.wiki/
+person:5f48e9e5-a595-5156-bdee-7b0c623b971c,rti-wiki-observation-key,ls|jharkhand|shri kali charan munda,provisional,https://righttoinformation.wiki/
+person:e99a21ad-b3f4-5dcd-a662-2c3ebf65eaf0,rti-wiki-observation-key,ls|jharkhand|shri kali charan singh,provisional,https://righttoinformation.wiki/
+person:5f60ba28-a70e-5823-8ee2-d9f6f2e9842b,rti-wiki-observation-key,ls|jharkhand|shri manish jaiswal,provisional,https://righttoinformation.wiki/
+person:46bfd9e4-17e1-53a0-8a26-c3b6dbe8bfea,rti-wiki-observation-key,ls|jharkhand|shri nalin soren,provisional,https://righttoinformation.wiki/
+person:6319f41c-0437-59a2-bb50-89d553f08750,rti-wiki-observation-key,ls|jharkhand|shri sanjay seth,provisional,https://righttoinformation.wiki/
+person:a4a64ef9-b40a-5a7b-baa4-473aac9c3219,rti-wiki-observation-key,ls|jharkhand|shri sukhdeo bhagat,provisional,https://righttoinformation.wiki/
+person:5b632675-f2ab-5f3b-b249-6c589621997b,rti-wiki-observation-key,ls|jharkhand|shri vijay kumar hansdak,provisional,https://righttoinformation.wiki/
+person:b4a7c92e-18da-5576-beec-a83874acddc4,rti-wiki-observation-key,ls|jharkhand|shri vishnu dayal ram,provisional,https://righttoinformation.wiki/
+person:06395b54-c27f-52ef-882d-cf4e19b38d65,rti-wiki-observation-key,ls|jharkhand|smt. annpurna devi,provisional,https://righttoinformation.wiki/
+person:de0b2d99-022a-58c4-ae01-5b22d13d5cd5,rti-wiki-observation-key,ls|jharkhand|smt. joba majhi,provisional,https://righttoinformation.wiki/
+person:9a5592c5-745d-5f24-b1bd-31c41b444949,rti-wiki-observation-key,ls|karnataka|dr. c n manjunath,provisional,https://righttoinformation.wiki/
+person:bb144d4b-f064-509b-935e-59e13fb9207f,rti-wiki-observation-key,ls|karnataka|dr. k sudhakar,provisional,https://righttoinformation.wiki/
+person:0ea79328-215d-5b3c-82f2-4803e2b6057b,rti-wiki-observation-key,ls|karnataka|dr. prabha mallikarjun,provisional,https://righttoinformation.wiki/
+person:5a763126-d3db-523d-8c18-b004ee0be034,rti-wiki-observation-key,ls|karnataka|km. priyanka satish jarkiholi,provisional,https://righttoinformation.wiki/
+person:1153c17f-54d2-5f72-99d5-67e9e7d89cba,rti-wiki-observation-key,ls|karnataka|km. shobha karandlaje,provisional,https://righttoinformation.wiki/
+person:8b1555c0-54c6-5f96-9347-5185e5bae897,rti-wiki-observation-key,ls|karnataka|shri b y raghavendra,provisional,https://righttoinformation.wiki/
+person:51f14e27-fadc-5f40-96f3-8427b295bacb,rti-wiki-observation-key,ls|karnataka|shri basavaraj bommai,provisional,https://righttoinformation.wiki/
+person:64aaf1d2-53a0-5013-b8bb-f3bbdb255e7f,rti-wiki-observation-key,ls|karnataka|shri captain brijesh chowta,provisional,https://righttoinformation.wiki/
+person:bb94cfb8-4129-521f-9a82-6894bb97db71,rti-wiki-observation-key,ls|karnataka|shri e tukaram,provisional,https://righttoinformation.wiki/
+person:3d2e49c8-00eb-55b2-a24b-c61d55ec374d,rti-wiki-observation-key,ls|karnataka|shri g kumar naik,provisional,https://righttoinformation.wiki/
+person:e07dd54e-43ee-5dc3-af25-766885993426,rti-wiki-observation-key,ls|karnataka|shri gaddigoudar parvatagouda chandanagouda,provisional,https://righttoinformation.wiki/
+person:c8265957-40b5-5eda-9810-4645d654b1bb,rti-wiki-observation-key,ls|karnataka|shri govind makthappa karjol,provisional,https://righttoinformation.wiki/
+person:931d11b9-d167-51ef-84c8-bc450b881d29,rti-wiki-observation-key,ls|karnataka|shri h d kumaraswamy,provisional,https://righttoinformation.wiki/
+person:edb14cd4-8439-5fbf-9fa7-dbcc6fa4f47a,rti-wiki-observation-key,ls|karnataka|shri jagadish shettar,provisional,https://righttoinformation.wiki/
+person:166137e8-4784-5d15-bf16-6387755a8ac2,rti-wiki-observation-key,ls|karnataka|shri k rajashekar basavaraj hitnal,provisional,https://righttoinformation.wiki/
+person:c95ad39a-32a0-5e81-83f2-2859eb3a9e7f,rti-wiki-observation-key,ls|karnataka|shri kota srinivasa poojary,provisional,https://righttoinformation.wiki/
+person:62399340-eede-516f-9fd2-a5f7bdc7991d,rti-wiki-observation-key,ls|karnataka|shri m mallesh babu,provisional,https://righttoinformation.wiki/
+person:4c93b400-64f0-5867-aaec-ddaa9fc52b1e,rti-wiki-observation-key,ls|karnataka|shri p c mohan,provisional,https://righttoinformation.wiki/
+person:7e96e456-506b-56cd-b1f4-3f21b076f8d9,rti-wiki-observation-key,ls|karnataka|shri pralhad joshi,provisional,https://righttoinformation.wiki/
+person:d5283a28-0ad2-53bb-9302-ac724de7c429,rti-wiki-observation-key,ls|karnataka|shri radhakrishna,provisional,https://righttoinformation.wiki/
+person:6eb775cb-9df3-5989-9544-5f154b70d17e,rti-wiki-observation-key,ls|karnataka|shri ramesh chandappa jigajinagi,provisional,https://righttoinformation.wiki/
+person:b33af76b-f054-521e-aeb6-82b7f2725033,rti-wiki-observation-key,ls|karnataka|shri sagar eshwar khandre,provisional,https://righttoinformation.wiki/
+person:3c529b11-36a7-5fda-8458-61d7fa2e9cfb,rti-wiki-observation-key,ls|karnataka|shri shreyas m patel,provisional,https://righttoinformation.wiki/
+person:19691def-577d-5514-9e0f-689110dba4e4,rti-wiki-observation-key,ls|karnataka|shri sunil bose,provisional,https://righttoinformation.wiki/
+person:f31264ec-6039-5c0e-9452-f4bdeac19746,rti-wiki-observation-key,ls|karnataka|shri tejasvi surya,provisional,https://righttoinformation.wiki/
+person:c5f41f45-8538-5b99-b127-5363397f5c30,rti-wiki-observation-key,ls|karnataka|shri v somanna,provisional,https://righttoinformation.wiki/
+person:8e12c12e-d7f1-5bd5-b368-5492d96b8dd8,rti-wiki-observation-key,ls|karnataka|shri vishweshwar hegde kageri,provisional,https://righttoinformation.wiki/
+person:a2a3bca2-760c-5227-9189-2d0afa668cf6,rti-wiki-observation-key,ls|karnataka|shri yaduveer wadiyar,provisional,https://righttoinformation.wiki/
+person:c850b410-7204-5d11-872f-ffe3cb321ad9,rti-wiki-observation-key,ls|kerala|adv dean kuriakose,provisional,https://righttoinformation.wiki/
+person:98a3fb5f-5e74-5c37-87f0-fd7b6a7eb678,rti-wiki-observation-key,ls|kerala|adv k. francis george,provisional,https://righttoinformation.wiki/
+person:c27b8628-3fa8-5f9a-a34c-ddd828c8ea1b,rti-wiki-observation-key,ls|kerala|adv. adoor prakash,provisional,https://righttoinformation.wiki/
+person:cfdc7789-0aa6-54db-9901-8aa751cbd28b,rti-wiki-observation-key,ls|kerala|dr. m p abdussamad samadani,provisional,https://righttoinformation.wiki/
+person:645094da-924d-501d-a7e5-4a732dda6433,rti-wiki-observation-key,ls|kerala|dr. shashi tharoor,provisional,https://righttoinformation.wiki/
+person:0b33eddf-d37b-5f0e-95e9-8e375479740d,rti-wiki-observation-key,ls|kerala|shri anto antony,provisional,https://righttoinformation.wiki/
+person:aa840238-33dc-5a12-9fd6-8d9f24699c2c,rti-wiki-observation-key,ls|kerala|shri benny behanan,provisional,https://righttoinformation.wiki/
+person:1f18050f-05cb-5f80-a04d-5dbac098d813,rti-wiki-observation-key,ls|kerala|shri e t mohammed basheer,provisional,https://righttoinformation.wiki/
+person:22f8955d-9611-559a-98fb-ad12cdbfb9bd,rti-wiki-observation-key,ls|kerala|shri hibi eden,provisional,https://righttoinformation.wiki/
+person:21248218-92cc-5d83-9794-b3fc3098b467,rti-wiki-observation-key,ls|kerala|shri k c venugopal,provisional,https://righttoinformation.wiki/
+person:744b6eae-8080-598e-b1a7-0d799a15da7e,rti-wiki-observation-key,ls|kerala|shri k radhakrishnan,provisional,https://righttoinformation.wiki/
+person:0a4841f4-0e3a-5972-b556-53ca89fa8af2,rti-wiki-observation-key,ls|kerala|shri k sudhakaran,provisional,https://righttoinformation.wiki/
+person:5794c2e6-6ac1-5a2e-bb55-ba95b113e3aa,rti-wiki-observation-key,ls|kerala|shri kodikunnil suresh,provisional,https://righttoinformation.wiki/
+person:b752394a-0b9f-5a0f-9d94-4b716c167939,rti-wiki-observation-key,ls|kerala|shri m k raghavan,provisional,https://righttoinformation.wiki/
+person:99b3d8a0-d9db-53be-8d08-ef94ea2e140f,rti-wiki-observation-key,ls|kerala|shri n k premachandran,provisional,https://righttoinformation.wiki/
+person:7649bb97-5435-52b9-8f22-5e998485cf4e,rti-wiki-observation-key,ls|kerala|shri rajmohan unnithan,provisional,https://righttoinformation.wiki/
+person:8f66b251-720d-5c5b-9903-6475bea45bb2,rti-wiki-observation-key,ls|kerala|shri shafi parambil,provisional,https://righttoinformation.wiki/
+person:b03b7e7b-8382-5ba0-9683-0ebc0254a57c,rti-wiki-observation-key,ls|kerala|shri suresh gopi,provisional,https://righttoinformation.wiki/
+person:f85e8013-bdbd-50b8-a66c-a1a5b197979c,rti-wiki-observation-key,ls|kerala|shri v k sreekandan,provisional,https://righttoinformation.wiki/
+person:554181c1-cea1-57f8-9a83-7439f442f569,rti-wiki-observation-key,ls|kerala|smt. priyanka gandhi vadra,provisional,https://righttoinformation.wiki/
+person:160e4e1a-5979-52c2-9c12-3f204c2ccf93,rti-wiki-observation-key,ls|ladakh|shri mohmad haneefa,provisional,https://righttoinformation.wiki/
+person:ea9bb0fe-6d5c-5a81-a76d-b6b8000ce7ed,rti-wiki-observation-key,ls|lakshadweep|shri muhammed hamdullah sayeed,provisional,https://righttoinformation.wiki/
+person:d99b9d47-6858-53c0-89eb-d693f92f2609,rti-wiki-observation-key,ls|madhya pradesh|dr. faggan singh kulaste,provisional,https://righttoinformation.wiki/
+person:f795492b-373f-583b-bae4-02225695a251,rti-wiki-observation-key,ls|madhya pradesh|dr. lata wankhede,provisional,https://righttoinformation.wiki/
+person:03dd1a43-3fba-5250-a329-2bebce281f0f,rti-wiki-observation-key,ls|madhya pradesh|dr. rajesh mishra,provisional,https://righttoinformation.wiki/
+person:69eb1a31-9e34-58eb-bb03-d3c97c445437,rti-wiki-observation-key,ls|madhya pradesh|dr. virendra kumar,provisional,https://righttoinformation.wiki/
+person:2b9142cc-c78b-5be4-855c-2ecd8dfc59d4,rti-wiki-observation-key,ls|madhya pradesh|shri alok sharma,provisional,https://righttoinformation.wiki/
+person:137c6ad9-0d77-5e9a-93c7-9073db664e0f,rti-wiki-observation-key,ls|madhya pradesh|shri anil firojiya,provisional,https://righttoinformation.wiki/
+person:9b8df5ef-9b87-5ec9-b56a-b1257bfa4287,rti-wiki-observation-key,ls|madhya pradesh|shri ashish dubey,provisional,https://righttoinformation.wiki/
+person:fb4083df-2ef3-5ad0-a31a-b50f9993025d,rti-wiki-observation-key,ls|madhya pradesh|shri bharat singh kushwah,provisional,https://righttoinformation.wiki/
+person:3d8476f6-c55d-5f8d-b666-553f96b9eaa8,rti-wiki-observation-key,ls|madhya pradesh|shri bunty vivek sahu,provisional,https://righttoinformation.wiki/
+person:e1a7d650-624e-5fb6-97b8-83e255f079c4,rti-wiki-observation-key,ls|madhya pradesh|shri darshan singh choudhary,provisional,https://righttoinformation.wiki/
+person:4922fc03-65ac-578a-9f46-ecf4de522f0c,rti-wiki-observation-key,ls|madhya pradesh|shri durgadas d d uikey,provisional,https://righttoinformation.wiki/
+person:66f8d999-ebb8-5282-a1cb-a8d6ade664f9,rti-wiki-observation-key,ls|madhya pradesh|shri gajendra singh patel,provisional,https://righttoinformation.wiki/
+person:fe743201-3b98-5060-98fd-b05aaee5fa8a,rti-wiki-observation-key,ls|madhya pradesh|shri ganesh singh,provisional,https://righttoinformation.wiki/
+person:a1833739-e10a-5986-9634-5616c8888b9b,rti-wiki-observation-key,ls|madhya pradesh|shri gyaneshwar patil,provisional,https://righttoinformation.wiki/
+person:d72243ed-f3df-5752-b9ca-0aeed5669f18,rti-wiki-observation-key,ls|madhya pradesh|shri janardan mishra,provisional,https://righttoinformation.wiki/
+person:624eb04e-afa4-57fb-bb83-f0961f99eeb8,rti-wiki-observation-key,ls|madhya pradesh|shri jyotiraditya m scindia,provisional,https://righttoinformation.wiki/
+person:80008c55-7825-569f-855f-b520f8753023,rti-wiki-observation-key,ls|madhya pradesh|shri mahendra singh solanky,provisional,https://righttoinformation.wiki/
+person:8b5868d3-c274-5b9c-aa28-7c570ab0849d,rti-wiki-observation-key,ls|madhya pradesh|shri rahul singh lodhi,provisional,https://righttoinformation.wiki/
+person:35bc1c74-17e7-558f-8426-ea7dfcbf550a,rti-wiki-observation-key,ls|madhya pradesh|shri rodmal nagar,provisional,https://righttoinformation.wiki/
+person:e0500e30-ac0b-5427-95aa-a33115891d47,rti-wiki-observation-key,ls|madhya pradesh|shri shankar lalwani,provisional,https://righttoinformation.wiki/
+person:6b6d07e0-9ffb-5b09-bea0-86af016f92db,rti-wiki-observation-key,ls|madhya pradesh|shri shivmangal singh tomar,provisional,https://righttoinformation.wiki/
+person:5dc59edb-6f53-5d31-a599-b4ecc77bc499,rti-wiki-observation-key,ls|madhya pradesh|shri shivraj singh chouhan,provisional,https://righttoinformation.wiki/
+person:8cbe20f0-4504-55bc-b825-b61bca6f6ca5,rti-wiki-observation-key,ls|madhya pradesh|shri sudheer gupta,provisional,https://righttoinformation.wiki/
+person:9b1aa934-cb20-54b9-8380-ca8bb14101c7,rti-wiki-observation-key,ls|madhya pradesh|shri vishnu datt sharma,provisional,https://righttoinformation.wiki/
+person:2ef17e9e-208b-5323-99ab-f0d401d2a364,rti-wiki-observation-key,ls|madhya pradesh|smt. anita nagarsingh chouhan,provisional,https://righttoinformation.wiki/
+person:22620bac-5d4e-5858-a8dd-62caebbb9bfa,rti-wiki-observation-key,ls|madhya pradesh|smt. bharti pardhi,provisional,https://righttoinformation.wiki/
+person:0744ce50-e1c7-5741-933d-d4d14738c4fd,rti-wiki-observation-key,ls|madhya pradesh|smt. himadri singh,provisional,https://righttoinformation.wiki/
+person:b1b9543c-8c56-5a93-8dfa-1aa6ad0a8aeb,rti-wiki-observation-key,ls|madhya pradesh|smt. sandhya ray,provisional,https://righttoinformation.wiki/
+person:3b95d1a0-ef0e-57c0-a41a-cf12a413c163,rti-wiki-observation-key,ls|madhya pradesh|smt. savitri thakur,provisional,https://righttoinformation.wiki/
+person:2bb4f651-8a72-527a-b68f-ffa918da1c31,rti-wiki-observation-key,ls|maharashtra|adv gowaal kagada padavi,provisional,https://righttoinformation.wiki/
+person:feedec8e-7caa-558a-98b1-e9c4cd1c70aa,rti-wiki-observation-key,ls|maharashtra|chh. udayanraje pratapsinha maharaj bhonsle,provisional,https://righttoinformation.wiki/
+person:6b0f0e45-2280-5707-86ee-0e22d7707c3b,rti-wiki-observation-key,ls|maharashtra|dr. amol ramsing kolhe,provisional,https://righttoinformation.wiki/
+person:f2b2a287-8ae6-58bd-9433-3ed365087be7,rti-wiki-observation-key,ls|maharashtra|dr. bachhav shobha dinesh,provisional,https://righttoinformation.wiki/
+person:8cc12ce8-1ae8-5d31-8c14-8184eec1b2eb,rti-wiki-observation-key,ls|maharashtra|dr. hemant vishnu savara,provisional,https://righttoinformation.wiki/
+person:67b01dd6-12b5-550a-8228-512ac3895f0f,rti-wiki-observation-key,ls|maharashtra|dr. kalyan vaijinathrao kale,provisional,https://righttoinformation.wiki/
+person:838d5799-5a75-59fc-b081-f8eb61ae0088,rti-wiki-observation-key,ls|maharashtra|dr. kirsan namdeo,provisional,https://righttoinformation.wiki/
+person:b2c0fdc4-486e-5637-878e-1a10a8b2ab6a,rti-wiki-observation-key,ls|maharashtra|dr. prashant yadaorao padole,provisional,https://righttoinformation.wiki/
+person:56275c0b-8826-5f42-aa34-77c9000658f4,rti-wiki-observation-key,ls|maharashtra|dr. shivaji bandappa kalge,provisional,https://righttoinformation.wiki/
+person:771b0adc-d873-58f8-ab51-c838b07fe7ab,rti-wiki-observation-key,ls|maharashtra|dr. shrikant eknath shinde,provisional,https://righttoinformation.wiki/
+person:ab01fbf7-9371-500c-8ed7-0ebfa9398187,rti-wiki-observation-key,ls|maharashtra|ms. praniti sushilkumar shinde,provisional,https://righttoinformation.wiki/
+person:d8d07df9-1232-588e-981a-059961de69f8,rti-wiki-observation-key,ls|maharashtra|prof. varsha eknath gaikwad,provisional,https://righttoinformation.wiki/
+person:36f1659e-43ac-548a-a73d-9c19496390e8,rti-wiki-observation-key,ls|maharashtra|shri aashtikar patil nagesh bapurao,provisional,https://righttoinformation.wiki/
+person:e3b005ab-9f74-5ebb-9d1c-e1aab0ecb19d,rti-wiki-observation-key,ls|maharashtra|shri amar sharadrao kale,provisional,https://righttoinformation.wiki/
+person:6668ccfd-be7f-594d-9027-dbabd17ff0b1,rti-wiki-observation-key,ls|maharashtra|shri anil yeshwant desai,provisional,https://righttoinformation.wiki/
+person:1f6f6bfd-2a93-50a9-8f39-d627d65de39f,rti-wiki-observation-key,ls|maharashtra|shri anup sanjay dhotre,provisional,https://righttoinformation.wiki/
+person:135bb25a-1ac4-529f-8391-7f2f6d0eec9f,rti-wiki-observation-key,ls|maharashtra|shri arvind ganpat sawant,provisional,https://righttoinformation.wiki/
+person:a939fc1e-d542-5a19-bb86-b267ebfa828d,rti-wiki-observation-key,ls|maharashtra|shri bajrang manohar sonwane,provisional,https://righttoinformation.wiki/
+person:0c19a106-d4d8-5c15-840d-0de9813d979b,rti-wiki-observation-key,ls|maharashtra|shri balwant baswant wankhade,provisional,https://righttoinformation.wiki/
+person:7f1ec861-4bb9-5953-ae32-15cf15c7a2fd,rti-wiki-observation-key,ls|maharashtra|shri balya mama suresh gopinath mhatre,provisional,https://righttoinformation.wiki/
+person:f41131f9-be32-5482-8afd-14269e413122,rti-wiki-observation-key,ls|maharashtra|shri bhaskar murlidhar bhagare,provisional,https://righttoinformation.wiki/
+person:39a2feb6-234e-5d7f-b5fc-c3a20270e715,rti-wiki-observation-key,ls|maharashtra|shri bhausaheb rajaram wakchaure,provisional,https://righttoinformation.wiki/
+person:99b24b3d-2730-5595-bc17-fce5d389e2dc,rti-wiki-observation-key,ls|maharashtra|shri bhumare sandipanrao asaram,provisional,https://righttoinformation.wiki/
+person:8ead6bf5-87bd-522e-a1be-16ebae9e6be0,rti-wiki-observation-key,ls|maharashtra|shri chavan ravindra vasantrao,provisional,https://righttoinformation.wiki/
+person:a75d6dde-6259-5668-8766-b3cda321daf6,rti-wiki-observation-key,ls|maharashtra|shri dhairyasheel sambhajirao mane,provisional,https://righttoinformation.wiki/
+person:aaa7a6e9-4420-52e2-bfa7-59650bde9149,rti-wiki-observation-key,ls|maharashtra|shri mohite patil dhairyasheel rajsinh,provisional,https://righttoinformation.wiki/
+person:f3001b02-b4fe-5998-a5f8-a168b297e9e1,rti-wiki-observation-key,ls|maharashtra|shri murlidhar mohol,provisional,https://righttoinformation.wiki/
+person:7b992779-da80-5b0a-af6e-5dcd67c63945,rti-wiki-observation-key,ls|maharashtra|shri narayan tatu rane,provisional,https://righttoinformation.wiki/
+person:3976751c-0cc2-5ae9-9456-86ad0b81859e,rti-wiki-observation-key,ls|maharashtra|shri naresh ganpat mhaske,provisional,https://righttoinformation.wiki/
+person:7a8e7e2a-e510-55d1-a232-325f174d9a78,rti-wiki-observation-key,ls|maharashtra|shri nilesh dnyandev lanke,provisional,https://righttoinformation.wiki/
+person:b667f0ed-2d67-5a15-8776-39e6ac5f7cb2,rti-wiki-observation-key,ls|maharashtra|shri nitin jairam gadkari,provisional,https://righttoinformation.wiki/
+person:2f5c52fa-da3c-5191-a31f-acfcc18f2eb8,rti-wiki-observation-key,ls|maharashtra|shri omprakash bhupalsinh alias pavan rajenimbalkar,provisional,https://righttoinformation.wiki/
+person:f27be403-51d7-5697-b9c9-5bab0bb4b263,rti-wiki-observation-key,ls|maharashtra|shri piyush vedprakash goyal,provisional,https://righttoinformation.wiki/
+person:ecac83e8-73e4-58fb-9399-5c76f22dd06b,rti-wiki-observation-key,ls|maharashtra|shri prataprao ganpatrao jadhav,provisional,https://righttoinformation.wiki/
+person:d59146b6-afb4-59c2-90ad-4405cec85043,rti-wiki-observation-key,ls|maharashtra|shri rajabhau parag prakash waje,provisional,https://righttoinformation.wiki/
+person:d8496fce-9d52-50c8-bcbe-498674665293,rti-wiki-observation-key,ls|maharashtra|shri ravindra dattaram waikar,provisional,https://righttoinformation.wiki/
+person:2175d4ce-f166-531a-9230-29c4a60e2f32,rti-wiki-observation-key,ls|maharashtra|shri sanjay dina patil,provisional,https://righttoinformation.wiki/
+person:e43648ac-0da7-5612-94a4-2cc87bb75540,rti-wiki-observation-key,ls|maharashtra|shri sanjay haribhau jadhav,provisional,https://righttoinformation.wiki/
+person:5c84c38f-d50d-5666-aa8a-634fee4cc11b,rti-wiki-observation-key,ls|maharashtra|shri sanjay uttamrao deshmukh,provisional,https://righttoinformation.wiki/
+person:97be4e04-c097-5676-9a9c-70c428886064,rti-wiki-observation-key,ls|maharashtra|shri shahu shahaji chhatrapati,provisional,https://righttoinformation.wiki/
+person:27f93c42-6019-5db1-8f11-e1d355da7f4b,rti-wiki-observation-key,ls|maharashtra|shri shrirang appa chandu barne,provisional,https://righttoinformation.wiki/
+person:9916cf98-ba21-52c4-a5a3-2cf675b5dcf6,rti-wiki-observation-key,ls|maharashtra|shri shyamkumar daulat barve,provisional,https://righttoinformation.wiki/
+person:fb974d5d-b295-5279-8ad1-dad2624df6ff,rti-wiki-observation-key,ls|maharashtra|shri tatkare sunil dattatrey,provisional,https://righttoinformation.wiki/
+person:1ee3d88a-adfc-53ec-b567-d13271d9770b,rti-wiki-observation-key,ls|maharashtra|shri vishaldada prakashbapu patil,provisional,https://righttoinformation.wiki/
+person:e50d28af-1bc5-5810-9ced-e86c373318d2,rti-wiki-observation-key,ls|maharashtra|smt. dhanorkar pratibha suresh,provisional,https://righttoinformation.wiki/
+person:a678f195-86b0-5df1-89e2-4ce4e731fb24,rti-wiki-observation-key,ls|maharashtra|smt. raksha nikhil khadse,provisional,https://righttoinformation.wiki/
+person:30fed6a5-8def-5381-b0ca-a6c19aafa919,rti-wiki-observation-key,ls|maharashtra|smt. smita uday wagh,provisional,https://righttoinformation.wiki/
+person:5585d4da-4fcb-56e3-8991-834afcd9bf26,rti-wiki-observation-key,ls|maharashtra|smt. supriya sule,provisional,https://righttoinformation.wiki/
+person:7172a4f6-8bc1-5408-97da-956e7aef1520,rti-wiki-observation-key,ls|manipur|prof. angomcha bimol akoijam,provisional,https://righttoinformation.wiki/
+person:beb0efdd-421c-54b5-97e0-a487bd38855a,rti-wiki-observation-key,ls|manipur|shri alfred kanngam s arthur,provisional,https://righttoinformation.wiki/
+person:bc4ca14d-fd4a-5930-a987-25f7588b88c3,rti-wiki-observation-key,ls|meghalaya|shri saleng a sangma,provisional,https://righttoinformation.wiki/
+person:7a614e6d-1c9c-51d9-8e8b-88c208981723,rti-wiki-observation-key,ls|mizoram|shri richard vanlalhmangaiha,provisional,https://righttoinformation.wiki/
+person:61268ee4-58b6-53d6-a60d-82ccdb0a00ff,rti-wiki-observation-key,ls|nagaland|shri s supongmeren jamir,provisional,https://righttoinformation.wiki/
+person:ce4c0174-827d-55a2-a7a4-f80538d64b2e,rti-wiki-observation-key,ls|odisha|dr. pradeep kumar panigrahy,provisional,https://righttoinformation.wiki/
+person:dea63ac4-9b0f-593b-bad3-e338fb5499ac,rti-wiki-observation-key,ls|odisha|dr. rabindra narayan behera,provisional,https://righttoinformation.wiki/
+person:2595d8a9-cc93-5770-9c71-8ee4cbf7cfb3,rti-wiki-observation-key,ls|odisha|dr. sambit patra,provisional,https://righttoinformation.wiki/
+person:4df64e1e-8309-5f0d-997c-eab6081b9be0,rti-wiki-observation-key,ls|odisha|shri ananta nayak,provisional,https://righttoinformation.wiki/
+person:fa8182c1-37b5-505a-bc84-f04c08663118,rti-wiki-observation-key,ls|odisha|shri avimanyu sethi,provisional,https://righttoinformation.wiki/
+person:f88dc033-bf2e-59ac-848a-5a48a6bf9c69,rti-wiki-observation-key,ls|odisha|shri baijayant panda,provisional,https://righttoinformation.wiki/
+person:d738e7bf-9bc2-5860-b9c6-53c1f4b9429b,rti-wiki-observation-key,ls|odisha|shri balabhadra majhi,provisional,https://righttoinformation.wiki/
+person:bc3f3e6d-ded7-58ba-bd70-5bc2dc173abf,rti-wiki-observation-key,ls|odisha|shri bhartruhari mahtab,provisional,https://righttoinformation.wiki/
+person:ea0e14e7-a35e-52bf-aab3-5d136a460643,rti-wiki-observation-key,ls|odisha|shri bibhu prasad tarai,provisional,https://righttoinformation.wiki/
+person:0f4bd2df-7b99-55cc-9136-40515e091ecf,rti-wiki-observation-key,ls|odisha|shri dharmendra pradhan,provisional,https://righttoinformation.wiki/
+person:888e3164-51ce-582c-99c5-9e6f3fd1c9ec,rti-wiki-observation-key,ls|odisha|shri jual oram,provisional,https://righttoinformation.wiki/
+person:e13f311f-d6bb-55b8-ac51-7f048ee92230,rti-wiki-observation-key,ls|odisha|shri naba charan majhi,provisional,https://righttoinformation.wiki/
+person:1e5edf1d-031c-53fb-bfdb-61ef9ca02a66,rti-wiki-observation-key,ls|odisha|shri pradeep purohit,provisional,https://righttoinformation.wiki/
+person:06fc7452-b314-57ed-8328-2685dc7886da,rti-wiki-observation-key,ls|odisha|shri pratap chandra sarangi,provisional,https://righttoinformation.wiki/
+person:05e53024-128b-5393-81e1-a831a76bd377,rti-wiki-observation-key,ls|odisha|shri rudra narayan pany,provisional,https://righttoinformation.wiki/
+person:06fdb993-86f2-570b-8d1c-b6874514da88,rti-wiki-observation-key,ls|odisha|shri saptagiri sankar ulaka,provisional,https://righttoinformation.wiki/
+person:6a38b058-4a61-5a30-9936-50cd68015d60,rti-wiki-observation-key,ls|odisha|shri sukanta kumar panigrahi,provisional,https://righttoinformation.wiki/
+person:267717b5-d04e-5bb6-bd2d-b3e43c0beb35,rti-wiki-observation-key,ls|odisha|smt. anita subhadarshini,provisional,https://righttoinformation.wiki/
+person:187c4233-ff11-565c-a9da-94012b368cba,rti-wiki-observation-key,ls|odisha|smt. aparajita sarangi,provisional,https://righttoinformation.wiki/
+person:f6e76ab9-dbf9-534a-8c4c-d3aa4a3fc48e,rti-wiki-observation-key,ls|odisha|smt. malvika devi,provisional,https://righttoinformation.wiki/
+person:de3dd86b-2620-5d2b-9f1b-7e9bb7c876c1,rti-wiki-observation-key,ls|odisha|smt. sangeeta kumari singh deo,provisional,https://righttoinformation.wiki/
+person:035420b9-ca3b-57a1-a231-da7d491deb59,rti-wiki-observation-key,ls|puducherry|shri ve vaithilingam,provisional,https://righttoinformation.wiki/
+person:50d1be76-a16f-53d8-b22b-b41bf0907005,rti-wiki-observation-key,ls|punjab|dr. amar singh,provisional,https://righttoinformation.wiki/
+person:02f6769c-c75a-52bb-8520-ac052f3c70d1,rti-wiki-observation-key,ls|punjab|dr. dharamvira gandhi,provisional,https://righttoinformation.wiki/
+person:2e6868b4-4a4c-5398-9e76-efd30dd40650,rti-wiki-observation-key,ls|punjab|dr. raj kumar chabbewal,provisional,https://righttoinformation.wiki/
+person:3fbb05de-4756-5cf0-b6e9-8f7407223ce0,rti-wiki-observation-key,ls|punjab|shri amrinder singh raja warring,provisional,https://righttoinformation.wiki/
+person:9e430eef-cb18-598a-8a91-b1e376d75d6a,rti-wiki-observation-key,ls|punjab|shri amritpal singh,provisional,https://righttoinformation.wiki/
+person:dd4282e1-4633-5b5a-96e3-a31a27b677a4,rti-wiki-observation-key,ls|punjab|shri charanjit singh channi,provisional,https://righttoinformation.wiki/
+person:9fcfef2d-95d5-5498-add6-10e76018b223,rti-wiki-observation-key,ls|punjab|shri gurjeet singh aujla,provisional,https://righttoinformation.wiki/
+person:eb6007dd-7e89-58d8-84d3-99b951043c32,rti-wiki-observation-key,ls|punjab|shri gurmeet singh meet hayer,provisional,https://righttoinformation.wiki/
+person:62c8ffe4-304c-5efc-95f0-62346aa81f5a,rti-wiki-observation-key,ls|punjab|shri malvinder singh kang,provisional,https://righttoinformation.wiki/
+person:9b2176ac-7e3d-5050-880e-ee74d882ae52,rti-wiki-observation-key,ls|punjab|shri sarabjeet singh khalsa,provisional,https://righttoinformation.wiki/
+person:8de11c35-39aa-53f4-8117-d87bbe089943,rti-wiki-observation-key,ls|punjab|shri sher singh ghubaya,provisional,https://righttoinformation.wiki/
+person:e650c0c5-64d1-52b3-b3ee-6571c573a081,rti-wiki-observation-key,ls|punjab|shri sukhjinder singh randhawa,provisional,https://righttoinformation.wiki/
+person:7cbc2d18-dc45-5b41-beb4-f937910dfd95,rti-wiki-observation-key,ls|punjab|smt. harsimrat kaur badal,provisional,https://righttoinformation.wiki/
+person:8681b9c7-b6fa-5321-8411-516378083f5d,rti-wiki-observation-key,ls|rajasthan|dr. manna lal rawat,provisional,https://righttoinformation.wiki/
+person:4dfde97c-7461-5c26-981a-823bf8038545,rti-wiki-observation-key,ls|rajasthan|shri amra ram,provisional,https://righttoinformation.wiki/
+person:c8534fdb-c4ff-59d1-8018-253a241ce936,rti-wiki-observation-key,ls|rajasthan|shri arjun ram meghwal,provisional,https://righttoinformation.wiki/
+person:f657a08a-ec95-52d9-9672-d2959e25aa09,rti-wiki-observation-key,ls|rajasthan|shri bhagirath choudhary,provisional,https://righttoinformation.wiki/
+person:b8385a5a-cea2-5af4-abfc-ee9c464c05e4,rti-wiki-observation-key,ls|rajasthan|shri bhajan lal jatav,provisional,https://righttoinformation.wiki/
+person:94c91c33-1007-5240-b1d9-64692e33266a,rti-wiki-observation-key,ls|rajasthan|shri bhupender yadav,provisional,https://righttoinformation.wiki/
+person:2d87192b-2515-5fe1-89a7-0f0ec2ec2f64,rti-wiki-observation-key,ls|rajasthan|shri brijendra singh ola,provisional,https://righttoinformation.wiki/
+person:5f570f78-16c6-524b-8a8c-b8e05dbe8eeb,rti-wiki-observation-key,ls|rajasthan|shri chandra prakash joshi,provisional,https://righttoinformation.wiki/
+person:5621516d-6413-5c30-aadd-6cb529af918c,rti-wiki-observation-key,ls|rajasthan|shri damodar agrawal,provisional,https://righttoinformation.wiki/
+person:4a3faec2-6750-55df-ad87-7832908f7d2d,rti-wiki-observation-key,ls|rajasthan|shri dushyant singh,provisional,https://righttoinformation.wiki/
+person:c026b420-67aa-57ee-a422-aa869d6252ae,rti-wiki-observation-key,ls|rajasthan|shri gajendra singh shekhawat,provisional,https://righttoinformation.wiki/
+person:920919ff-18d4-5e6e-96f0-78003d668dc5,rti-wiki-observation-key,ls|rajasthan|shri hanuman beniwal,provisional,https://righttoinformation.wiki/
+person:b435a6ad-7115-52ae-99e6-abd9117009f0,rti-wiki-observation-key,ls|rajasthan|shri harish chandra meena,provisional,https://righttoinformation.wiki/
+person:548617e2-c9d4-56c6-bfc5-b7551612813b,rti-wiki-observation-key,ls|rajasthan|shri kuldeep indora,provisional,https://righttoinformation.wiki/
+person:86f313b7-9660-5f73-81c9-aa24fdd2a9ea,rti-wiki-observation-key,ls|rajasthan|shri lumbaram choudhary,provisional,https://righttoinformation.wiki/
+person:43f124fc-c8a9-59d0-84a4-9f0c28ea2bdf,rti-wiki-observation-key,ls|rajasthan|shri murari lal meena,provisional,https://righttoinformation.wiki/
+person:91156347-6304-5bda-a653-f381b2b1ce64,rti-wiki-observation-key,ls|rajasthan|shri om birla,provisional,https://righttoinformation.wiki/
+person:4b6def2e-6009-5c39-b2f2-9c9593d11da0,rti-wiki-observation-key,ls|rajasthan|shri p p chaudhary,provisional,https://righttoinformation.wiki/
+person:968df63c-5db7-5318-9877-12fb62b25860,rti-wiki-observation-key,ls|rajasthan|shri rahul kaswan,provisional,https://righttoinformation.wiki/
+person:c45b9508-5fd5-5a0b-bd48-a58ec63d493c,rti-wiki-observation-key,ls|rajasthan|shri rajkumar roat,provisional,https://righttoinformation.wiki/
+person:eba1bc54-59e2-5e04-ac42-2730f3b3b6b2,rti-wiki-observation-key,ls|rajasthan|shri rao rajendra singh,provisional,https://righttoinformation.wiki/
+person:2ef12bd7-d114-5cb3-80ef-52c270faa8d0,rti-wiki-observation-key,ls|rajasthan|shri ummeda ram beniwal,provisional,https://righttoinformation.wiki/
+person:a9a157bd-0e53-5c64-b9a8-a9df67bb284f,rti-wiki-observation-key,ls|rajasthan|smt. mahima kumari mewar,provisional,https://righttoinformation.wiki/
+person:525124fd-3cf6-5be8-b2cd-515e5b5830db,rti-wiki-observation-key,ls|rajasthan|smt. manju sharma,provisional,https://righttoinformation.wiki/
+person:8fc8020b-45b7-5986-a989-1116110d8f85,rti-wiki-observation-key,ls|rajasthan|smt. sanjna jatav,provisional,https://righttoinformation.wiki/
+person:1cdc03ed-b08d-563d-b7df-490fe86bf04a,rti-wiki-observation-key,ls|sikkim|dr. indra hang subba,provisional,https://righttoinformation.wiki/
+person:82e5c542-4f6b-59c7-b161-2d6dc6cc0060,rti-wiki-observation-key,ls|tamil nadu|com. selvaraj v,provisional,https://righttoinformation.wiki/
+person:7ed59853-a7bf-5905-a542-ec537ce971d4,rti-wiki-observation-key,ls|tamil nadu|dr. d ravi kumar,provisional,https://righttoinformation.wiki/
+person:af1f8b0e-f694-58be-b6db-91fdded4ce14,rti-wiki-observation-key,ls|tamil nadu|dr. ganapathy rajkumar p,provisional,https://righttoinformation.wiki/
+person:600ebc42-ccd6-51e6-b9f0-31e0ed4c9b3b,rti-wiki-observation-key,ls|tamil nadu|dr. kalanidhi veeraswamy,provisional,https://righttoinformation.wiki/
+person:cc945dc6-f71e-5c41-8816-c317675ae604,rti-wiki-observation-key,ls|tamil nadu|dr. m k vishnu prasad,provisional,https://righttoinformation.wiki/
+person:a0d5ea37-90be-5a9d-a86a-7120565df6d3,rti-wiki-observation-key,ls|tamil nadu|dr. rani srikumar,provisional,https://righttoinformation.wiki/
+person:72c0c053-d8b4-5f73-93c5-2d3a408f6b38,rti-wiki-observation-key,ls|tamil nadu|dr. t sumathy alias thamizhachi thangapandian,provisional,https://righttoinformation.wiki/
+person:3230d41c-5b13-547a-b528-934bb03b3131,rti-wiki-observation-key,ls|tamil nadu|dr. thirumaavalavan tholkappiyan,provisional,https://righttoinformation.wiki/
+person:c163f72a-964d-5d5c-a412-53786789ee95,rti-wiki-observation-key,ls|tamil nadu|km. sudha r,provisional,https://righttoinformation.wiki/
+person:cd7b47cf-c1c9-5fbc-ac3f-ee738a9afef7,rti-wiki-observation-key,ls|tamil nadu|ms. s jothimani,provisional,https://righttoinformation.wiki/
+person:62c76c5f-2746-571b-b226-81e67007673e,rti-wiki-observation-key,ls|tamil nadu|shri c n annadurai,provisional,https://righttoinformation.wiki/
+person:ed10df75-c65c-574b-b694-9d20623cf9ef,rti-wiki-observation-key,ls|tamil nadu|shri durai vaiko,provisional,https://righttoinformation.wiki/
+person:22508884-ad4d-5b7f-beb9-54487d50e214,rti-wiki-observation-key,ls|tamil nadu|shri eswarasamy k,provisional,https://righttoinformation.wiki/
+person:17c02f33-9ff8-59b6-b524-353c238c88a1,rti-wiki-observation-key,ls|tamil nadu|shri k e prakash,provisional,https://righttoinformation.wiki/
+person:f7d0014e-499c-5ecc-be15-4dd8cafb8c12,rti-wiki-observation-key,ls|tamil nadu|shri k gopinath,provisional,https://righttoinformation.wiki/
+person:aedfb19b-a460-5d4c-a459-5f6f75d2f729,rti-wiki-observation-key,ls|tamil nadu|shri karti p chidambaram,provisional,https://righttoinformation.wiki/
+person:f59cd9c1-8b91-5ef1-ba7e-529844c2b5ac,rti-wiki-observation-key,ls|tamil nadu|shri malaiyarasan d,provisional,https://righttoinformation.wiki/
+person:c38e58a5-a96b-5c6e-8983-3f4fbc71f3fc,rti-wiki-observation-key,ls|tamil nadu|shri mani a,provisional,https://righttoinformation.wiki/
+person:7eca9630-c1aa-5975-abaa-a30496d67bba,rti-wiki-observation-key,ls|tamil nadu|shri manickam tagore b,provisional,https://righttoinformation.wiki/
+person:2db3530a-819d-5a91-990e-48bdf5118b5b,rti-wiki-observation-key,ls|tamil nadu|shri matheswaran v s,provisional,https://righttoinformation.wiki/
+person:b4fcbd62-335a-5947-840f-c65052f14c0e,rti-wiki-observation-key,ls|tamil nadu|shri murasoli s,provisional,https://righttoinformation.wiki/
+person:2c03412d-5799-549c-8ba7-2ebba3b41016,rti-wiki-observation-key,ls|tamil nadu|shri navaskani k,provisional,https://righttoinformation.wiki/
+person:e6ebd4aa-a771-530c-bebf-0b4ccede6e4a,rti-wiki-observation-key,ls|tamil nadu|shri raja a,provisional,https://righttoinformation.wiki/
+person:a8dfb862-8b25-593f-bfa8-55835c214169,rti-wiki-observation-key,ls|tamil nadu|shri robert bruce c,provisional,https://righttoinformation.wiki/
+person:73ce1224-b36a-504e-99f9-605ddd2731eb,rti-wiki-observation-key,ls|tamil nadu|shri s venkatesan,provisional,https://righttoinformation.wiki/
+person:82450421-1d8a-59bc-9826-e2dbb2a51a0b,rti-wiki-observation-key,ls|tamil nadu|shri sachithanantham r,provisional,https://righttoinformation.wiki/
+person:dc79e28b-ac5d-51b7-89bb-1c5e33f847ce,rti-wiki-observation-key,ls|tamil nadu|shri sasikanth senthil,provisional,https://righttoinformation.wiki/
+person:080a7f35-fd1c-5b67-8743-1ec6c06b9162,rti-wiki-observation-key,ls|tamil nadu|shri selvaganapathi t.m.,provisional,https://righttoinformation.wiki/
+person:24b2a998-a77f-5a9a-8f17-eba13f4661ab,rti-wiki-observation-key,ls|tamil nadu|shri selvam g,provisional,https://righttoinformation.wiki/
+person:a96d4336-cd51-5da2-9b03-0473c46702af,rti-wiki-observation-key,ls|tamil nadu|shri subbarayan k,provisional,https://righttoinformation.wiki/
+person:8c2e3985-b977-5e9e-9fba-65d954c48540,rti-wiki-observation-key,ls|tamil nadu|shri t r baalu,provisional,https://righttoinformation.wiki/
+person:8073ebfd-956f-5feb-b332-f55565b4b43c,rti-wiki-observation-key,ls|tamil nadu|shri tharaniventhan m s,provisional,https://righttoinformation.wiki/
+person:2e69659c-58b5-5d3e-95a9-706b261be536,rti-wiki-observation-key,ls|tamil nadu|shri vijayakumar alias vijay vasanth,provisional,https://righttoinformation.wiki/
+person:812aadb4-963f-57d9-b57a-05a0c5d9e98a,rti-wiki-observation-key,ls|tamil nadu|smt. kanimozhi karunanidhi,provisional,https://righttoinformation.wiki/
+person:b1ee7e24-74d4-5048-919a-e1ba79f15350,rti-wiki-observation-key,ls|tamil nadu|thiru arun nehru,provisional,https://righttoinformation.wiki/
+person:d3242995-60f4-5ecb-9157-3330d533334e,rti-wiki-observation-key,ls|tamil nadu|thiru d m kathir anand,provisional,https://righttoinformation.wiki/
+person:3f5b41fd-d527-50f6-a1d1-2bbec3e7f42d,rti-wiki-observation-key,ls|tamil nadu|thiru dayanidhi maran,provisional,https://righttoinformation.wiki/
+person:ab227d2e-909e-5baa-a0b6-cd37d6908417,rti-wiki-observation-key,ls|tamil nadu|thiru dr. s jagathratchakan,provisional,https://righttoinformation.wiki/
+person:4565f2d1-0513-5830-aff1-e23b7c781ba5,rti-wiki-observation-key,ls|tamil nadu|thiru thanga tamilselvan,provisional,https://righttoinformation.wiki/
+person:341c0bdc-f855-5d5a-80b8-ccd48029e6fa,rti-wiki-observation-key,ls|telangana|dr. kadiyam kavya,provisional,https://righttoinformation.wiki/
+person:009ee3d6-b821-5c7d-a6e9-2949521f415a,rti-wiki-observation-key,ls|telangana|dr. mallu ravi,provisional,https://righttoinformation.wiki/
+person:459db4a9-51db-5bd5-9670-baae7fbb544d,rti-wiki-observation-key,ls|telangana|shri arvind dharmapuri,provisional,https://righttoinformation.wiki/
+person:59c21255-fd00-56a1-8037-0a161913661a,rti-wiki-observation-key,ls|telangana|shri asaduddin owaisi,provisional,https://righttoinformation.wiki/
+person:bd36ba1b-725d-50b9-be9f-02b3ee8f962e,rti-wiki-observation-key,ls|telangana|shri balram naik porika,provisional,https://righttoinformation.wiki/
+person:098ab084-cbe2-5078-8fa0-a00b4aeec1cf,rti-wiki-observation-key,ls|telangana|shri bandi sanjay kumar,provisional,https://righttoinformation.wiki/
+person:ff209e26-8cd6-5701-8560-7a63bfea56f3,rti-wiki-observation-key,ls|telangana|shri chamala kiran kumar reddy,provisional,https://righttoinformation.wiki/
+person:913d6410-199e-5a16-bcf0-2bcd1578854d,rti-wiki-observation-key,ls|telangana|shri eatala rajender,provisional,https://righttoinformation.wiki/
+person:797d7ed7-19e4-527a-9693-cbee11e062e5,rti-wiki-observation-key,ls|telangana|shri g kishan reddy,provisional,https://righttoinformation.wiki/
+person:d4c6ce73-9656-5db1-b8a0-94f4a60a2f88,rti-wiki-observation-key,ls|telangana|shri godam nagesh,provisional,https://righttoinformation.wiki/
+person:5f14c9f6-8757-5704-b0c9-4c8325ca2bb9,rti-wiki-observation-key,ls|telangana|shri konda vishweshwar reddy,provisional,https://righttoinformation.wiki/
+person:428f84f5-19a1-59c7-b734-31347182d738,rti-wiki-observation-key,ls|telangana|shri kunduru raghuveer,provisional,https://righttoinformation.wiki/
+person:d15ede45-8dcb-572c-ab75-742efa560096,rti-wiki-observation-key,ls|telangana|shri madhavaneni raghunandan rao,provisional,https://righttoinformation.wiki/
+person:412082c3-479e-588d-af26-614d914183a6,rti-wiki-observation-key,ls|telangana|shri ramasahayam raghuram reddy,provisional,https://righttoinformation.wiki/
+person:6e0ec3ba-d725-5242-89cc-f3d4e90f2c90,rti-wiki-observation-key,ls|telangana|shri suresh kumar shetkar,provisional,https://righttoinformation.wiki/
+person:35ef8e52-6a38-5a71-aa6b-5c14a6057427,rti-wiki-observation-key,ls|telangana|shri vamsi krishna gaddam,provisional,https://righttoinformation.wiki/
+person:51c87a5a-31ce-57a3-9184-01d2c7f0ba2b,rti-wiki-observation-key,ls|telangana|smt. d k aruna,provisional,https://righttoinformation.wiki/
+person:2515d47e-48a9-56b5-b98f-2e08ef3eee6f,rti-wiki-observation-key,ls|tripura|shri biplab kumar deb,provisional,https://righttoinformation.wiki/
+person:ff7ae17c-8d2e-58ba-a2cc-a74de2c588b8,rti-wiki-observation-key,ls|tripura|smt. kriti devi debbarman,provisional,https://righttoinformation.wiki/
+person:6c3cd83f-8b11-55d7-ab00-88f00b30fd16,rti-wiki-observation-key,ls|uttar pradesh|adv priya saroj,provisional,https://righttoinformation.wiki/
+person:06cfb8cb-6463-5f30-8752-6eb31e9efbb9,rti-wiki-observation-key,ls|uttar pradesh|adv. chandra shekhar,provisional,https://righttoinformation.wiki/
+person:0976cbb3-94c3-5e4c-b9ef-385431aaed9b,rti-wiki-observation-key,ls|uttar pradesh|dr. anand kumar,provisional,https://righttoinformation.wiki/
+person:7035fb92-7a0f-520f-b711-21459dec33f5,rti-wiki-observation-key,ls|uttar pradesh|dr. bhola singh,provisional,https://righttoinformation.wiki/
+person:5ca36212-f400-5bf1-8698-3eda12ebe9d2,rti-wiki-observation-key,ls|uttar pradesh|dr. mahesh sharma,provisional,https://righttoinformation.wiki/
+person:d6a5fe40-4441-5ab2-9ddd-b65019c576cc,rti-wiki-observation-key,ls|uttar pradesh|dr. rajkumar sangwan,provisional,https://righttoinformation.wiki/
+person:2cc5a2ef-4df6-524b-bd0d-ba81a0813a6d,rti-wiki-observation-key,ls|uttar pradesh|dr. shiv pal singh patel,provisional,https://righttoinformation.wiki/
+person:533b9c87-0e0e-5005-848e-458a61464151,rti-wiki-observation-key,ls|uttar pradesh|dr. swami sachidanand hari sakshi,provisional,https://righttoinformation.wiki/
+person:e79bd93a-5184-5c44-b4d2-d3ad8927e79f,rti-wiki-observation-key,ls|uttar pradesh|dr. vinod kumar bind,provisional,https://righttoinformation.wiki/
+person:28ce8ce9-db90-54ed-b575-0847887152c6,rti-wiki-observation-key,ls|uttar pradesh|mrs ruchi vira,provisional,https://righttoinformation.wiki/
+person:c2e92229-2f7c-530a-bf15-77e481f148af,rti-wiki-observation-key,ls|uttar pradesh|ms iqra choudhary,provisional,https://righttoinformation.wiki/
+person:485241f9-9b33-563b-b266-4583562d3982,rti-wiki-observation-key,ls|uttar pradesh|prof. s p singh baghel,provisional,https://righttoinformation.wiki/
+person:f6af780f-5f59-5b7a-b3fb-2c8e906fedfd,rti-wiki-observation-key,ls|uttar pradesh|shri aditya yadav,provisional,https://righttoinformation.wiki/
+person:65310af8-1d2a-5322-af07-fc82aeadf6b3,rti-wiki-observation-key,ls|uttar pradesh|shri afzal ansari,provisional,https://righttoinformation.wiki/
+person:e5742697-f398-55d7-ac16-87206756f930,rti-wiki-observation-key,ls|uttar pradesh|shri ajendra singh lodhi,provisional,https://righttoinformation.wiki/
+person:e370bed4-a927-5545-a562-85d79f06457f,rti-wiki-observation-key,ls|uttar pradesh|shri akhilesh yadav,provisional,https://righttoinformation.wiki/
+person:55cc8baf-67b8-52a2-a87a-874213c24b64,rti-wiki-observation-key,ls|uttar pradesh|shri akshay yadav,provisional,https://righttoinformation.wiki/
+person:7d8a1a37-fe4e-5f91-89a5-7f19bec1056c,rti-wiki-observation-key,ls|uttar pradesh|shri anand bhadauria,provisional,https://righttoinformation.wiki/
+person:d905e289-b04d-5ec1-a395-da19d6703347,rti-wiki-observation-key,ls|uttar pradesh|shri anoop pradhan valmiki,provisional,https://righttoinformation.wiki/
+person:3aa66236-61bf-5a68-8c9a-8e54d605b4e1,rti-wiki-observation-key,ls|uttar pradesh|shri anurag sharma,provisional,https://righttoinformation.wiki/
+person:ce299485-f10c-53c5-9d75-9e22363e1515,rti-wiki-observation-key,ls|uttar pradesh|shri arun govil,provisional,https://righttoinformation.wiki/
+person:2741dd60-74b3-5bab-bd94-13a866d8d1a9,rti-wiki-observation-key,ls|uttar pradesh|shri arun kumar sagar,provisional,https://righttoinformation.wiki/
+person:691aa7b6-fd0c-5d3f-bfa1-15754ef01b69,rti-wiki-observation-key,ls|uttar pradesh|shri ashok kumar rawat,provisional,https://righttoinformation.wiki/
+person:9b6cd724-3af8-5699-81c3-3e6ca05fd4a0,rti-wiki-observation-key,ls|uttar pradesh|shri atul garg,provisional,https://righttoinformation.wiki/
+person:8f6000ff-6b75-542d-a9f4-e1f542229888,rti-wiki-observation-key,ls|uttar pradesh|shri awadhesh prasad,provisional,https://righttoinformation.wiki/
+person:f81a9f2c-c9c9-51bb-8781-441e48e54c70,rti-wiki-observation-key,ls|uttar pradesh|shri babu singh kushwaha,provisional,https://righttoinformation.wiki/
+person:8e2ba4e9-8387-5290-afe5-f04b9c35ce17,rti-wiki-observation-key,ls|uttar pradesh|shri chandan chauhan,provisional,https://righttoinformation.wiki/
+person:417a88bc-b352-5a82-8f05-38823c6426a5,rti-wiki-observation-key,ls|uttar pradesh|shri chhatrapal singh gangwar,provisional,https://righttoinformation.wiki/
+person:c8c96de8-22fb-56bf-8aff-c2a319814b3a,rti-wiki-observation-key,ls|uttar pradesh|shri chhotelal,provisional,https://righttoinformation.wiki/
+person:3fb868bd-acb8-508a-83d1-07f5a66baa22,rti-wiki-observation-key,ls|uttar pradesh|shri daroga prasad saroj,provisional,https://righttoinformation.wiki/
+person:f94dd8ad-c507-5843-bd5e-5128d372d99f,rti-wiki-observation-key,ls|uttar pradesh|shri devendra singh alias bhole singh,provisional,https://righttoinformation.wiki/
+person:b4b12cea-45f2-5faa-b0b8-bc404962e138,rti-wiki-observation-key,ls|uttar pradesh|shri devesh shakya,provisional,https://righttoinformation.wiki/
+person:d9a78d13-d71f-5c1f-98d9-530beaa72265,rti-wiki-observation-key,ls|uttar pradesh|shri dharmendra yadav,provisional,https://righttoinformation.wiki/
+person:2a4f7676-4150-59bb-ab56-8990bcec26eb,rti-wiki-observation-key,ls|uttar pradesh|shri harendra singh malik,provisional,https://righttoinformation.wiki/
+person:6912658e-ee16-56cd-b3b9-6abcbaf397cc,rti-wiki-observation-key,ls|uttar pradesh|shri imran masood,provisional,https://righttoinformation.wiki/
+person:0f602871-0580-5bd3-bc51-377f4ef9de2c,rti-wiki-observation-key,ls|uttar pradesh|shri jagdambika pal,provisional,https://righttoinformation.wiki/
+person:39a7ffff-888f-5e1b-a29d-82a42416e3dd,rti-wiki-observation-key,ls|uttar pradesh|shri jai prakash,provisional,https://righttoinformation.wiki/
+person:771f39aa-83a9-5b12-90cc-01cc9b0ac15f,rti-wiki-observation-key,ls|uttar pradesh|shri jitendra kumar dohare,provisional,https://righttoinformation.wiki/
+person:3008decf-f67e-5b63-83c2-479e95f0befb,rti-wiki-observation-key,ls|uttar pradesh|shri jitin prasada,provisional,https://righttoinformation.wiki/
+person:6ce4e380-4df5-54af-8071-9f070390234c,rti-wiki-observation-key,ls|uttar pradesh|shri kamlesh paswan,provisional,https://righttoinformation.wiki/
+person:ee7fa442-aa88-5635-bd7b-caee8a2d4bdd,rti-wiki-observation-key,ls|uttar pradesh|shri kanwar singh tanwar,provisional,https://righttoinformation.wiki/
+person:e86db56d-654d-5e2f-9f51-3d346b6c6aac,rti-wiki-observation-key,ls|uttar pradesh|shri karan bhushan singh,provisional,https://righttoinformation.wiki/
+person:aac0494b-a6d0-58af-a956-63d089dd69f5,rti-wiki-observation-key,ls|uttar pradesh|shri kirti vardhan singh,provisional,https://righttoinformation.wiki/
+person:ff05d940-f169-5ac0-b712-170ea7c2e1ec,rti-wiki-observation-key,ls|uttar pradesh|shri kishori lal,provisional,https://righttoinformation.wiki/
+person:2e908574-0970-5a35-9b5b-64741109894a,rti-wiki-observation-key,ls|uttar pradesh|shri lalji verma,provisional,https://righttoinformation.wiki/
+person:e07ad7a6-cdae-53e1-a3c9-35dea59fa7c6,rti-wiki-observation-key,ls|uttar pradesh|shri laxmikant pappu nishad,provisional,https://righttoinformation.wiki/
+person:b51602a6-929a-5042-be23-77eff28d0828,rti-wiki-observation-key,ls|uttar pradesh|shri mohibbullah,provisional,https://righttoinformation.wiki/
+person:80fbc074-8b87-57da-a1da-7db131ffcf78,rti-wiki-observation-key,ls|uttar pradesh|shri mukesh rajput,provisional,https://righttoinformation.wiki/
+person:453bba90-5a94-5298-a3c0-45f4383fade0,rti-wiki-observation-key,ls|uttar pradesh|shri narayandas ahirwar,provisional,https://righttoinformation.wiki/
+person:491b43f8-3a2c-5c59-8170-da1cdb3dd526,rti-wiki-observation-key,ls|uttar pradesh|shri narendra modi,provisional,https://righttoinformation.wiki/
+person:438457cc-c5cd-5429-8895-36af483cd379,rti-wiki-observation-key,ls|uttar pradesh|shri naresh chandra uttam patel,provisional,https://righttoinformation.wiki/
+person:aaedd9cb-3227-53d0-b76d-6a1db8e46c1e,rti-wiki-observation-key,ls|uttar pradesh|shri neeraj maurya,provisional,https://righttoinformation.wiki/
+person:12f9f83a-adf7-5007-b8b6-a06fd5f0059a,rti-wiki-observation-key,ls|uttar pradesh|shri pankaj choudhary,provisional,https://righttoinformation.wiki/
+person:eaa74da4-d208-5135-a0d7-616f3a197dad,rti-wiki-observation-key,ls|uttar pradesh|shri praveen patel,provisional,https://righttoinformation.wiki/
+person:42df70c5-78ca-5977-a5d6-9c12cd44f0d4,rti-wiki-observation-key,ls|uttar pradesh|shri pushpendra saroj,provisional,https://righttoinformation.wiki/
+person:a05a56df-3da8-5430-a3be-7c317b8d35c5,rti-wiki-observation-key,ls|uttar pradesh|shri r k chaudhary,provisional,https://righttoinformation.wiki/
+person:ee395088-e623-55ad-b612-52b710497391,rti-wiki-observation-key,ls|uttar pradesh|shri rahul gandhi,provisional,https://righttoinformation.wiki/
+person:475357cc-1006-5447-b5da-3fe64bda55a3,rti-wiki-observation-key,ls|uttar pradesh|shri rajeev rai,provisional,https://righttoinformation.wiki/
+person:36206226-97f4-5ef8-9e78-1eca7fd1f6ab,rti-wiki-observation-key,ls|uttar pradesh|shri rajkumar chahar,provisional,https://righttoinformation.wiki/
+person:29c4ef14-b622-50d2-8c81-119b113868cc,rti-wiki-observation-key,ls|uttar pradesh|shri rajnath singh,provisional,https://righttoinformation.wiki/
+person:c1616d30-d9ca-581f-82af-8f7637bdea49,rti-wiki-observation-key,ls|uttar pradesh|shri rakesh rathor,provisional,https://righttoinformation.wiki/
+person:e711c7d1-49dd-5177-94ab-e3d5cd465b02,rti-wiki-observation-key,ls|uttar pradesh|shri ram prasad chaudhary,provisional,https://righttoinformation.wiki/
+person:39640a9f-aae2-5caf-ab79-14df07c73c5e,rti-wiki-observation-key,ls|uttar pradesh|shri ram shiromani verma,provisional,https://righttoinformation.wiki/
+person:5389302e-ee74-51e2-a104-286d4ca32b0a,rti-wiki-observation-key,ls|uttar pradesh|shri ramashankar vidharthi rajbhar,provisional,https://righttoinformation.wiki/
+person:b8cf0835-ea97-5b09-82fc-41f0bdfd41b6,rti-wiki-observation-key,ls|uttar pradesh|shri rambhual nishad,provisional,https://righttoinformation.wiki/
+person:c68d4745-828a-5a42-843e-a2c45275a7be,rti-wiki-observation-key,ls|uttar pradesh|shri ramesh awasthi,provisional,https://righttoinformation.wiki/
+person:c10d571b-3e84-5aeb-a214-2ba755d34088,rti-wiki-observation-key,ls|uttar pradesh|shri ravindra shukla alias ravi kishan,provisional,https://righttoinformation.wiki/
+person:7279912d-b9f8-51b2-9c79-eadd528c21f9,rti-wiki-observation-key,ls|uttar pradesh|shri sanatan pandey,provisional,https://righttoinformation.wiki/
+person:f2ed19ae-8d26-56e7-9f68-eb43a0c8cc85,rti-wiki-observation-key,ls|uttar pradesh|shri satish kumar gautam,provisional,https://righttoinformation.wiki/
+person:f3c00d7f-4b3c-58d0-bd35-c28c590c64f7,rti-wiki-observation-key,ls|uttar pradesh|shri shashank mani,provisional,https://righttoinformation.wiki/
+person:c1fdc4dc-0450-525e-9c81-ddb9126714d2,rti-wiki-observation-key,ls|uttar pradesh|shri tanuj punia,provisional,https://righttoinformation.wiki/
+person:4f0c213e-8c3d-51b6-9f00-68e63466101b,rti-wiki-observation-key,ls|uttar pradesh|shri ujjwal raman singh,provisional,https://righttoinformation.wiki/
+person:ee573e3d-e0be-5c1d-811f-a227b131ced7,rti-wiki-observation-key,ls|uttar pradesh|shri utkarsh verma madhur,provisional,https://righttoinformation.wiki/
+person:3427fee6-0fc4-52ec-9988-0587c60ac4be,rti-wiki-observation-key,ls|uttar pradesh|shri vijay kumar dubey,provisional,https://righttoinformation.wiki/
+person:5f02ba03-2cbc-5892-ae0a-8d9f864e458c,rti-wiki-observation-key,ls|uttar pradesh|shri virendra singh,provisional,https://righttoinformation.wiki/
+person:c655df67-349a-5e93-a11b-15f3754ecf6d,rti-wiki-observation-key,ls|uttar pradesh|shri zia ur rehman,provisional,https://righttoinformation.wiki/
+person:593f6cca-2cc0-51c1-99f1-7a7e6a849263,rti-wiki-observation-key,ls|uttar pradesh|smt. anupriya patel,provisional,https://righttoinformation.wiki/
+person:ff30d669-97f6-53e0-981e-3c6a883b6144,rti-wiki-observation-key,ls|uttar pradesh|smt. dimple yadav,provisional,https://righttoinformation.wiki/
+person:f47ef8cd-ffc5-5dfa-915a-77aa3f68c0c4,rti-wiki-observation-key,ls|uttar pradesh|smt. hema malini,provisional,https://righttoinformation.wiki/
+person:15b33258-15bb-5cc1-8554-8c971c10c94b,rti-wiki-observation-key,ls|uttar pradesh|smt. krishna devi shivshankar patel,provisional,https://righttoinformation.wiki/
+person:fb6bf886-1c83-5e67-9b05-8f391d1e3ad3,rti-wiki-observation-key,ls|uttarakhand|shri ajay bhatt,provisional,https://righttoinformation.wiki/
+person:ba286d22-c7ca-5bdf-ae76-ca85c62aea28,rti-wiki-observation-key,ls|uttarakhand|shri ajay tamta,provisional,https://righttoinformation.wiki/
+person:e1b60e77-f1c2-5263-8831-93b5935d22ff,rti-wiki-observation-key,ls|uttarakhand|shri anil baluni,provisional,https://righttoinformation.wiki/
+person:1a287fcd-c8b4-5f75-b3cf-f375ad78024a,rti-wiki-observation-key,ls|uttarakhand|shri trivendra singh rawat,provisional,https://righttoinformation.wiki/
+person:a98a13fc-0b4f-515f-9717-f40fab157c06,rti-wiki-observation-key,ls|uttarakhand|smt. mala rajya laxmi shah,provisional,https://righttoinformation.wiki/
+person:9b4e75d8-9ae7-5433-899c-064e72a9e021,rti-wiki-observation-key,ls|west bengal|dr. jayanta kumar roy,provisional,https://righttoinformation.wiki/
+person:826a6acc-050b-5659-ba36-d2bb189f216f,rti-wiki-observation-key,ls|west bengal|dr. kakoli ghosh dastidar,provisional,https://righttoinformation.wiki/
+person:d0227f17-9f3e-542e-92e0-35898a83284a,rti-wiki-observation-key,ls|west bengal|dr. sharmila sarkar,provisional,https://righttoinformation.wiki/
+person:931a5ba5-92ef-5c0e-a335-e73f6d33c4c1,rti-wiki-observation-key,ls|west bengal|dr. sukanta majumdar,provisional,https://righttoinformation.wiki/
+person:c73c2654-dbfb-5de0-8675-93ba08978394,rti-wiki-observation-key,ls|west bengal|md abu taher khan,provisional,https://righttoinformation.wiki/
+person:cd663e60-ede9-5665-977d-3c81e1f209b9,rti-wiki-observation-key,ls|west bengal|mr pathan yusuf,provisional,https://righttoinformation.wiki/
+person:11064b85-c028-51d3-ae4e-4366a7e9b3b3,rti-wiki-observation-key,ls|west bengal|ms sayani ghosh,provisional,https://righttoinformation.wiki/
+person:5b5b6f64-8193-5692-8b1a-bc83f0cc1a7a,rti-wiki-observation-key,ls|west bengal|ms. mahua moitra,provisional,https://righttoinformation.wiki/
+person:450001c1-b487-5870-a69f-e7a81b66ff57,rti-wiki-observation-key,ls|west bengal|prof. sougata ray,provisional,https://righttoinformation.wiki/
+person:cd3d8fea-63a4-5cee-9578-2cc98c4a96b8,rti-wiki-observation-key,ls|west bengal|shri abhijit gangopadhyay,provisional,https://righttoinformation.wiki/
+person:9b3cac2d-9c68-51fd-8ab5-d557d9ccf10a,rti-wiki-observation-key,ls|west bengal|shri abhishek banerjee,provisional,https://righttoinformation.wiki/
+person:ce7ba3f0-fe3f-5c59-a8e5-572a38a14486,rti-wiki-observation-key,ls|west bengal|shri adhikari deepak dev,provisional,https://righttoinformation.wiki/
+person:c2330b8c-ea8d-5ada-be32-762954d5a3bb,rti-wiki-observation-key,ls|west bengal|shri adhikari soumendu,provisional,https://righttoinformation.wiki/
+person:bc79c91c-a6f3-5f2d-8b38-678d7f9d4f2c,rti-wiki-observation-key,ls|west bengal|shri arup chakraborty,provisional,https://righttoinformation.wiki/
+person:2f02eecf-4913-52e6-9b78-97b991500aeb,rti-wiki-observation-key,ls|west bengal|shri asit kumar mal,provisional,https://righttoinformation.wiki/
+person:1e430663-8a41-599a-a8c6-8eda2b8bab61,rti-wiki-observation-key,ls|west bengal|shri azad kirti jha,provisional,https://righttoinformation.wiki/
+person:5ce0cc8f-ff38-5ae6-939b-dd7458346afc,rti-wiki-observation-key,ls|west bengal|shri bapi haldar,provisional,https://righttoinformation.wiki/
+person:2d2380b4-9ff9-5808-b375-1af793d775d4,rti-wiki-observation-key,ls|west bengal|shri isha khan choudhury,provisional,https://righttoinformation.wiki/
+person:6ffa3aa7-0c1e-5922-9135-9b7758bad7e3,rti-wiki-observation-key,ls|west bengal|shri jagadish chandra barma basunia,provisional,https://righttoinformation.wiki/
+person:50e2e2ef-86f7-593f-b779-01c9a637bfd2,rti-wiki-observation-key,ls|west bengal|shri jagannath sarkar,provisional,https://righttoinformation.wiki/
+person:5767a285-7809-525d-a6d9-fa6955925ea4,rti-wiki-observation-key,ls|west bengal|shri jyotirmay singh mahato,provisional,https://righttoinformation.wiki/
+person:9d121c8e-b3cf-58c4-8de2-5a0a50aa8c94,rti-wiki-observation-key,ls|west bengal|shri kalipada saren kherwal,provisional,https://righttoinformation.wiki/
+person:9fe02d5d-18f5-5461-ac87-3e746bd8755e,rti-wiki-observation-key,ls|west bengal|shri kalyan banerjee,provisional,https://righttoinformation.wiki/
+person:8a09b8de-3510-564c-83fc-2491a44d9d8c,rti-wiki-observation-key,ls|west bengal|shri kartick chandra paul,provisional,https://righttoinformation.wiki/
+person:c1ee4fd1-0b07-5f4a-912b-9d2ac07f0671,rti-wiki-observation-key,ls|west bengal|shri khagen murmu,provisional,https://righttoinformation.wiki/
+person:fe85a09d-983f-5f4b-939d-ef626c0e115a,rti-wiki-observation-key,ls|west bengal|shri khalilur rahaman,provisional,https://righttoinformation.wiki/
+person:8b7bfe5b-427a-539b-a55f-c93133e8e0c7,rti-wiki-observation-key,ls|west bengal|shri manoj tigga,provisional,https://righttoinformation.wiki/
+person:9da03ccd-2d5e-5fc2-b14c-a1eb1dc7c34e,rti-wiki-observation-key,ls|west bengal|shri partha bhowmick,provisional,https://righttoinformation.wiki/
+person:2f763798-c408-5cf2-b820-ebaa7466057f,rti-wiki-observation-key,ls|west bengal|shri prasun banerjee,provisional,https://righttoinformation.wiki/
+person:a2cad883-4d88-5a19-91a7-e1b58bc3ca00,rti-wiki-observation-key,ls|west bengal|shri raju bista,provisional,https://righttoinformation.wiki/
+person:4423f06a-ce64-590c-b20d-0ef813a369b2,rti-wiki-observation-key,ls|west bengal|shri saumitra khan,provisional,https://righttoinformation.wiki/
+person:b7b2752a-6449-5232-8662-2091b295e6ef,rti-wiki-observation-key,ls|west bengal|shri shantanu thakur,provisional,https://righttoinformation.wiki/
+person:5459effe-f473-562f-a41a-661e284c7cde,rti-wiki-observation-key,ls|west bengal|shri shatrughan prasad sinha,provisional,https://righttoinformation.wiki/
+person:60c77f88-1c02-5df9-ab07-9c94c22eb097,rti-wiki-observation-key,ls|west bengal|shri sudip bandyopadhyay,provisional,https://righttoinformation.wiki/
+person:e97bf214-ebbc-5906-bf30-f22e76696d1d,rti-wiki-observation-key,ls|west bengal|smt. bag mitali,provisional,https://righttoinformation.wiki/
+person:0d7e756f-adda-5521-b18f-1b6bcc4319a5,rti-wiki-observation-key,ls|west bengal|smt. june maliah,provisional,https://righttoinformation.wiki/
+person:62102860-5635-5407-8a35-e4b09f51910d,rti-wiki-observation-key,ls|west bengal|smt. mala roy,provisional,https://righttoinformation.wiki/
+person:7cb8dcb0-ff15-54cc-95e2-8e492ae02690,rti-wiki-observation-key,ls|west bengal|smt. pratima mondal,provisional,https://righttoinformation.wiki/
+person:5fe86e95-a1e9-5cc2-ba7f-976b27c2cab7,rti-wiki-observation-key,ls|west bengal|smt. rachna banerjee,provisional,https://righttoinformation.wiki/
+person:3b3e7b9e-6712-5390-a02b-105449eca80b,rti-wiki-observation-key,ls|west bengal|smt. sajda ahmed,provisional,https://righttoinformation.wiki/
+person:3a019864-26bc-5d4c-8b81-46ab80e69397,rti-wiki-observation-key,ls|west bengal|smt. satabdi roy,provisional,https://righttoinformation.wiki/
+person:9e42e900-cc1c-57c4-880c-f55a3b6bbff2,rti-wiki-observation-key,rs|andhra pradesh|shri ayodhya rami reddy alla,provisional,https://righttoinformation.wiki/
+person:0858c89f-2950-5d14-b353-14b5d406e515,rti-wiki-observation-key,rs|andhra pradesh|shri golla baburao,provisional,https://righttoinformation.wiki/
+person:967a8857-4737-5c1b-8ca1-ae7e380fc568,rti-wiki-observation-key,rs|andhra pradesh|shri masthan rao yadav beedha,provisional,https://righttoinformation.wiki/
+person:8f4c07a4-9598-5a36-a74f-0ff724eb2a94,rti-wiki-observation-key,rs|andhra pradesh|shri meda raghunadha reddy,provisional,https://righttoinformation.wiki/
+person:2d2b84d5-5098-5ef3-9fb5-0df362d07018,rti-wiki-observation-key,rs|andhra pradesh|shri paka venkata satyanarayana,provisional,https://righttoinformation.wiki/
+person:b9cad213-217e-59cb-b43d-27bd9c235d33,rti-wiki-observation-key,rs|andhra pradesh|shri parimal nathwani,provisional,https://righttoinformation.wiki/
+person:5220469a-bea0-5a1a-bc05-b64357eb4fb5,rti-wiki-observation-key,rs|andhra pradesh|shri ryaga krishnaiah,provisional,https://righttoinformation.wiki/
+person:a52359e7-96e5-5ebc-a88c-ad7fb3ec71bb,rti-wiki-observation-key,rs|andhra pradesh|shri s niranjan reddy,provisional,https://righttoinformation.wiki/
+person:6b9796d0-1e1b-5c94-90ba-713d7660f53f,rti-wiki-observation-key,rs|andhra pradesh|shri sana sathish babu,provisional,https://righttoinformation.wiki/
+person:6522a775-61de-57c2-8659-fcd522079ca7,rti-wiki-observation-key,rs|andhra pradesh|shri subhas chandra bose pilli,provisional,https://righttoinformation.wiki/
+person:4d4cea0a-e873-5c8e-a2ac-64586297d513,rti-wiki-observation-key,rs|andhra pradesh|shri yerram venkata subba reddy,provisional,https://righttoinformation.wiki/
+person:79b06453-71dc-5688-9358-863b1a4b72f1,rti-wiki-observation-key,rs|arunachal pradesh|shri nabam rebia,provisional,https://righttoinformation.wiki/
+person:e538a1a5-c6b9-5745-abcd-9a8fb72b7c58,rti-wiki-observation-key,rs|assam|shri birendra prasad baishya,provisional,https://righttoinformation.wiki/
+person:e1848409-85ff-53a6-9160-2c456cecf349,rti-wiki-observation-key,rs|assam|shri jogen mohan,provisional,https://righttoinformation.wiki/
+person:e3ec791f-83c2-51e9-8e38-51043b298b61,rti-wiki-observation-key,rs|assam|shri kanad purkayastha,provisional,https://righttoinformation.wiki/
+person:4f203f51-8a1b-56a9-a0d9-b427b0deab1c,rti-wiki-observation-key,rs|assam|shri pabitra margherita,provisional,https://righttoinformation.wiki/
+person:93b794d9-92a9-5706-b980-6d749624972c,rti-wiki-observation-key,rs|assam|shri pramod boro,provisional,https://righttoinformation.wiki/
+person:85501a8e-43bd-52e2-999f-b30336e21daa,rti-wiki-observation-key,rs|assam|shri rwngwra narzary,provisional,https://righttoinformation.wiki/
+person:6257c1a4-a41d-56d1-b0ff-0d0ae0dd0233,rti-wiki-observation-key,rs|assam|shri terash gowalla,provisional,https://righttoinformation.wiki/
+person:9150f6cb-f2c5-5fb1-a6b5-9cb9dde1cdb8,rti-wiki-observation-key,rs|bihar|dr. bhim singh,provisional,https://righttoinformation.wiki/
+person:7585fad7-ff05-5027-8991-591abfdae003,rti-wiki-observation-key,rs|bihar|dr. dharmshila gupta,provisional,https://righttoinformation.wiki/
+person:f5427cb8-bda3-57bb-ba14-c3e1426543f0,rti-wiki-observation-key,rs|bihar|dr. faiyaz ahmad,provisional,https://righttoinformation.wiki/
+person:b48faa12-3ec9-59ea-b014-d9703f992d5c,rti-wiki-observation-key,rs|bihar|prof. manoj kumar jha,provisional,https://righttoinformation.wiki/
+person:489c64e6-e724-5db9-9ae2-d874fd1dc86a,rti-wiki-observation-key,rs|bihar|shri akhilesh prasad singh,provisional,https://righttoinformation.wiki/
+person:dedd0acd-4c5c-5aff-b081-d411cf98e9ee,rti-wiki-observation-key,rs|bihar|shri khiru mahto,provisional,https://righttoinformation.wiki/
+person:80a8bdda-e28e-5b39-90e4-bea9e122f296,rti-wiki-observation-key,rs|bihar|shri manan kumar mishra,provisional,https://righttoinformation.wiki/
+person:64a7b2f8-ec05-58dc-9840-edef3e0ae69e,rti-wiki-observation-key,rs|bihar|shri nitin nabin,provisional,https://righttoinformation.wiki/
+person:1280d150-136b-5712-9b71-c2fa8189937e,rti-wiki-observation-key,rs|bihar|shri nitish kumar,provisional,https://righttoinformation.wiki/
+person:030fdafd-9a33-5278-aa9c-f0e595155567,rti-wiki-observation-key,rs|bihar|shri ram nath thakur,provisional,https://righttoinformation.wiki/
+person:873cf8be-dc9c-5147-b2a9-288181b0ac71,rti-wiki-observation-key,rs|bihar|shri sanjay kumar jha,provisional,https://righttoinformation.wiki/
+person:796f2e4f-b40a-5fda-aa02-59bad55b08b6,rti-wiki-observation-key,rs|bihar|shri sanjay yadav,provisional,https://righttoinformation.wiki/
+person:523bdf11-f3a5-5e7f-b310-9fe31c29d654,rti-wiki-observation-key,rs|bihar|shri satish chandra dubey,provisional,https://righttoinformation.wiki/
+person:c896cb2d-43ca-5f31-92a7-a2910491a23e,rti-wiki-observation-key,rs|bihar|shri shambhu sharan patel,provisional,https://righttoinformation.wiki/
+person:3ed31e6f-ad24-5d72-b93f-0d97817a5077,rti-wiki-observation-key,rs|bihar|shri shivesh kumar,provisional,https://righttoinformation.wiki/
+person:ddde9729-2dc7-5725-bbf2-c586640dc9ff,rti-wiki-observation-key,rs|bihar|shri upendra kushwaha,provisional,https://righttoinformation.wiki/
+person:62412092-d9f8-5d56-b1fc-2a60e70b4d92,rti-wiki-observation-key,rs|chhattisgarh|shri devendra pratap singh,provisional,https://righttoinformation.wiki/
+person:c8d8b4ec-0951-5980-b905-518bea78cb34,rti-wiki-observation-key,rs|chhattisgarh|shri rajeev shukla,provisional,https://righttoinformation.wiki/
+person:d686a9af-a985-5253-a7ae-028bc8e269d7,rti-wiki-observation-key,rs|chhattisgarh|smt. laxmi verma,provisional,https://righttoinformation.wiki/
+person:5cfe4ee1-d5cb-5a60-be80-947eac192185,rti-wiki-observation-key,rs|chhattisgarh|smt. phulo devi netam,provisional,https://righttoinformation.wiki/
+person:e7ea0315-43ef-5e10-9092-012159d07f55,rti-wiki-observation-key,rs|chhattisgarh|smt. ranjeet ranjan,provisional,https://righttoinformation.wiki/
+person:f3281325-0b8c-5694-a1fc-a6ba220bbfd2,rti-wiki-observation-key,rs|goa|shri sadanand mhalu shet tanavade,provisional,https://righttoinformation.wiki/
+person:cd579d59-cdd6-5627-a1d1-ab3ccf2adae7,rti-wiki-observation-key,rs|gujarat|dr. parmar jashvantsinh salamsinh,provisional,https://righttoinformation.wiki/
+person:50ddd641-4c61-5edb-9d8c-75749802e0e4,rti-wiki-observation-key,rs|gujarat|shri babubhai jesangbhai desai,provisional,https://righttoinformation.wiki/
+person:09a426a1-be57-59f1-a36d-bc9d2623ddd3,rti-wiki-observation-key,rs|gujarat|shri govindbhai laljibhai dholakia,provisional,https://righttoinformation.wiki/
+person:fcd2c932-7559-5727-9914-159cb172a158,rti-wiki-observation-key,rs|gujarat|shri jagat prakash nadda,provisional,https://righttoinformation.wiki/
+person:3298287f-58fa-5ff2-af5d-83024cc554b6,rti-wiki-observation-key,rs|gujarat|shri kesridevsinh jhala,provisional,https://righttoinformation.wiki/
+person:e0c4bf12-e41c-5780-9c43-fca7bca06095,rti-wiki-observation-key,rs|gujarat|shri mayankkumar nayak,provisional,https://righttoinformation.wiki/
+person:3d107d74-0444-506e-85a6-360fb69c5c18,rti-wiki-observation-key,rs|gujarat|shri mokariya rambhai,provisional,https://righttoinformation.wiki/
+person:6ca899ad-b5b1-5b15-98fc-6383c98b1c9f,rti-wiki-observation-key,rs|gujarat|shri narhari amin,provisional,https://righttoinformation.wiki/
+person:8fd5902c-e79d-5bc6-9211-de5c04d38436,rti-wiki-observation-key,rs|gujarat|shri s. jaishankar,provisional,https://righttoinformation.wiki/
+person:4bddef84-caa4-5853-a27e-5edc607eb8c1,rti-wiki-observation-key,rs|gujarat|shri shaktisinh gohil,provisional,https://righttoinformation.wiki/
+person:b68416de-2199-515a-9b98-155b713796f9,rti-wiki-observation-key,rs|gujarat|smt. ramilaben becharbhai bara,provisional,https://righttoinformation.wiki/
+person:562536d7-634e-548c-9783-06fd94557948,rti-wiki-observation-key,rs|haryana|shri karamvir singh boudh,provisional,https://righttoinformation.wiki/
+person:0bd79d82-7701-5890-b7ea-0a1276f70c1e,rti-wiki-observation-key,rs|haryana|shri kartikeya sharma,provisional,https://righttoinformation.wiki/
+person:13a0887a-aa66-59f6-a9ff-9f00c9e5878f,rti-wiki-observation-key,rs|haryana|shri sanjay bhatia,provisional,https://righttoinformation.wiki/
+person:d99a9791-3ae5-5269-91d8-f77660daf8b2,rti-wiki-observation-key,rs|haryana|shri subhash barala,provisional,https://righttoinformation.wiki/
+person:18934726-b465-5790-90e8-a606fefd2b4c,rti-wiki-observation-key,rs|haryana|smt. rekha sharma,provisional,https://righttoinformation.wiki/
+person:d29cafcd-139c-5699-99ee-00535aa8a6e7,rti-wiki-observation-key,rs|himachal pradesh|dr. sikander kumar,provisional,https://righttoinformation.wiki/
+person:cf7e16c9-a68f-562c-8af7-3691cd17ea51,rti-wiki-observation-key,rs|himachal pradesh|shri anurag sharma,provisional,https://righttoinformation.wiki/
+person:ed620bde-d8a4-52d8-aea2-b519e2453fde,rti-wiki-observation-key,rs|himachal pradesh|shri harsh mahajan,provisional,https://righttoinformation.wiki/
+person:44eb0b64-d8cc-5d54-8f8f-89888c9ea62f,rti-wiki-observation-key,rs|jammu and kashmir|shri chowdry mohammad ramzan,provisional,https://righttoinformation.wiki/
+person:be7f659a-900f-531b-84e7-ffd14c15451b,rti-wiki-observation-key,rs|jammu and kashmir|shri gurwinder singh oberoi,provisional,https://righttoinformation.wiki/
+person:6e8c1c1c-751c-5020-972d-6424cef96a91,rti-wiki-observation-key,rs|jammu and kashmir|shri sajjad ahmad kichloo,provisional,https://righttoinformation.wiki/
+person:007fdfc2-637d-52c4-bbbe-78a426162068,rti-wiki-observation-key,rs|jammu and kashmir|shri sat paul sharma,provisional,https://righttoinformation.wiki/
+person:bf16bf72-32f0-52d0-8f74-607fffb60501,rti-wiki-observation-key,rs|jharkhand|dr. sarfraz ahmad,provisional,https://righttoinformation.wiki/
+person:b38fe4e4-367b-5e8c-aa7b-6bcb54f83665,rti-wiki-observation-key,rs|jharkhand|shri aditya prasad,provisional,https://righttoinformation.wiki/
+person:569584ac-c36d-5bbe-a5f6-34cd28dcfd02,rti-wiki-observation-key,rs|jharkhand|shri deepak prakash,provisional,https://righttoinformation.wiki/
+person:c139be3d-3e11-587a-bf5a-b0f3d658b648,rti-wiki-observation-key,rs|jharkhand|shri pradip kumar varma,provisional,https://righttoinformation.wiki/
+person:fd694c86-975d-55be-95a2-54b9fb11aaf7,rti-wiki-observation-key,rs|jharkhand|smt. mahua maji,provisional,https://righttoinformation.wiki/
+person:d1a42394-9699-5a69-b567-858bb3cb0638,rti-wiki-observation-key,rs|karnataka|dr. syed naseer hussain,provisional,https://righttoinformation.wiki/
+person:9d2de64f-a725-5a4d-a45c-1064c43ef096,rti-wiki-observation-key,rs|karnataka|shri ajay makan,provisional,https://righttoinformation.wiki/
+person:856b976b-4b39-57a4-ba9e-30b076cc85b8,rti-wiki-observation-key,rs|karnataka|shri g.c. chandrashekhar,provisional,https://righttoinformation.wiki/
+person:221e64a0-e511-5a3c-8154-d9f42c4fcff5,rti-wiki-observation-key,rs|karnataka|shri h.d. devegowda,provisional,https://righttoinformation.wiki/
+person:95db5881-071b-5f28-abaa-3a2281274fad,rti-wiki-observation-key,rs|karnataka|shri iranna kadadi,provisional,https://righttoinformation.wiki/
+person:cfb6f0e7-d089-5508-8557-c86784c30746,rti-wiki-observation-key,rs|karnataka|shri jaggesh,provisional,https://righttoinformation.wiki/
+person:c6307261-2c97-5d10-8214-6d25f065dacd,rti-wiki-observation-key,rs|karnataka|shri jairam ramesh,provisional,https://righttoinformation.wiki/
+person:6f80eb80-f190-5260-a692-c31eee49aa02,rti-wiki-observation-key,rs|karnataka|shri lahar singh siroya,provisional,https://righttoinformation.wiki/
+person:195f715e-f1d3-5a90-9816-4af82ad9996c,rti-wiki-observation-key,rs|karnataka|shri mallikarjun kharge,provisional,https://righttoinformation.wiki/
+person:b66646e4-4ecc-583e-b033-36c5d06d565f,rti-wiki-observation-key,rs|karnataka|shri narayana koragappa,provisional,https://righttoinformation.wiki/
+person:1aeec31d-3c47-5a9e-94e2-046a507be020,rti-wiki-observation-key,rs|karnataka|shri narayanasa k. bhandage,provisional,https://righttoinformation.wiki/
+person:31558d69-7a50-5eb2-a802-c0665608e59c,rti-wiki-observation-key,rs|karnataka|smt. nirmala sitharaman,provisional,https://righttoinformation.wiki/
+person:c8163a6f-f8c7-55a0-8948-51c2cf0b74c3,rti-wiki-observation-key,rs|kerala|dr. john brittas,provisional,https://righttoinformation.wiki/
+person:ac2592d8-778c-5a69-8abf-ab01b923a9c2,rti-wiki-observation-key,rs|kerala|dr. v. sivadasan,provisional,https://righttoinformation.wiki/
+person:12c3c589-6ae1-5b23-bfa1-a42ade8c2794,rti-wiki-observation-key,rs|kerala|shri a. a. rahim,provisional,https://righttoinformation.wiki/
+person:58ebed9f-203b-5345-95a7-fa85aed81651,rti-wiki-observation-key,rs|kerala|shri abdul wahab,provisional,https://righttoinformation.wiki/
+person:00e4a8e9-353d-59f0-a733-5adab54dbe19,rti-wiki-observation-key,rs|kerala|shri haris beeran,provisional,https://righttoinformation.wiki/
+person:2069f59c-ebe4-5a2d-be4d-ea9a86386e6e,rti-wiki-observation-key,rs|kerala|shri jose k. mani,provisional,https://righttoinformation.wiki/
+person:8b240d6a-0a25-5998-b96f-f3841b53d617,rti-wiki-observation-key,rs|kerala|shri p. p. suneer,provisional,https://righttoinformation.wiki/
+person:f7555a68-1aa2-582b-bdac-2a902998d783,rti-wiki-observation-key,rs|kerala|shri sandosh kumar p,provisional,https://righttoinformation.wiki/
+person:c02db7a0-7625-52cd-9bfc-0ca9dae68ccb,rti-wiki-observation-key,rs|kerala|smt. jebi mather hisham,provisional,https://righttoinformation.wiki/
+person:f90aea4e-a399-577c-a4c5-902fefdd4b9a,rti-wiki-observation-key,rs|madhya pradesh|dr. kavita patidar,provisional,https://righttoinformation.wiki/
+person:68b5fe0c-20ea-5a1f-8e39-eaf3bb9b69ad,rti-wiki-observation-key,rs|madhya pradesh|dr. l. murugan,provisional,https://righttoinformation.wiki/
+person:e3c6ccc5-0885-5ed5-a869-4241d047093a,rti-wiki-observation-key,rs|madhya pradesh|dr. sumer singh solanki,provisional,https://righttoinformation.wiki/
+person:36c265c6-bfd5-5c5c-8882-1a9bf60ce0e0,rti-wiki-observation-key,rs|madhya pradesh|shri ashok singh,provisional,https://righttoinformation.wiki/
+person:728bc895-b293-5097-bcad-3b435abf4110,rti-wiki-observation-key,rs|madhya pradesh|shri balyogi umeshnath,provisional,https://righttoinformation.wiki/
+person:c22059e1-ec2e-55d8-bacd-5f4df84e3d07,rti-wiki-observation-key,rs|madhya pradesh|shri banshilal gurjar,provisional,https://righttoinformation.wiki/
+person:2c2700e9-2766-5ea8-8b89-4c2f5b3ea731,rti-wiki-observation-key,rs|madhya pradesh|shri digvijaya singh,provisional,https://righttoinformation.wiki/
+person:e2f40dbb-14a8-5b3a-8aa9-dbac40f46ca9,rti-wiki-observation-key,rs|madhya pradesh|shri george kurian,provisional,https://righttoinformation.wiki/
+person:a2ad2dd5-9be4-5159-abc7-1d08c988cc24,rti-wiki-observation-key,rs|madhya pradesh|shri vivek k. tankha,provisional,https://righttoinformation.wiki/
+person:8775a12c-ff44-5ac0-9f36-5f75fd2eba81,rti-wiki-observation-key,rs|madhya pradesh|smt. maya naroliya,provisional,https://righttoinformation.wiki/
+person:700b0bf4-d37c-5c8b-a014-49d222a69c27,rti-wiki-observation-key,rs|madhya pradesh|smt. sumitra balmik,provisional,https://righttoinformation.wiki/
+person:f009d952-151b-5a41-bd9d-465041afeff4,rti-wiki-observation-key,rs|maharashtra|dr. ajeet madhavrao gopchade,provisional,https://righttoinformation.wiki/
+person:d2fb08f0-1387-51ef-ae37-6789ffb5aed9,rti-wiki-observation-key,rs|maharashtra|dr. anil sukhdeorao bonde,provisional,https://righttoinformation.wiki/
+person:547c9a58-dd63-5c03-a577-5f144156ff7d,rti-wiki-observation-key,rs|maharashtra|dr. jyoti nagnath waghmare,provisional,https://righttoinformation.wiki/
+person:2217169c-f365-58e0-8fac-50006652bacb,rti-wiki-observation-key,rs|maharashtra|dr. medha vishram kulkarni,provisional,https://righttoinformation.wiki/
+person:5fc34279-f352-5269-a61a-ab46b16a347c,rti-wiki-observation-key,rs|maharashtra|shri ashokrao shankarrao chavan,provisional,https://righttoinformation.wiki/
+person:4dadeda5-f7c3-5d11-a271-615e75493b32,rti-wiki-observation-key,rs|maharashtra|shri chandrakant damodar handore,provisional,https://righttoinformation.wiki/
+person:41e9cc22-1af8-560c-ba1b-ac35e7a49b57,rti-wiki-observation-key,rs|maharashtra|shri dhananjay bhimrao mahadik,provisional,https://righttoinformation.wiki/
+person:f8d5d205-ea24-5895-9dfb-0b4899a32732,rti-wiki-observation-key,rs|maharashtra|shri imran pratapgarhi,provisional,https://righttoinformation.wiki/
+person:696162b4-5871-5178-b7f5-1cf2bfc191fe,rti-wiki-observation-key,rs|maharashtra|shri milind murli deora,provisional,https://righttoinformation.wiki/
+person:b4c7a0c4-c488-5211-97c4-554be629a58b,rti-wiki-observation-key,rs|maharashtra|shri nitin laxmanrao jadhav patil,provisional,https://righttoinformation.wiki/
+person:ba64d6a8-f337-58eb-b44c-df649ec5eda9,rti-wiki-observation-key,rs|maharashtra|shri parth ajit pawar,provisional,https://righttoinformation.wiki/
+person:d31c7b21-cb22-5b68-92c2-61a070b582b5,rti-wiki-observation-key,rs|maharashtra|shri praful patel,provisional,https://righttoinformation.wiki/
+person:9c2e684b-cf04-5533-9b5c-d1c5a77eb50a,rti-wiki-observation-key,rs|maharashtra|shri rajendra hiralal jain,provisional,https://righttoinformation.wiki/
+person:72501d0d-5f52-5480-88c3-153e6369981f,rti-wiki-observation-key,rs|maharashtra|shri ramdas bandu athawale,provisional,https://righttoinformation.wiki/
+person:be2eacec-8e6e-5a0e-9e37-0751ae679da3,rti-wiki-observation-key,rs|maharashtra|shri ramrao sakharam wadkute,provisional,https://righttoinformation.wiki/
+person:70e191d4-335f-5e11-8866-f05a7ed8605e,rti-wiki-observation-key,rs|maharashtra|shri sanjay raut,provisional,https://righttoinformation.wiki/
+person:2345c543-a449-5c3b-87e9-cdbdb1eff7f0,rti-wiki-observation-key,rs|maharashtra|shri sharadchandra pawar,provisional,https://righttoinformation.wiki/
+person:f5e70f09-0664-5b2e-bc8a-5b03859ae2bd,rti-wiki-observation-key,rs|maharashtra|shri vinod shridhar tawde,provisional,https://righttoinformation.wiki/
+person:617fc0d7-f562-54d9-9f05-5404a0305330,rti-wiki-observation-key,rs|maharashtra|smt. maya chintaman ivnate,provisional,https://righttoinformation.wiki/
+person:6c1889a8-1584-5b91-94af-fd125d750253,rti-wiki-observation-key,rs|manipur|shri maharaja sanajaoba leishemba,provisional,https://righttoinformation.wiki/
+person:6d7fb61a-457a-5f5c-a9d2-d2155b5e6f10,rti-wiki-observation-key,rs|meghalaya|dr. wanweiroy kharlukhi,provisional,https://righttoinformation.wiki/
+person:ff39732c-71c1-59aa-9b82-96835f1720fa,rti-wiki-observation-key,rs|mizoram|shri k. vanlalvena,provisional,https://righttoinformation.wiki/
+person:8209aecd-43f0-564d-be6e-dbe562c3148d,rti-wiki-observation-key,rs|nagaland|smt. s. phangnon konyak,provisional,https://righttoinformation.wiki/
+person:3ec8bade-b7ca-5367-be45-7713637df2e3,rti-wiki-observation-key,rs|national capital territory of delhi|ms. swati maliwal,provisional,https://righttoinformation.wiki/
+person:46e8b49b-0c64-5158-8388-f3999b478f5c,rti-wiki-observation-key,rs|national capital territory of delhi|shri narain dass gupta,provisional,https://righttoinformation.wiki/
+person:6fc3cd9f-3115-551a-94ff-cb0e674a08f3,rti-wiki-observation-key,rs|national capital territory of delhi|shri sanjay singh,provisional,https://righttoinformation.wiki/
+person:944f6102-bece-5dd6-8501-09dcb2744644,rti-wiki-observation-key,rs|nominated|dr. dharmasthala veerendra heggade,provisional,https://righttoinformation.wiki/
+person:029fabb0-c40d-5552-a6ac-c74356e82ecc,rti-wiki-observation-key,rs|nominated|dr. meenakshi jain,provisional,https://righttoinformation.wiki/
+person:0b64cf58-4630-5ec5-b638-fe5f3156ef2b,rti-wiki-observation-key,rs|nominated|shri c. sadanandan master,provisional,https://righttoinformation.wiki/
+person:9d456629-59ee-5a3a-aed4-94de06036e19,rti-wiki-observation-key,rs|nominated|shri gulam ali,provisional,https://righttoinformation.wiki/
+person:8629c8f9-bf47-5471-afc8-77bbc5775702,rti-wiki-observation-key,rs|nominated|shri harivansh,provisional,https://righttoinformation.wiki/
+person:c693c11e-5b03-5ed5-8dc4-a77e87305872,rti-wiki-observation-key,rs|nominated|shri harsh vardhan shringla,provisional,https://righttoinformation.wiki/
+person:68d6ccbb-e387-5ecd-995c-fb463571b8b2,rti-wiki-observation-key,rs|nominated|shri ilaiyaraaja,provisional,https://righttoinformation.wiki/
+person:bd57a17b-c529-5a31-9c1f-4f9ddc1ee7e3,rti-wiki-observation-key,rs|nominated|shri satnam singh sandhu,provisional,https://righttoinformation.wiki/
+person:62af4a3d-cf33-5db3-bd27-c8c78feaf9f0,rti-wiki-observation-key,rs|nominated|shri ujjwal deorao nikam,provisional,https://righttoinformation.wiki/
+person:41140131-3845-52ad-bf6b-01d0132b14a5,rti-wiki-observation-key,rs|nominated|shri v. vijayendra prasad,provisional,https://righttoinformation.wiki/
+person:34fd5f80-668d-536d-ad16-74f8f00a700f,rti-wiki-observation-key,rs|nominated|smt. p. t. usha,provisional,https://righttoinformation.wiki/
+person:746b6380-6985-55d4-9ac7-f949259dd8d4,rti-wiki-observation-key,rs|nominated|smt. sudha murty,provisional,https://righttoinformation.wiki/
+person:92b39a56-6edf-5bc1-a963-d1578901d75e,rti-wiki-observation-key,rs|odisha|dr. santrupt misra,provisional,https://righttoinformation.wiki/
+person:ec2c9030-4767-553e-893e-63ef20618999,rti-wiki-observation-key,rs|odisha|dr. sasmit patra,provisional,https://righttoinformation.wiki/
+person:a14540c1-30e9-5206-ba38-51baf7c4975e,rti-wiki-observation-key,rs|odisha|shri ashwini vaishnaw,provisional,https://righttoinformation.wiki/
+person:4b6ccf8f-a75f-537d-9dff-5dc6cbf4cb66,rti-wiki-observation-key,rs|odisha|shri debashish samantaray,provisional,https://righttoinformation.wiki/
+person:f6645bc5-39da-5f56-b21e-99eca410516f,rti-wiki-observation-key,rs|odisha|shri dilip kumar ray,provisional,https://righttoinformation.wiki/
+person:6a84c996-40e7-516f-a2d8-ce7eeaad5521,rti-wiki-observation-key,rs|odisha|shri manas ranjan mangaraj,provisional,https://righttoinformation.wiki/
+person:d8cd3e1a-03e5-5abb-b9f9-5ac11e01993d,rti-wiki-observation-key,rs|odisha|shri manmohan samal,provisional,https://righttoinformation.wiki/
+person:6d3f60de-3043-5ce0-8e50-785f56ff33c3,rti-wiki-observation-key,rs|odisha|shri subhasish khuntia,provisional,https://righttoinformation.wiki/
+person:baaf8032-5f8a-5ebf-b664-f56a0000d3b8,rti-wiki-observation-key,rs|odisha|shri sujeet kumar,provisional,https://righttoinformation.wiki/
+person:744e78e6-d55e-5730-a368-c5876efcaaa9,rti-wiki-observation-key,rs|odisha|smt. sulata deo,provisional,https://righttoinformation.wiki/
+person:a5024657-80f1-5ccc-be53-1d63c3c96cc6,rti-wiki-observation-key,rs|puducherry|shri s. selvaganabathy,provisional,https://righttoinformation.wiki/
+person:6a8358e9-2d3e-5a11-aa1c-51ee131af64d,rti-wiki-observation-key,rs|punjab|dr. ashok kumar mittal,provisional,https://righttoinformation.wiki/
+person:f2b137ea-229e-55ed-bc41-ff0eb3c46529,rti-wiki-observation-key,rs|punjab|dr. sandeep kumar pathak,provisional,https://righttoinformation.wiki/
+person:d7bf7b1e-88b2-5fdb-b9d6-772f833ef16f,rti-wiki-observation-key,rs|punjab|dr. vikramjit singh sahney,provisional,https://righttoinformation.wiki/
+person:9687ce47-f6ad-5c04-b821-f548ebeb0290,rti-wiki-observation-key,rs|punjab|shri harbhajan singh,provisional,https://righttoinformation.wiki/
+person:b8d0d427-2b26-57ac-b62f-f81b5a57dd69,rti-wiki-observation-key,rs|punjab|shri raghav chadha,provisional,https://righttoinformation.wiki/
+person:4c02fe09-dd26-59a3-acfa-365a0bb9714a,rti-wiki-observation-key,rs|punjab|shri rajinder gupta,provisional,https://righttoinformation.wiki/
+person:773684a0-5a5c-5f84-9751-383327916a78,rti-wiki-observation-key,rs|punjab|shri sant balbir singh,provisional,https://righttoinformation.wiki/
+person:bcf280e4-78e3-5099-8d6e-c0dc29a5e73c,rti-wiki-observation-key,rs|rajasthan|shri chunnilal garasiya,provisional,https://righttoinformation.wiki/
+person:2cc8ad35-5801-53d8-a567-7b923f8e4ea3,rti-wiki-observation-key,rs|rajasthan|shri ghanshyam tiwari,provisional,https://righttoinformation.wiki/
+person:7826de89-5699-58ec-b943-11fe9f3fca6f,rti-wiki-observation-key,rs|rajasthan|shri madan rathore,provisional,https://righttoinformation.wiki/
+person:f8b7790e-11fd-591d-b9ee-d483787b3ace,rti-wiki-observation-key,rs|rajasthan|shri mukul balkrishna wasnik,provisional,https://righttoinformation.wiki/
+person:2fae4b24-b111-55bf-a2ea-3ebf512132c6,rti-wiki-observation-key,rs|rajasthan|shri neeraj dangi,provisional,https://righttoinformation.wiki/
+person:78623fd4-4b60-5d07-b53f-f061ad1bf814,rti-wiki-observation-key,rs|rajasthan|shri pramod tiwari,provisional,https://righttoinformation.wiki/
+person:55b309a7-d527-5eed-a7f8-a03fb212f87d,rti-wiki-observation-key,rs|rajasthan|shri rajendra gehlot,provisional,https://righttoinformation.wiki/
+person:a1aabe09-1626-52a3-8bbb-536b0681d258,rti-wiki-observation-key,rs|rajasthan|shri randeep singh surjewala,provisional,https://righttoinformation.wiki/
+person:f31d4134-e121-5d95-b6e2-9ed8361485a6,rti-wiki-observation-key,rs|rajasthan|shri ravneet singh,provisional,https://righttoinformation.wiki/
+person:07bf97c5-92b2-5f1b-b029-1a4b5fdff5b7,rti-wiki-observation-key,rs|rajasthan|smt. sonia gandhi,provisional,https://righttoinformation.wiki/
+person:c15cf472-eb48-5704-ab0c-3d8bffc824ee,rti-wiki-observation-key,rs|sikkim|shri dorjee tshering lepcha,provisional,https://righttoinformation.wiki/
+person:328433ed-ffc1-526e-9d9c-ed8d3bc9385e,rti-wiki-observation-key,rs|tamil nadu|dr. anbumani ramadoss,provisional,https://righttoinformation.wiki/
+person:1b58ff03-287c-585b-a78b-07e01f0037d8,rti-wiki-observation-key,rs|tamil nadu|dr. m. dhanapal,provisional,https://righttoinformation.wiki/
+person:da83d267-b079-511b-a030-f11783428e24,rti-wiki-observation-key,rs|tamil nadu|dr. m. thambi durai,provisional,https://righttoinformation.wiki/
+person:115a9b7b-87ac-5799-a34a-d21b45dacff8,rti-wiki-observation-key,rs|tamil nadu|shri christopher manickam,provisional,https://righttoinformation.wiki/
+person:998f7521-2deb-59a5-a3e4-cb49ef6df11a,rti-wiki-observation-key,rs|tamil nadu|shri constandine ravindran,provisional,https://righttoinformation.wiki/
+person:054b52f1-6239-50c5-8cf7-5a12361b6f60,rti-wiki-observation-key,rs|tamil nadu|shri i.s. inbadurai,provisional,https://righttoinformation.wiki/
+person:5e8732f0-4c9e-5d84-9680-7e2c83a9e93e,rti-wiki-observation-key,rs|tamil nadu|shri k.r.n. rajeshkumar,provisional,https://righttoinformation.wiki/
+person:748fc90a-4490-5014-bbc0-f1f0f85c4baa,rti-wiki-observation-key,rs|tamil nadu|shri kamal haasan,provisional,https://righttoinformation.wiki/
+person:1540c518-ad34-51d2-ba6f-bc723bd4cb86,rti-wiki-observation-key,rs|tamil nadu|shri l. k. sudhish,provisional,https://righttoinformation.wiki/
+person:dc1799e2-50fd-54ee-9d7d-f54e7380dc8e,rti-wiki-observation-key,rs|tamil nadu|shri p. chidambaram,provisional,https://righttoinformation.wiki/
+person:e42d1978-555c-56fb-961c-d62a335739da,rti-wiki-observation-key,rs|tamil nadu|shri p. wilson,provisional,https://righttoinformation.wiki/
+person:2ca4cc66-63af-5f99-9f49-e55f31b25659,rti-wiki-observation-key,rs|tamil nadu|shri praveen chakravarthy,provisional,https://righttoinformation.wiki/
+person:d2bc62c1-9f7d-5513-865e-d15a7529c40d,rti-wiki-observation-key,rs|tamil nadu|shri r. dharmar,provisional,https://righttoinformation.wiki/
+person:e5cad789-4478-5d4a-8e9c-7382e4ee7641,rti-wiki-observation-key,rs|tamil nadu|shri r. girirajan,provisional,https://righttoinformation.wiki/
+person:4d9b25a9-9b4f-570d-9814-640297764edc,rti-wiki-observation-key,rs|tamil nadu|shri s. kalyanasundaram,provisional,https://righttoinformation.wiki/
+person:d98accc8-d878-5c83-b4c8-2838ae1fe281,rti-wiki-observation-key,rs|tamil nadu|shri s.r. sivalingam,provisional,https://righttoinformation.wiki/
+person:7cc35d2e-288a-512f-bca5-26f90ced00e5,rti-wiki-observation-key,rs|tamil nadu|shri tiruchi siva,provisional,https://righttoinformation.wiki/
+person:9bc5bce8-815b-57b9-a3e8-4dece748a352,rti-wiki-observation-key,rs|tamil nadu|smt. rajathi,provisional,https://righttoinformation.wiki/
+person:bea7a29a-cf35-54cf-859f-718df795ba76,rti-wiki-observation-key,rs|telangana|dr. abhishek manu singhvi,provisional,https://righttoinformation.wiki/
+person:598538b9-2530-51dd-b4a1-2151668e377a,rti-wiki-observation-key,rs|telangana|shri anil kumar yadav mandadi,provisional,https://righttoinformation.wiki/
+person:dcd0881d-5fda-5c77-90fd-baa2b51fc056,rti-wiki-observation-key,rs|telangana|shri b. parthasaradhi reddy,provisional,https://righttoinformation.wiki/
+person:7f1a3d96-439f-5d9c-a708-38a0d378329c,rti-wiki-observation-key,rs|telangana|shri damodar rao divakonda,provisional,https://righttoinformation.wiki/
+person:c11b239c-65a5-5ce6-be8b-dc14d33fd820,rti-wiki-observation-key,rs|telangana|shri ravi chandra vaddiraju,provisional,https://righttoinformation.wiki/
+person:c2bcd109-66ce-51aa-85c6-a8d62da8355d,rti-wiki-observation-key,rs|telangana|shri vem narendar reddy,provisional,https://righttoinformation.wiki/
+person:4604d766-64c3-588a-8643-c0dbf9d21897,rti-wiki-observation-key,rs|telangana|smt. renuka chowdhury,provisional,https://righttoinformation.wiki/
+person:2c3b5e0b-e77c-5f5d-9b02-30c0e0375c3d,rti-wiki-observation-key,rs|tripura|shri rajib bhattacharjee,provisional,https://righttoinformation.wiki/
+person:86ece53c-e5ca-5657-94e5-773c44f51817,rti-wiki-observation-key,rs|uttar pradesh|dr. dinesh sharma,provisional,https://righttoinformation.wiki/
+person:8507180e-8660-5590-bc35-a4427e51e187,rti-wiki-observation-key,rs|uttar pradesh|dr. k. laxman,provisional,https://righttoinformation.wiki/
+person:7c9f5726-c5f7-5b2f-a407-cdea2f28c8d4,rti-wiki-observation-key,rs|uttar pradesh|dr. laxmikant bajpayee,provisional,https://righttoinformation.wiki/
+person:66705c2c-2df9-5809-9093-d16f188860a5,rti-wiki-observation-key,rs|uttar pradesh|dr. radha mohan das agrawal,provisional,https://righttoinformation.wiki/
+person:11f80015-727e-5327-abc8-3849af284928,rti-wiki-observation-key,rs|uttar pradesh|dr. sangeeta balwant,provisional,https://righttoinformation.wiki/
+person:ffce31b8-173d-53e5-9547-e332fc36fa3e,rti-wiki-observation-key,rs|uttar pradesh|dr. sudhanshu trivedi,provisional,https://righttoinformation.wiki/
+person:72d0b390-f65a-5b45-b8d4-1bd9b4e5f6ea,rti-wiki-observation-key,rs|uttar pradesh|prof. ram gopal yadav,provisional,https://righttoinformation.wiki/
+person:51ffe278-852c-5653-8ad8-8c26749b76b9,rti-wiki-observation-key,rs|uttar pradesh|shri amar pal maurya,provisional,https://righttoinformation.wiki/
+person:f7f07d1f-7dd8-5d46-b5c5-a985071d4d3b,rti-wiki-observation-key,rs|uttar pradesh|shri arun singh,provisional,https://righttoinformation.wiki/
+person:936498d8-be13-55a0-9bdf-16bf640c965d,rti-wiki-observation-key,rs|uttar pradesh|shri b.l. verma,provisional,https://righttoinformation.wiki/
+person:d7227496-5f4e-5e72-a37e-313a96808bad,rti-wiki-observation-key,rs|uttar pradesh|shri baburam nishad,provisional,https://righttoinformation.wiki/
+person:7e1ba862-28f8-57c0-baf5-e48f1bc44f91,rti-wiki-observation-key,rs|uttar pradesh|shri brij lal,provisional,https://righttoinformation.wiki/
+person:45444957-4adc-57d6-8bd9-24e8f980f3e7,rti-wiki-observation-key,rs|uttar pradesh|shri hardeep singh puri,provisional,https://righttoinformation.wiki/
+person:98f0bb30-fba9-546b-a643-5459271384c9,rti-wiki-observation-key,rs|uttar pradesh|shri javed ali khan,provisional,https://righttoinformation.wiki/
+person:18595944-3f8d-5d98-a933-f0426b3ecb71,rti-wiki-observation-key,rs|uttar pradesh|shri jayant chaudhary,provisional,https://righttoinformation.wiki/
+person:ea3102de-d47d-5442-8f9b-a4af0bb8730c,rti-wiki-observation-key,rs|uttar pradesh|shri kapil sibal,provisional,https://righttoinformation.wiki/
+person:f43aa64c-9919-5070-bb00-1243e204344e,rti-wiki-observation-key,rs|uttar pradesh|shri mithlesh kumar,provisional,https://righttoinformation.wiki/
+person:89fb43a5-eecc-519d-8a1d-51e5b756f62c,rti-wiki-observation-key,rs|uttar pradesh|shri naveen jain,provisional,https://righttoinformation.wiki/
+person:bf3feba1-a108-5239-8d20-2ecdca2ca1d5,rti-wiki-observation-key,rs|uttar pradesh|shri neeraj shekhar,provisional,https://righttoinformation.wiki/
+person:a7953699-c079-5b2e-a577-47c6665db436,rti-wiki-observation-key,rs|uttar pradesh|shri ramji,provisional,https://righttoinformation.wiki/
+person:4320548b-4bb3-527c-88b7-005670b2a613,rti-wiki-observation-key,rs|uttar pradesh|shri ramji lal suman,provisional,https://righttoinformation.wiki/
+person:06b9018a-ef3a-5940-a081-b4dbe6315ab8,rti-wiki-observation-key,rs|uttar pradesh|shri ratanjit pratap narain singh,provisional,https://righttoinformation.wiki/
+person:46882d07-5f95-551f-af61-a71c72b3eff6,rti-wiki-observation-key,rs|uttar pradesh|shri sanjay seth,provisional,https://righttoinformation.wiki/
+person:0c6cd30d-0452-5635-8bef-394e35a81bdf,rti-wiki-observation-key,rs|uttar pradesh|shri surendra singh nagar,provisional,https://righttoinformation.wiki/
+person:5cf2822e-6c30-5895-956a-4bf124b73564,rti-wiki-observation-key,rs|uttar pradesh|shri tejveer singh,provisional,https://righttoinformation.wiki/
+person:49e3ef02-04aa-54d3-a026-9f6f4ba2f7e6,rti-wiki-observation-key,rs|uttar pradesh|smt. darshana singh,provisional,https://righttoinformation.wiki/
+person:dcfc99a5-3876-5ec6-b6f1-30663db4a101,rti-wiki-observation-key,rs|uttar pradesh|smt. geeta alias chandraprabha,provisional,https://righttoinformation.wiki/
+person:ea8bf7d4-558f-5d8e-b96b-edd928da6915,rti-wiki-observation-key,rs|uttar pradesh|smt. jaya amitabh bachchan,provisional,https://righttoinformation.wiki/
+person:a8772b98-9c95-5772-86cf-8744da6222d8,rti-wiki-observation-key,rs|uttar pradesh|smt. sadhna singh,provisional,https://righttoinformation.wiki/
+person:ea9902dc-a908-5dfd-87b1-2ea75a785f41,rti-wiki-observation-key,rs|uttar pradesh|smt. sangeeta yadav,provisional,https://righttoinformation.wiki/
+person:4c54ace6-a8a7-5607-9f8a-d3cd6e89cd1f,rti-wiki-observation-key,rs|uttar pradesh|smt. seema dwivedi,provisional,https://righttoinformation.wiki/
+person:acce1820-6ab1-574e-b9bd-ccd77bf29fe4,rti-wiki-observation-key,rs|uttarakhand|dr. kalpana saini,provisional,https://righttoinformation.wiki/
+person:1b32639c-e60b-53bd-8f5a-4c0a42507c2e,rti-wiki-observation-key,rs|uttarakhand|shri mahendra bhatt,provisional,https://righttoinformation.wiki/
+person:59c1d6bc-0a8b-56c2-a22c-3682b4b5f07c,rti-wiki-observation-key,rs|uttarakhand|shri naresh bansal,provisional,https://righttoinformation.wiki/
+person:128e0d9e-3616-5f9d-a03c-aa9566086e74,rti-wiki-observation-key,rs|west bengal|dr. menaka guruswamy,provisional,https://righttoinformation.wiki/
+person:827c2758-f6c4-5e22-8be4-fcd146b7361a,rti-wiki-observation-key,rs|west bengal|ms. dola sen,provisional,https://righttoinformation.wiki/
+person:5979b112-7837-5b26-a761-2d5c02359770,rti-wiki-observation-key,rs|west bengal|shri babul supriya baral,provisional,https://righttoinformation.wiki/
+person:d7dae6a9-e718-5c32-bd7f-369978c4a8b2,rti-wiki-observation-key,rs|west bengal|shri biswajit sinha (rahul sinha),provisional,https://righttoinformation.wiki/
+person:ef1386b7-c2c3-534c-b37a-ba19e9dc9120,rti-wiki-observation-key,rs|west bengal|shri derek o' brien,provisional,https://righttoinformation.wiki/
+person:65be8c67-3df5-52ed-92d6-4beb0a787066,rti-wiki-observation-key,rs|west bengal|shri mohammed nadimul haque,provisional,https://righttoinformation.wiki/
+person:28d1ec82-cf6c-5cce-82dc-1c539c74d1b1,rti-wiki-observation-key,rs|west bengal|shri nagendra ray,provisional,https://righttoinformation.wiki/
+person:af43ee58-cb2d-5313-a053-4def46cd55b1,rti-wiki-observation-key,rs|west bengal|shri rajeev kumar,provisional,https://righttoinformation.wiki/
+person:5be70a67-164f-58ac-b14d-87465a13d9e3,rti-wiki-observation-key,rs|west bengal|shri samik bhattacharya,provisional,https://righttoinformation.wiki/
+person:0ed59745-6f17-5c4b-9699-eb0d452f708d,rti-wiki-observation-key,rs|west bengal|shri samirul islam,provisional,https://righttoinformation.wiki/
+person:0cf248e2-0194-5ddb-bd99-ea3921ecd82a,rti-wiki-observation-key,rs|west bengal|smt. mamata thakur,provisional,https://righttoinformation.wiki/
+person:46273adb-32de-5559-ab6e-12d9556806e4,rti-wiki-observation-key,rs|west bengal|smt. rukmini mallik,provisional,https://righttoinformation.wiki/
+person:52cfe103-f71e-539f-ae2b-4d5695a1c078,rti-wiki-observation-key,rs|west bengal|smt. sagarika ghose,provisional,https://righttoinformation.wiki/

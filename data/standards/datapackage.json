@@ -3,6 +3,39 @@
   "resources": [
     {
       "format": "csv",
+      "name": "identifiers",
+      "path": "identifiers.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "person_id",
+            "type": "string"
+          },
+          {
+            "name": "namespace",
+            "type": "string"
+          },
+          {
+            "name": "external_id",
+            "type": "string"
+          },
+          {
+            "name": "review_status",
+            "type": "string"
+          },
+          {
+            "name": "evidence_url",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "namespace",
+          "external_id"
+        ]
+      }
+    },
+    {
+      "format": "csv",
       "name": "persons",
       "path": "persons.csv",
       "schema": {

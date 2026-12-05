@@ -41,6 +41,7 @@ Generated from repository documentation; no live data claims. Read the catalogue
 - [PIN mapping](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/pincode-index.json): approximate overlap; see [method](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/pincode.md).
 - [Legislative model](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/legislative-model.json): versioned institutional model.
 - [Portrait references](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/portraits.json): check catalogue availability; source-scoped metadata, no permission implied.
+- [Source-scoped Popolo portraits](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/standards/source-person-portraits.json): image URLs keyed by source identifiers; not canonical identity joins.
 - [Portrait policy](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/portraits.md): partial archive and rights.
 
 Main URLs are discovery references. Pin a common publication commit. No verified question-to-person or PIN-to-person join. Check catalogue before relying on any dataset.
@@ -65,7 +66,7 @@ Keep existing IDs and paths compatible. Separate raw source collection, reconcil
 Run python -m pip install -r requirements.txt; python -m unittest discover -s tests; python collectors/build_all.py in a disposable checkout. Update docs/update-register.md with changes and evidence; distinguish committed, tested and live. Do not run live collectors merely to answer a consumer question.
 
 ## Enrichment
-Use member-profiles.json and historical-memberships.json for source-scoped observations; person_id may be null. Use portraits.json if listed as published in the catalogue. Join subject.scheme + subject.identifier exactly or reviewed person_id; use a placeholder unless separately approved delivery exists. Licensed portrait releases are partial, and original portrait URLs do not grant reuse rights. Use legislative-model.json for versioned institutions/terms; future MLA collection is not enabled. Read docs/README.md for navigation.
+Use member-profiles.json and historical-memberships.json for source-scoped observations; person_id may be null. Use portraits.json if listed as published in the catalogue. Join subject.scheme + subject.identifier exactly or reviewed person_id; source-scoped Popolo portraits expose original URLs under maintainer-asserted authorization; canonical images require reviewed links. Licensed portrait releases are partial, and original portrait URLs do not grant reuse rights. Use legislative-model.json for versioned institutions/terms; future MLA collection is not enabled. Read docs/README.md for navigation.
 
 ## Repository map
 data/ published snapshots, catalog and provenance; schemas/ validation contracts; examples/ runnable consumers; docs/ semantics and policies; collectors/ ingestion and exports; tests/ regression fixtures; .github/workflows/ automation. site/ is optional preview tooling, not an integration dependency.
@@ -234,6 +235,10 @@ Discover `data/portraits.json` in the catalogue (available after publication). T
 Popolo consumers continue to use Person.id and identifiers (scheme, identifier). Popolo's optional image field is omitted until a separately approved delivery URL and reviewed identity exist; the v1 reference schema deliberately cannot grant that approval. Neta Resume or other contributors can exchange source references and evidence without sharing databases or hosting. Submit corrections with source URL, namespace and ID; do not replace a portrait based on name alone. See [consumer example](../examples/portraits/README.md).
 
 The live diagnostic collects both houses' imageUrl fields using the existing replayable official roster adapter. Only aggregate counts enter CI logs; original records stay private. The public index is rebuilt only from existing published KMI profiles. Historical LS references may be collected via the same adapter, but historical coverage and RS publication are not yet approved.
+
+## Source image projection (current policy)
+
+The maintainer asserts authorization to use official source portrait URLs. This is not an independently verified license grant. No new image bytes are hosted. The index retains the original URL (including the known source=dsp2 query), with reuse_status=maintainer_authorized. The standard Popolo export fills image automatically for reviewed, unambiguous canonical links. The separate standards/source-person-portraits.json export supplies Popolo Person records with image and source identifiers even when a canonical person link is unresolved; never merge them by name. This supersedes the earlier omission policy above. Browser CORP restrictions still apply; consumers choose their own delivery.
 
 ## File: docs/party-sources.md
 
