@@ -1,5 +1,5 @@
 """Standards-oriented exports; observations are not verified terms."""
-import csv, json, pathlib, re, uuid
+import csv, json, pathlib, re, uuid, hashlib
 try:
     from .common import write_json,write_csv
 except ImportError:
@@ -66,6 +66,10 @@ def main():
         path=out/(name+'.csv')
         write_csv(path,rows,fields)
         resources.append(dict(name=name,path=path.name,format='csv',schema=dict(fields=[dict(name=k,type='string') for k in fields],primaryKey='id')))
+    for resource in resources:
+        payload=out/resource['path']
+        with payload.open('rb') as f: resource['hash']='sha256:'+hashlib.file_digest(f,'sha256').hexdigest()
+        resource['bytes']=payload.stat().st_size
     dump(out/'datapackage.json',dict(name='sansad-data-popolo-observations',title='Sansad Data provisional representative observations',resources=resources))
     dump(out/'provenance.jsonld',{'@context':{'prov':'http://www.w3.org/ns/prov#','dct':'http://purl.org/dc/terms/'},'@graph':[{'@id':BASE+'#'+o['membership_id']+suffix,'@type':'prov:Entity','prov:wasDerivedFrom':{'@id':(o['source'].get('retrieved_url') or o['source']['official_directory'])},'dct:description':o['source']['source'],'dct:date':o['observed_on']} for o in observations for suffix in (('',':party') if o.get('party_id') else ('',))]})
 

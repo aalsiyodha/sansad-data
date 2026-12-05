@@ -3,9 +3,6 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '23 5 * * 1'
-  push:
-    branches: [main]
-    paths: ['collectors/build_profiles.py','collectors/contacts.py','.github/workflows/enrichment.yml']
 permissions:
   contents: write
 concurrency:

@@ -1,9 +1,6 @@
 name: Publish application interoperability exports
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['collectors/build_interop.py','.github/workflows/interop.yml']
   schedule:
     - cron: '23 12 * * 1'
 permissions:

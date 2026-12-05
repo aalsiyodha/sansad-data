@@ -1,9 +1,6 @@
 name: Build PIN geography review
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['collectors/build_geography.py','collectors/geo_sources.json','collectors/spatial_mapping.py','.github/workflows/geography.yml']
 permissions:
   contents: write
 concurrency:

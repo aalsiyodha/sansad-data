@@ -1,9 +1,6 @@
 name: Publish historical and independent activity datasets
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['collectors/build_history.py','collectors/import_activity.py','.github/workflows/additional-data.yml']
   schedule:
     - cron: '23 9 * * 1'
 permissions:

@@ -20,22 +20,22 @@ Sansad Data brings fragmented Indian parliamentary records into documented, reus
 
 ## Download data
 
-| Dataset | Coverage at last documented publication | Download |
+| Dataset | Scope (live counts in catalogue) | Download |
 |---|---:|---|
-| Parliamentary directory | 781 source-reported records | [CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/members.csv) · [JSON](data/members.json) |
-| Lok Sabha profiles | 545 source profiles and portrait references | [CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/member-profiles.csv) · [JSON](data/member-profiles.json) |
-| Historical terms | 1,095 reported term observations | [JSON](data/historical-memberships.json) |
-| Postal constituency mapping | 19,312 PINs; approximate 2024 boundary reference | [JSON](data/pincode-index.json) · [Method](docs/pincode.md) |
-| Parliamentary questions | 393,513 metadata observations, LS13–18 | [Term files](data/external/knowmoreindia/questions/) · [Bulk releases](https://github.com/aalsiyodha/sansad-data/releases) |
-| National party directory | 6 parties; partial institutional contacts | [JSON](data/party-directory.json) · [CSV](data/party-contacts.csv) |
+| Parliamentary directory | Source-reported LS and RS directory | [CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/members.csv) · [JSON](data/members.json) |
+| Lok Sabha profiles | LS18 source profiles and portrait references | [CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/member-profiles.csv) · [JSON](data/member-profiles.json) |
+| Historical terms | Reported historical terms | [JSON](data/historical-memberships.json) |
+| Postal constituency mapping | Approximate 2024 boundary reference | [JSON](data/pincode-index.json) · [Method](docs/pincode.md) |
+| Parliamentary questions | LS13–18 question metadata | [Term files](data/external/knowmoreindia/questions/) · [Bulk releases](https://github.com/aalsiyodha/sansad-data/releases) |
+| National party directory | National parties; partial institutional contacts | [JSON](data/party-directory.json) · [CSV](data/party-contacts.csv) |
 | Legislative relationships | Institutions, terms and boundary editions | [JSON](data/legislative-model.json) · [Model](docs/legislative-versions.md) |
-| Portraits | 545 source URLs; 2 independently licensed archived images | [Portrait release](https://github.com/aalsiyodha/sansad-data/releases/tag/portraits-43fffd9d387109dd) · [Portrait integration](docs/portraits.md) · [Source-scoped Popolo portraits](data/standards/source-person-portraits.json) |
+| Portraits | Source URLs and partial archived images | [Portrait release](https://github.com/aalsiyodha/sansad-data/releases/tag/portraits-43fffd9d387109dd) · [Portrait integration](docs/portraits.md) · [Source-scoped Popolo portraits](data/standards/source-person-portraits.json) |
 
 **[All datasets and current availability →](DATASETS.md)** · [Machine-readable catalogue](data/catalog.json)
 
 Compact official-source WebP collection targets 320 px and at most 20,000 bytes per image. It is a separate workflow artifact, not an open portrait release; actual coverage must be checked in its manifest. [Collection status](https://github.com/aalsiyodha/sansad-data/actions/runs/47315148242).
 
-Counts above are a documented baseline, not live verification. Use the catalogue for current counts and checksums. Public contacts, comprehensive historical rosters, activity, debates, committees and MPLADS remain incomplete or unpublished unless the catalogue says otherwise.
+Counts are generated from published files in DATASETS.md and the catalogue, not maintained manually here. Use the catalogue for current counts and checksums. Public contacts, comprehensive historical rosters, activity, debates, committees and MPLADS remain incomplete or unpublished unless the catalogue says otherwise.
 
 ## Start building
 

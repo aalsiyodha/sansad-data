@@ -17,3 +17,5 @@ The live diagnostic collects both houses' imageUrl fields using the existing rep
 ## Source image projection (current policy)
 
 The maintainer asserts authorization to use official source portrait URLs. This is not an independently verified license grant. No new image bytes are hosted. The index retains the original URL (including the known source=dsp2 query), with reuse_status=maintainer_authorized. The standard Popolo export fills image automatically for reviewed, unambiguous canonical links. The separate standards/source-person-portraits.json export supplies Popolo Person records with image and source identifiers even when a canonical person link is unresolved; never merge them by name. This supersedes the earlier omission policy above. Browser CORP restrictions still apply; consumers choose their own delivery.
+
+Historical LS1–18 portrait-reference coverage diagnostics are available through historical-portrait-references.yml. Counts describe observed URLs, not verified image bytes or unique politicians. Former members in the existing LS18 source profiles remain included.

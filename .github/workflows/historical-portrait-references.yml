@@ -1,0 +1,24 @@
+name: Historical portrait reference coverage
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['collectors/historical_portrait_refs.py','.github/workflows/historical-portrait-references.yml']
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        terms: ['1 2 3 4 5 6','7 8 9 10 11 12','13 14 15 16 17 18']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install jsonschema==4.25.1
+      - run: python -m collectors.historical_portrait_refs --terms ${{ matrix.terms }}

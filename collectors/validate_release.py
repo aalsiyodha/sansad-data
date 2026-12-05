@@ -7,7 +7,7 @@ except ImportError:
     from common import write_json,write_csv
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 def read(name): return json.loads((ROOT/'data'/name).read_text())
-def validate():
+def validate(baseline=None):
     obs=read('membership-observations.json')
     schema=json.loads((ROOT/'schemas/membership-observations.schema.json').read_text())
     Draft202012Validator(schema,format_checker=FormatChecker()).validate(obs)
@@ -15,14 +15,22 @@ def validate():
     if len({r['id'] for r in obs})!=len(obs): raise ValueError('duplicate observations')
     for r in obs:
         if r['person_id'] not in ids['people'] or r['party_id'] not in ids['parties'] or (r['constituency_id'] is not None and r['constituency_id'] not in ids['constituencies']): raise ValueError('broken foreign key')
-    old=subprocess.run(['git','show','HEAD:data/membership-observations.json'],cwd=ROOT,capture_output=True,text=True)
-    if old.returncode==0:
-        prior=json.loads(old.stdout)
+    prior=None
+    if baseline is not None:
+        prior=json.loads(pathlib.Path(baseline).read_text())
+    elif (ROOT/'.git').exists():
+        try:
+            old=subprocess.run(['git','show','HEAD:data/membership-observations.json'],cwd=ROOT,capture_output=True,text=True)
+            if old.returncode==0: prior=json.loads(old.stdout)
+        except FileNotFoundError: pass
+    if prior is not None:
         a={r['person_id'] for r in prior}; b={r['person_id'] for r in obs}
         if len(a-b)/max(len(a),1)>.02 and os.getenv('REVIEWED_TRANSITION')!='true': raise ValueError('Unexpected identity removals; review election/vacancy transition before publishing')
     return obs
 def main():
-    obs=validate()
+    import argparse
+    p=argparse.ArgumentParser();p.add_argument('--baseline',type=pathlib.Path);a=p.parse_args()
+    obs=validate(a.baseline)
     # A source label is only an observation key, not a verified external person identifier.
     registry=read('identity-registry.json')
     rows=[dict(person_id=v,namespace=k.split('|',1)[0] if k.startswith('digital-sansad-') else 'rti-wiki-observation-key',external_id=k.split('|',1)[1] if k.startswith('digital-sansad-') else k,review_status='source_reported' if k.startswith('digital-sansad-') else 'provisional',evidence_url='https://sansad.in/' if k.startswith('digital-sansad-') else 'https://righttoinformation.wiki/') for k,v in sorted(registry.items())]

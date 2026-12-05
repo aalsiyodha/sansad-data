@@ -25,6 +25,7 @@ def build(root=ROOT):
         specs.append(('pincode-prefix-'+p.stem,str(p.relative_to(data)),'json','Approximate postal boundary intersection','See embedded source terms'))
     specs.append(('portrait-references','portraits.json','json','Know More India; Digital Sansad source references','Source URL metadata; maintainer authorization asserted, not independently verified'))
     specs.append(('source-person-portraits','standards/source-person-portraits.json','json','Source-scoped Popolo Person records','Source terms apply'))
+    specs.append(('membership-status','membership-status.json','json','Source-scoped parliamentary membership observations','See source terms'))
     entries=[]
     for id,rel,fmt,source,license in specs:
         p=data/rel
