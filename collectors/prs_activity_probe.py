@@ -6,7 +6,7 @@ import html
 import json
 from pathlib import Path
 import re
-from collectors.common import fetch,write_json
+from collectors.common import write_json
 
 BASE="https://prsindia.org"
 SEGMENTS={"LS":"18th-lok-sabha","RS":"rajya-sabha"}
@@ -29,17 +29,22 @@ def profile(raw):
     dates=[datetime.strptime(x,"%d-%m-%Y").date().isoformat() for x in period.groups()] if period else [None,None]
     if dates[0] and dates[0]>dates[1]:raise ValueError("invalid period")
     return {"attendance_pct":attendance,"period_start":dates[0],"period_end":dates[1]}
-def main():
-    p=argparse.ArgumentParser();p.add_argument("output",type=Path);a=p.parse_args()
+def acquire(transport):
     rows=[]
     for house,seg in SEGMENTS.items():
         url=BASE+"/mptrack/"+seg+"?page=1"
-        raw=fetch(url)
+        raw,stamp=transport(url)
         members=listing(raw.decode("utf-8"),house)
         if not members:raise ValueError("listing schema drift")
         for member in members[:2]:
-            content=fetch(member["source_url"])
-            rows.append(dict(member,**profile(content.decode("utf-8")),listing_url=url,listing_sha256=hashlib.sha256(raw).hexdigest(),profile_sha256=hashlib.sha256(content).hexdigest(),redistribution="review"))
+            content,profile_stamp=transport(member["source_url"])
+            rows.append(dict(member,**profile(content.decode("utf-8")),listing_url=url,listing_sha256=hashlib.sha256(raw).hexdigest(),profile_sha256=hashlib.sha256(content).hexdigest(),retrieved_on=profile_stamp,listing_retrieved_on=stamp,redistribution="review"))
+    return rows
+
+def main():
+    p=argparse.ArgumentParser();p.add_argument("output",type=Path);a=p.parse_args()
+    from collectors.source_runtime import run
+    rows=run("prs-mptrack","pilot",{},acquire)
     write_json(a.output,rows)
     print(json.dumps({"sample_profiles":len(rows),"attendance_present":sum(r["attendance_pct"] is not None for r in rows),"reporting_period_present":sum(bool(r["period_end"]) for r in rows),"publication":False}))
 if __name__=="__main__":main()

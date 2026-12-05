@@ -9,7 +9,23 @@
       "redistribution": "review",
       "adapter": "collectors.official_roster",
       "minimum_current_records": 450,
-      "diagnostic_adapter": "collectors.official_roster_probe"
+      "diagnostic_adapter": "collectors.official_roster_probe",
+      "runtime": {
+        "enabled": true,
+        "allowed_hosts": [
+          "sansad.in"
+        ],
+        "requests_per_minute": 30,
+        "retry_limit": 2,
+        "max_requests_per_run": 100,
+        "max_response_bytes": 8000000,
+        "timeout_seconds": 40,
+        "minimum_records": 1,
+        "max_drop_fraction": 0.15,
+        "quarantine_after_failures": 3,
+        "raw_storage": "private-only",
+        "contract_version": "1.0"
+      }
     },
     {
       "id": "digital-sansad-rs",
@@ -19,7 +35,23 @@
       "redistribution": "review",
       "adapter": "collectors.official_roster",
       "minimum_current_records": 180,
-      "diagnostic_adapter": "collectors.official_roster_probe"
+      "diagnostic_adapter": "collectors.official_roster_probe",
+      "runtime": {
+        "enabled": true,
+        "allowed_hosts": [
+          "sansad.in"
+        ],
+        "requests_per_minute": 30,
+        "retry_limit": 2,
+        "max_requests_per_run": 100,
+        "max_response_bytes": 8000000,
+        "timeout_seconds": 40,
+        "minimum_records": 1,
+        "max_drop_fraction": 0.15,
+        "quarantine_after_failures": 3,
+        "raw_storage": "private-only",
+        "contract_version": "1.0"
+      }
     },
     {
       "id": "tcpd-rsd",
@@ -27,7 +59,23 @@
       "url": "https://github.com/tcpd/rs-data-release",
       "cadence": "manual",
       "redistribution": "review",
-      "adapter": "collectors.import_tcpd_rs"
+      "adapter": "collectors.import_tcpd_rs",
+      "runtime": {
+        "enabled": false,
+        "allowed_hosts": [
+          "github.com"
+        ],
+        "requests_per_minute": 30,
+        "retry_limit": 2,
+        "max_requests_per_run": 100,
+        "max_response_bytes": 8000000,
+        "timeout_seconds": 40,
+        "minimum_records": 1,
+        "max_drop_fraction": 0.15,
+        "quarantine_after_failures": 3,
+        "raw_storage": "private-only",
+        "contract_version": "1.0"
+      }
     },
     {
       "id": "tcpd-iid",
@@ -35,7 +83,23 @@
       "url": "https://lokdhaba.ashoka.edu.in/pct/home.html",
       "cadence": "manual",
       "redistribution": "review",
-      "adapter": null
+      "adapter": null,
+      "runtime": {
+        "enabled": false,
+        "allowed_hosts": [
+          "lokdhaba.ashoka.edu.in"
+        ],
+        "requests_per_minute": 30,
+        "retry_limit": 2,
+        "max_requests_per_run": 100,
+        "max_response_bytes": 8000000,
+        "timeout_seconds": 40,
+        "minimum_records": 1,
+        "max_drop_fraction": 0.15,
+        "quarantine_after_failures": 3,
+        "raw_storage": "private-only",
+        "contract_version": "1.0"
+      }
     },
     {
       "id": "eci-affidavits",
@@ -43,7 +107,23 @@
       "url": "https://affidavit.eci.gov.in/",
       "cadence": "election",
       "redistribution": "review",
-      "adapter": null
+      "adapter": null,
+      "runtime": {
+        "enabled": false,
+        "allowed_hosts": [
+          "affidavit.eci.gov.in"
+        ],
+        "requests_per_minute": 30,
+        "retry_limit": 2,
+        "max_requests_per_run": 100,
+        "max_response_bytes": 8000000,
+        "timeout_seconds": 40,
+        "minimum_records": 1,
+        "max_drop_fraction": 0.15,
+        "quarantine_after_failures": 3,
+        "raw_storage": "private-only",
+        "contract_version": "1.0"
+      }
     },
     {
       "id": "prs-mptrack",
@@ -52,7 +132,23 @@
       "cadence": "weekly",
       "redistribution": "review",
       "adapter": null,
-      "diagnostic_adapter": "collectors.prs_activity_probe"
+      "diagnostic_adapter": "collectors.prs_activity_probe",
+      "runtime": {
+        "enabled": true,
+        "allowed_hosts": [
+          "prsindia.org"
+        ],
+        "requests_per_minute": 30,
+        "retry_limit": 2,
+        "max_requests_per_run": 100,
+        "max_response_bytes": 8000000,
+        "timeout_seconds": 40,
+        "minimum_records": 4,
+        "max_drop_fraction": 0.15,
+        "quarantine_after_failures": 3,
+        "raw_storage": "private-only",
+        "contract_version": "1.0"
+      }
     },
     {
       "id": "wikidata-positions",
@@ -61,7 +157,23 @@
       "cadence": "weekly",
       "redistribution": "allowed",
       "license_url": "https://www.wikidata.org/wiki/Wikidata:Copyright",
-      "adapter": "collectors.wikidata_identifiers"
+      "adapter": "collectors.wikidata_identifiers",
+      "runtime": {
+        "enabled": true,
+        "allowed_hosts": [
+          "query.wikidata.org"
+        ],
+        "requests_per_minute": 30,
+        "retry_limit": 2,
+        "max_requests_per_run": 100,
+        "max_response_bytes": 8000000,
+        "timeout_seconds": 40,
+        "minimum_records": 1,
+        "max_drop_fraction": 0.15,
+        "quarantine_after_failures": 3,
+        "raw_storage": "private-only",
+        "contract_version": "1.0"
+      }
     }
   ]
 }

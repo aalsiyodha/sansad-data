@@ -1,13 +1,12 @@
 """CC0 secondary-source politician identifiers; no automatic canonical linking."""
 import argparse
 from collections import defaultdict
-from datetime import date
 import hashlib
 import json
 from pathlib import Path
 import re
 from urllib.parse import urlencode
-from collectors.common import fetch,write_json
+from collectors.common import write_json
 from collectors.source_policy import validate,release_allowed
 
 QUERY="""SELECT DISTINCT ?p ?en ?hi ?prs WHERE {
@@ -34,12 +33,16 @@ def parse(payload,stamp,sha):
             if item not in r["identifiers"]:r["identifiers"].append(item)
     return [result[k] for k in sorted(result)]
 
+def acquire(transport):
+    raw,stamp=transport(URL)
+    return parse(json.loads(raw),stamp,hashlib.sha256(raw).hexdigest())
+
 def main():
     p=argparse.ArgumentParser();p.add_argument("output",type=Path);a=p.parse_args()
     manifest=validate(json.loads(Path("config/source-manifests.json").read_text()))
     if not release_allowed(manifest["wikidata-positions"]):raise ValueError("missing release permission")
-    raw=fetch(URL,timeout=60,headers={"Accept":"application/sparql-results+json"})
-    rows=parse(json.loads(raw),date.today().isoformat(),hashlib.sha256(raw).hexdigest())
+    from collectors.source_runtime import run
+    rows=run("wikidata-positions","ls18",{},acquire)
     if not rows:raise ValueError("empty Wikidata result")
     prs=defaultdict(set)
     for r in rows:

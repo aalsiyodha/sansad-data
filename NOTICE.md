@@ -1,14 +1,25 @@
-# Attribution and upstream rights
+# Acknowledgements
 
-Sansad Data is an independent open-data project. Code is MIT; original data contributions are CC BY 4.0. Neither license grants rights to third-party material. See LICENSE-DATA.md, docs/source-attribution.md and config/source-attribution.json.
+We thank the following projects, organisations and websites whose work we have referred to:
 
-## Engineering acknowledgements
+- [Neta Resume](https://github.com/citizen-apps-india/neta-resume)
+- [Digital Sansad](https://sansad.in/)
+- [Know More India](https://github.com/knowmoreindia/parliament-questions-data)
+- [Right to Information Wiki](https://righttoinformation.wiki/)
+- [TCPD / LokDhaba / SURF](https://lokdhaba.ashoka.edu.in/)
+- [PRS Legislative Research](https://prsindia.org/)
+- [Wikidata](https://www.wikidata.org/)
+- [DataMeet](https://github.com/datameet)
+- [Vonter](https://github.com/Vonter)
+- [ADR / MyNeta](https://www.myneta.info/)
+- [Election Commission of India](https://www.eci.gov.in/)
+- [OpenSanctions](https://www.opensanctions.org/)
+- [Indian Politician Bios](https://github.com/in-rolls/indian-politician-bios)
+- [data.gov.in](https://www.data.gov.in/)
+- [DataGovIndia](https://github.com/addypy/datagovindia)
+- [MyNeta API](https://github.com/nini1294/myneta_api)
+- [Bharat Courts](https://github.com/iamshouvikmitra/bharat-courts)
+- [OpenJustice](https://github.com/openjustice-in/ecourts)
+- [Wikimedia Commons](https://commons.wikimedia.org/)
 
-- **Neta Resume** — Sahil Sawant and contributors, https://github.com/citizen-apps-india/neta-resume, inspected commit 75e1245e152f6f78100d1eaee4ea38eec2052c70. Informed Digital Sansad API discovery, source-scoped evidence, identity review, native-language acquisition and PRS parsing. Our implementation is independent; no Neta Resume database imported. Its application code is MIT; upstream data rights remain separate.
-- **Popolo**, **DCAT**, **PROV-O** and **Frictionless Data** — interoperability and provenance standards informing our exports.
-
-## Data acknowledgements
-
-Digital Sansad / Lok Sabha and Rajya Sabha Secretariats; Know More India contributors; Right to Information Wiki; Wikidata contributors; DataMeet India; and the publishers credited in each dataset manifest. TCPD, PRS Legislative Research and other reviewed/prospective sources are listed separately in docs/source-attribution.md. Attribution does not mean a source is acquired, verified, licensed for redistribution or endorsed by its publisher.
-
-Redistributors should preserve dataset-specific credits, source links, license terms, transformation notes and access dates. Contact or image permissions are separate from roster metadata. Report corrections through repository issues without posting private information.
+Dataset-specific terms: [LICENSE-DATA.md](LICENSE-DATA.md).

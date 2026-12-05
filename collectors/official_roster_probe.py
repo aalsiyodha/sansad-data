@@ -4,14 +4,11 @@ Endpoint/field discovery credited to Neta Resume (docs/neta-resume-integration.m
 Historical LS parameters are exploratory until independently validated.
 """
 import argparse
-from datetime import date
 import hashlib
 import json
 from pathlib import Path
 import re
-import time
 from urllib.parse import urlencode
-from urllib.request import Request, urlopen
 
 LS = "https://sansad.in/api_ls/member"
 RS = "https://sansad.in/api_rs/member/sitting-members"
@@ -50,7 +47,8 @@ def parse_page(data, house, term, url, retrieved_on, sha):
             "source_record_id":f"{house}:{term or 'current'}:{native}"})
     return rows,pages
 
-def acquire(house,term=18,sitting=True,locale='en'):
+def _acquire(transport,house,term=18,sitting=True,locale='en'):
+    if house not in ('LS','RS'):raise ValueError('invalid house')
     if locale not in ('en','hi'): raise ValueError('unsupported locale')
     result=[]; seen=set(); expected=None
     for page in range(1,101):
@@ -60,12 +58,8 @@ def acquire(house,term=18,sitting=True,locale='en'):
         else:
             params.update(mpFlag=1,state="",party="",gender="",ageFrom="",ageTo="",terms="",search="",month="",minister="")
         url=(LS if house=="LS" else RS)+"?"+urlencode(params)
-        with urlopen(Request(url,headers={"Accept":"application/json","User-Agent":"SansadData/0.2 public-data validation"}),timeout=30) as response:
-            if response.headers.get_content_type() not in ("application/json","text/json"):
-                raise ValueError("non-JSON roster response")
-            raw=response.read(8_000_001)
-        if len(raw)>8_000_000: raise ValueError("oversized page")
-        rows,pages=parse_page(json.loads(raw),house,term,url,date.today().isoformat(),hashlib.sha256(raw).hexdigest())
+        raw,stamp=transport(url)
+        rows,pages=parse_page(json.loads(raw),house,term,url,stamp,hashlib.sha256(raw).hexdigest())
         for row in rows: row["requested_locale"]=locale
         if expected is None: expected=pages
         if pages!=expected or not rows: raise ValueError("unstable or empty page")
@@ -74,9 +68,14 @@ def acquire(house,term=18,sitting=True,locale='en'):
             if key in seen: raise ValueError("duplicate member in pagination")
             seen.add(key)
             result.append(row)
-        if page==expected: return result
-        time.sleep(0.6)
+        if page==expected:
+            if sitting and len(result)<(450 if house=='LS' else 180):raise ValueError('house coverage regression')
+            return result
     raise ValueError("pagination limit exceeded")
+
+def acquire(house,term=18,sitting=True,locale='en'):
+    from collectors.source_runtime import run
+    return run('digital-sansad-'+house.lower(),'current' if sitting else 'historical',dict(house=house,term=term,sitting=sitting,locale=locale),_acquire)
 
 def main():
     p=argparse.ArgumentParser()
