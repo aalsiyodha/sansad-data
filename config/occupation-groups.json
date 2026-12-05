@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "groups": {
+    "sports": [
+      "sportsperson",
+      "cricketer"
+    ],
+    "performing_arts": [
+      "acting",
+      "actor",
+      "actress in film/theatre/television",
+      "film artist",
+      "musician",
+      "singer",
+      "producer and director",
+      "film maker"
+    ],
+    "visual_or_unspecified_arts": [
+      "artist"
+    ],
+    "literature": [
+      "writing",
+      "writer",
+      "poet",
+      "author"
+    ],
+    "media": [
+      "journalist",
+      "journalism",
+      "newspaper columnist",
+      "publisher"
+    ],
+    "law": [
+      "advocate",
+      "lawyer",
+      "senior advocate - supreme court",
+      "judge"
+    ],
+    "medicine": [
+      "doctor",
+      "medical practitioner",
+      "consultant physician and cardiologist",
+      "consultant physician and cardiology",
+      "doctor (radiologist)"
+    ],
+    "education": [
+      "educationist",
+      "teacher",
+      "teacher (retd.)",
+      "teaching",
+      "professor",
+      "professor (retd.)",
+      "principal (retd.)"
+    ],
+    "engineering_technology": [
+      "engineer",
+      "technologist"
+    ],
+    "agriculture": [
+      "agriculturist",
+      "agriculturist & politics",
+      "farmer",
+      "horticulturist",
+      "animal husbandry",
+      "cultivation (agriculturist)",
+      "agricultural and animal husbandry"
+    ],
+    "business": [
+      "businessperson",
+      "industrialist",
+      "trader",
+      "entrepreneur",
+      "builder",
+      "automobile dealer",
+      "real estate development"
+    ],
+    "civil_service": [
+      "international civil servant",
+      "ex-civil servant",
+      "ips officer (retd.)",
+      "civil servant",
+      "civil servant (retd.)",
+      "ias officer (retd)."
+    ],
+    "defence_service": [
+      "defence services (retd.)"
+    ],
+    "labour_representation": [
+      "trade unionist"
+    ],
+    "social_service": [
+      "social service",
+      "social worker",
+      "social service & politics",
+      "political and social worker",
+      "philanthropist and social worker",
+      "philanthropist",
+      "social activist",
+      "social reformer",
+      "social reformer cum politician"
+    ],
+    "politics": [
+      "politician",
+      "politician - parliamentarian",
+      "political activist",
+      "agriculturist & politics",
+      "political and social worker",
+      "social service & politics",
+      "social reformer cum politician"
+    ]
+  }
+}

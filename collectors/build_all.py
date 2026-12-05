@@ -9,6 +9,7 @@ STAGES = (
     ("validate_release",),
     ("portrait_index",),
     ("membership_status",),
+    ("build_biography_view",),
     ("export_standards", "--phase", "tables"),
     ("build_catalog",),
     ("export_standards", "--phase", "catalog"),
@@ -19,7 +20,7 @@ STAGES = (
 
 def main():
     for name, *args in STAGES:
-        subprocess.run([sys.executable, "-m", "collectors."+name, *args] if name in ("portrait_index","membership_status") else [sys.executable, str(ROOT / "collectors" / (name + ".py")), *args],
+        subprocess.run([sys.executable, "-m", "collectors."+name, *args] if name in ("portrait_index","membership_status","build_biography_view") else [sys.executable, str(ROOT / "collectors" / (name + ".py")), *args],
                        cwd=ROOT, check=True)
 
 if __name__ == "__main__":

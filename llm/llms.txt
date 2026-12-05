@@ -39,3 +39,5 @@
 - [Portrait policy](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/portraits.md): partial archive and rights.
 
 Main URLs are discovery references. Pin a common publication commit. No verified question-to-person or PIN-to-person join. Check catalogue before relying on any dataset.
+
+- [Biography observations](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/docs/biography.md): occupation groups, birth dates and reported terms; consult catalogue for publication.

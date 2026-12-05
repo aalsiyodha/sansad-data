@@ -26,6 +26,7 @@ def build(root=ROOT):
     specs.append(('portrait-references','portraits.json','json','Know More India; Digital Sansad source references','Source URL metadata; maintainer authorization asserted, not independently verified'))
     specs.append(('source-person-portraits','standards/source-person-portraits.json','json','Source-scoped Popolo Person records','Source terms apply'))
     specs.append(('membership-status','membership-status.json','json','Source-scoped parliamentary membership observations','See source terms'))
+    specs += [('biography-observations','biography-observations.json','json','Know More India source profiles; derived occupation groups','CC-BY-4.0 metadata'),('biography-observations-csv','biography-observations.csv','csv','Know More India source profiles; derived occupation groups','CC-BY-4.0 metadata'),('biography-quality','biography-quality.json','json','Sansad Data measured biography coverage','See source terms')]
     entries=[]
     for id,rel,fmt,source,license in specs:
         p=data/rel

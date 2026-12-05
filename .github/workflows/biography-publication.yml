@@ -1,0 +1,35 @@
+name: Publish biography observations
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sansad-data-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - run: |
+          set -euo pipefail
+          python -m collectors.membership_status
+          python -m collectors.build_biography_view
+          python collectors/export_standards.py --phase tables
+          python collectors/build_catalog.py
+          python collectors/export_standards.py --phase catalog
+          python collectors/validate_catalog.py
+          python collectors/build_agent_docs.py
+          python collectors/build_portal.py
+          git config user.name sansad-data-bot
+          git config user.email sansad-data-bot@users.noreply.github.com
+          git add data/membership-status.json data/biography-*.json data/biography-observations.csv data/standards/ data/catalog.json DATASETS.md llm/llms-full.txt
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish source-scoped biography and membership status observations"
+          git push origin HEAD:main

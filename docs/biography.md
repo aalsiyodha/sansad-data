@@ -1,0 +1,9 @@
+# Biographical and career observations
+
+Use biography-observations.json or CSV, as discovered through the catalogue. Data derives from the pinned KMI LS18 source CSV. Preserve source-scoped identifiers, raw labels and nulls. Occupation groups are nonexclusive, exact vocabulary mappings in config/occupation-groups.json; unmapped labels remain available. A missing group does not prove absence of that occupation. CSV array fields contain JSON arrays.
+
+Birth dates are source reported; age_on_2024_06_04 is an explicitly dated election-result-era reference, not current age or age at oath. For another date calculate completed years from birth_date. Never infer living status from birth date. Died is an explicit source status; resigned does not establish vital status. Distinct reported LS terms do not prove uninterrupted membership or complete careers. Prior MLA service is unknown until state legislature evidence is integrated. No nationwide MLA collection is asserted. Source status describes the source snapshot, not today's office.
+
+Canonical person IDs are populated only via the reviewed registry. The dataset is not a caste/religion inference or targeted contact directory. Use public institutional correspondence separately. Future enrichment can use verified official RS biographies and state legislature/election histories; keep their source and temporal scope distinct.
+
+biography-quality.json measures actual coverage, not targets. No new runtime service is required.

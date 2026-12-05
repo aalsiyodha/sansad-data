@@ -6,7 +6,7 @@ ROOT=Path(__file__).resolve().parents[1]
 def classify(value):
     token=str(value or "").strip().casefold()
     if token in ("sitting","current","reported_current_unverified"):return "source_reported_sitting"
-    if token in ("former","ex-mp","ex mp","former member","ex","ex-member"):return "source_reported_former"
+    if token in ("former","ex-mp","ex mp","former member","ex","ex-member","died","resigned"):return "source_reported_former"
     if token=="source_reported_term":return "historical_term_observation"
     return "unknown"
 def project(profiles,terms):

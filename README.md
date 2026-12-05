@@ -24,6 +24,7 @@ Sansad Data brings fragmented Indian parliamentary records into documented, reus
 |---|---:|---|
 | Parliamentary directory | Source-reported LS and RS directory | [CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/members.csv) · [JSON](data/members.json) |
 | Lok Sabha profiles | LS18 source profiles and portrait references | [CSV](https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/data/member-profiles.csv) · [JSON](data/member-profiles.json) |
+| Biographies and occupations | Source-reported birth dates, occupations and LS career observations | [Guide](docs/biography.md) · [Catalogue](data/catalog.json) |
 | Historical terms | Reported historical terms | [JSON](data/historical-memberships.json) |
 | Postal constituency mapping | Approximate 2024 boundary reference | [JSON](data/pincode-index.json) · [Method](docs/pincode.md) |
 | Parliamentary questions | LS13–18 question metadata | [Term files](data/external/knowmoreindia/questions/) · [Bulk releases](https://github.com/aalsiyodha/sansad-data/releases) |
