@@ -15,3 +15,6 @@ Move diagnostic workloads only after their private replacement passes. Retain sc
 
 ## Second migration wave
 Five additional private replacements passed: historical RS imports, Wikidata identifiers, weekly official roster staging, compact official portraits, and historical portrait coverage. Their public workflow definitions were retired; collector code and published data remain. Compact official portrait archive generation remains in the Lab, with manifest-only artifact retention; no new public image release is implied. Weekly staging now runs in the Lab. Four failed diagnostics remain in the public repository pending remediation. Public publication and validation are unchanged.
+
+## Third migration wave
+Retired official-roster-diagnostics, historical-ls-diagnostics after corrected dependency runs passed in the lab. The historical LS run retrieved all 18 partitions. Source collector code and publication remain unchanged. Live portrait diagnostics are staged separately; the public publisher is retained until verified.
