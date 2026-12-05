@@ -12,3 +12,6 @@ Reviewed export packages enter this repository through ordinary pull requests. R
 
 ## Further migration
 Move diagnostic workloads only after their private replacement passes. Retain scheduled production publication and validation. Audit dependencies before removing legacy code. The public repository remains independently buildable. Automated cross-repository credentials are not required for manual reviewed handoffs.
+
+## Second migration wave
+Five additional private replacements passed: historical RS imports, Wikidata identifiers, weekly official roster staging, compact official portraits, and historical portrait coverage. Their public workflow definitions were retired; collector code and published data remain. Compact official portrait archive generation remains in the Lab, with manifest-only artifact retention; no new public image release is implied. Weekly staging now runs in the Lab. Four failed diagnostics remain in the public repository pending remediation. Public publication and validation are unchanged.
