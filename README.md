@@ -63,6 +63,10 @@ Read the catalogue at a pinned commit, select only required datasets and verify 
 
 [Data dictionary](docs/data-dictionary.md) · [Data model](docs/data-model.md) · [Coverage and quality](docs/status.md) · [Source registry](data/external/sources.json)
 
+## Research and publication
+
+Experimental acquisition and heavy analysis are progressively moving to a separate private research workspace. Public datasets remain independently usable. See [research and publication separation](docs/research-boundary.md).
+
 ## Explore the repository
 
 | Folder | Purpose |
