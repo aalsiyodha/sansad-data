@@ -52,6 +52,10 @@ def main():
         write_csv(path,rows,fields)
         resources.append(dict(name=name,path=path.name,format='csv',schema=dict(fields=[dict(name=k,type='string') for k in fields],primaryKey='id')))
     dump(out/'datapackage.json',dict(name='sansad-data-popolo-observations',title='Sansad Data provisional representative observations',resources=resources))
+    dump(out/'provenance.jsonld',{'@context':{'prov':'http://www.w3.org/ns/prov#','dct':'http://purl.org/dc/terms/'},'@graph':[{'@id':BASE+'#'+o['membership_id']+suffix,'@type':'prov:Entity','prov:wasDerivedFrom':{'@id':(o['source'].get('retrieved_url') or o['source']['official_directory'])},'dct:description':o['source']['source'],'dct:date':o['observed_on']} for o in observations for suffix in (('',':party') if o.get('party_id') else ('',))]})
+
+def export_dcat():
+    data=ROOT/'data'; out=data/'standards'
     if not (data/'catalog.json').exists(): return
     catalog=json.loads((data/'catalog.json').read_text())
     datasets=[]
@@ -60,5 +64,11 @@ def main():
         uri='https://raw.githubusercontent.com/aalsiyodha/sansad-data/main/'+e['path']
         datasets.append({'@id':BASE+'#'+e['id'],'@type':'dcat:Dataset','dct:title':e['id'],'dct:source':e['source'],'dcat:distribution':{'@type':'dcat:Distribution','dcat:downloadURL':{'@id':uri},'dcat:byteSize':e['bytes'],'dcat:mediaType':{'json':'application/json','csv':'text/csv','jsonl':'application/x-ndjson','jsonld':'application/ld+json'}.get(e['format'],'application/octet-stream'),'dct:description':'Mutable discovery URL; pin the publication commit for reproducibility. SHA256: '+e['sha256']}})
     dump(out/'catalog.jsonld',{'@context':{'dcat':'http://www.w3.org/ns/dcat#','dct':'http://purl.org/dc/terms/'},'@id':BASE+'#catalog','@type':'dcat:Catalog','dct:title':'Sansad Data','dcat:dataset':datasets})
-    dump(out/'provenance.jsonld',{'@context':{'prov':'http://www.w3.org/ns/prov#','dct':'http://purl.org/dc/terms/'},'@graph':[{'@id':BASE+'#'+o['membership_id']+suffix,'@type':'prov:Entity','prov:wasDerivedFrom':{'@id':(o['source'].get('retrieved_url') or o['source']['official_directory'])},'dct:description':o['source']['source'],'dct:date':o['observed_on']} for o in observations for suffix in (('',':party') if o.get('party_id') else ('',))]})
-if __name__=='__main__': main()
+
+if __name__=='__main__':
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--phase',choices=['tables','catalog','all'],default='all')
+    args=parser.parse_args()
+    if args.phase in ('tables','all'): main()
+    if args.phase in ('catalog','all'): export_dcat()
