@@ -14,7 +14,7 @@ We thank the following projects, organisations and websites whose work we have r
 - [ADR / MyNeta](https://www.myneta.info/)
 - [Election Commission of India](https://www.eci.gov.in/)
 - [OpenSanctions](https://www.opensanctions.org/)
-- [Indian Politician Bios](https://github.com/in-rolls/indian-politician-bios)
+- [Indian Politician Bios](https://github.com/in-rolls/indian_politician_bios)
 - [data.gov.in](https://www.data.gov.in/)
 - [DataGovIndia](https://github.com/addypy/datagovindia)
 - [MyNeta API](https://github.com/nini1294/myneta_api)

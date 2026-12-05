@@ -1,0 +1,22 @@
+name: Secondary source diagnostics
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['collectors/enrichment_source_probe.py','collectors/ogd_discovery.py','.github/workflows/secondary-source-diagnostics.yml']
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [indian-politician-bios, opensanctions, ogd-india]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m collectors.enrichment_source_probe ${{ matrix.source }}

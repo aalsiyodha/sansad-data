@@ -152,16 +152,16 @@
       "terms_url": "https://www.opensanctions.org/docs/bulk/",
       "rights_status": "noncommercial",
       "acquisition_status": "prospective",
-      "notes": "Identity cross-validation; commercial license required unless separately established."
+      "notes": "Noncommercial source-scoped diagnostics; original source Digital Sansad, not independent corroboration; no misconduct inference."
     },
     {
       "id": "indian-politician-bios",
       "publisher": "in-rolls contributors",
-      "url": "https://github.com/in-rolls/indian-politician-bios",
+      "url": "https://github.com/in-rolls/indian_politician_bios",
       "terms_url": null,
       "rights_status": "review",
       "acquisition_status": "prospective",
-      "notes": "Biography and name variant mining."
+      "notes": "2014/2015 archival parliamentary biographies; README licenses scripts, figures and writing CC BY 2.0, not explicitly CSVs. Private diagnostics only."
     },
     {
       "id": "ogd-india",

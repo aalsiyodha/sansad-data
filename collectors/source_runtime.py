@@ -153,6 +153,8 @@ def main():
                 from collectors.wikidata_identifiers import acquire as runner
             elif row[0] in ("datameet-elections","tcpd-election-archive","in-rolls-eci-results"):
                 from collectors.election_source_probe import acquire as runner
+            elif row[0] in ("indian-politician-bios","opensanctions","ogd-india"):
+                from collectors.enrichment_source_probe import acquire as runner
             else:raise ValueError("no replay converter")
             rows,same=store.replay(a.run_id,runner)
             from collectors.common import write_json
