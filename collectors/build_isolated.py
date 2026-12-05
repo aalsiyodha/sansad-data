@@ -31,7 +31,7 @@ def build(destination):
             target = work / rel
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(src, target)
-        for args in (["collectors/build_all.py"], ["-m", "collectors.build_profile_view"], ["-m", "collectors.build_identity_review_queue"], ["-m", "collectors.build_relational", "data", "data/experimental/relational"], ["-m", "collectors.coverage_report"]):
+        for args in (["collectors/build_all.py"], ["-m", "collectors.build_profile_view"], ["-m", "collectors.build_identity_review_queue"], ["-m", "collectors.build_relational", "data", "data/experimental/relational"], ["-m", "collectors.coverage_report"], ["-m", "collectors.build_fact_view"]):
             subprocess.run([sys.executable, *args], cwd=work, check=True)
         if destination.exists():
             raise ValueError("destination appeared during build")

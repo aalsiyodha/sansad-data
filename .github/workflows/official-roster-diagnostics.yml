@@ -1,0 +1,24 @@
+name: Official roster diagnostics
+on:
+  push:
+    branches: [v1-foundation-hardening]
+    paths: ['collectors/official_roster.py', '.github/workflows/official-roster-diagnostics.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: official-roster-diagnostics
+  cancel-in-progress: false
+jobs:
+  roster:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Current official LS and RS (aggregate diagnostics only)
+        run: python -m collectors.official_roster /tmp/official-current.json
+      - name: Historical LS endpoint probe (not completeness evidence)
+        run: python -m collectors.official_roster /tmp/official-ls1.json --historical-term 1

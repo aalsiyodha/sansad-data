@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "digital-sansad-ls",
+      "publisher": "Parliament of India",
+      "url": "https://sansad.in/api_ls/member",
+      "cadence": "weekly",
+      "redistribution": "review",
+      "adapter": "collectors.official_roster",
+      "minimum_current_records": 450
+    },
+    {
+      "id": "digital-sansad-rs",
+      "publisher": "Parliament of India",
+      "url": "https://sansad.in/api_rs/member/sitting-members",
+      "cadence": "weekly",
+      "redistribution": "review",
+      "adapter": "collectors.official_roster",
+      "minimum_current_records": 180
+    },
+    {
+      "id": "tcpd-rsd",
+      "publisher": "TCPD",
+      "url": "https://github.com/tcpd/rs-data-release",
+      "cadence": "manual",
+      "redistribution": "review",
+      "adapter": "collectors.import_tcpd_rs"
+    },
+    {
+      "id": "tcpd-iid",
+      "publisher": "TCPD",
+      "url": "https://lokdhaba.ashoka.edu.in/pct/home.html",
+      "cadence": "manual",
+      "redistribution": "review",
+      "adapter": null
+    },
+    {
+      "id": "eci-affidavits",
+      "publisher": "Election Commission of India",
+      "url": "https://affidavit.eci.gov.in/",
+      "cadence": "election",
+      "redistribution": "review",
+      "adapter": null
+    },
+    {
+      "id": "prs-mptrack",
+      "publisher": "PRS Legislative Research",
+      "url": "https://prsindia.org/mptrack",
+      "cadence": "weekly",
+      "redistribution": "review",
+      "adapter": null
+    }
+  ]
+}
